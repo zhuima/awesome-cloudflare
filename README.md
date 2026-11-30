@@ -225,6 +225,7 @@
 | [SpeedTest](https://speed.cloudflare.com/)                         | 官方的SpeedTest工具。                                                                                                                                                                                      |          | 运行中 |
 | [ip-check](https://github.com/lovegitgit/ip-check)                 | Python 实现的Cloudflare CDN 测速工具，支持多种方式传入ip（文本、ipv4/ipv6、端口、优选域名等）、自定义端口、ip 归属地筛选、ip 组织名筛选等。                                                                |          | 维护中 |
 | [Me2Cloud](https://github.com/yt1988/me2cloud) | 在浏览器里测你自己的网络到 AWS、Azure、Google Cloud、阿里云等 17 家云厂商 361 个区域的延迟、抖动和丢包，能识别代理并生成直连规则。纯静态站点，部署在 Cloudflare Workers 静态资源上。 | <https://m2c.1ms.dog> | 维护中 |
+| [freeguard-protocol-benchmark](https://github.com/planetlinkinc/freeguard-protocol-benchmark) | 零依赖的 Cloudflare Workers 边缘测速端点与 Node.js CLI 工具，支持自部署到个人 Cloudflare 账号并可复现测量延迟、抖动、TTFB 与吞吐量（含隐私脱敏 JSON 输出）。 | <https://freeguardvpn.com/tools/speed-test/> | 维护中 |
 
 ## 监控
 
