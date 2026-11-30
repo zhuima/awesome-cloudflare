@@ -134,6 +134,7 @@
 | [ShipKit Lite](https://github.com/rice408s/tanstack-start-cloudflare-starter) | 基于 TanStack Start + Cloudflare Workers 的免费 MIT 全栈启动模板：D1 + Drizzle、R2 存储、better-auth 免密码登录（邮箱验证码，可选 Google / GitHub）、Paraglide 中英双语、构建时编译的 MDX 博客和文档，本地开发也跑在 workerd 里，并附带给 Claude Code / Codex / Cursor 用的项目规则。 |  | 维护中 |
 | [Lunora](https://github.com/anolilab/lunora)                                                                                 | 基于 Cloudflare Workers + Durable Objects 的类型安全实时后端框架。定义 schema 并编写 query/mutation/action 函数，客户端即可获得端到端类型安全数据，支持实时订阅、乐观更新与离线队列。Convex 风格开发体验，Vite 优先，部署在你自己的 Cloudflare 账号上。 | <https://lunora.sh>                     | 维护中 |
 | [TANSHIP Template](https://tanship.app) | 面向 Cloudflare Workers 的付费 TanStack Start SaaS 模板，集成 Better Auth、Creem/Stripe/PayPal、Drizzle/D1、Resend、Workers AI 和中英文路由；一次付费、永久许可。 | <https://tanship.app> | 维护中 |
+| [EdgePay](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal) | 基于 Cloudflare Workers + Hono + D1 + PayPal Business Orders API v2 的轻量级 USD 收款 SaaS 脚手架，无需 Stripe 即可面向全球收款。仓库免费开源 PayPal 兼容 CSP 安全头辅助代码与服务端 Capture 校验清单，完整模板一次付费 $19。 | <https://edgepay.feedmycode.com> | 维护中 |
 
 ## 短链
 
