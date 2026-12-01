@@ -100,6 +100,7 @@
 | [Ownlist](https://github.com/pfstr/ownlist)                                       | 部署在自己 Cloudflare 账户上的无服务器 Newsletter 系统：订阅表单与嵌入式表单、一键退订、队列群发、RSS 自动发信，订阅者数据保存在自己的 D1 中，发信可接入任意邮件 API。 | | 维护中 |
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Cloudflare 邮件相关开源项目清单：团队网页邮箱、发信 API、Newsletter、AI Agent 邮箱、客服收件箱、临时邮箱和开发库。 | | 维护中 |
 | [AliasMail](https://aliasmail.space/)                                            | 基于 Cloudflare 基础设施构建的零日志邮件别名与转发服务，提供即时临时邮箱与 HMAC-SHA256 签名 Webhook 实时投递。                                                                                                    | <https://aliasmail.space/> | 维护中 |
+| [ym-mail](https://github.com/YiMing918/ym-mail) | 基于 Cloudflare Email Routing + Workers + D1 的多用户邮箱：游客临时邮箱可收验证码，注册用户有长期邮箱，全程跑在免费额度上 | | 维护中 |
 
 
 ## 博客
@@ -121,6 +122,7 @@
 | [Waline On Worker](https://github.com/wuyilingwei/Waline_On_Worker) | Waline 评论系统的 Cloudflare Workers 服务端实现，数据存 D1，无需独立服务器。兼容 @waline/client 前端与 @waline/admin 管理面板，支持社交登录、两步验证、Akismet 与 LLM 两档反垃圾、RSS 与数据导入导出。 |  | 维护中 |
 | [HostlessWP](https://github.com/hostlesswp/hostlesswp) | 将现有 WordPress 站点迁移到 Cloudflare Workers：PHP 8.3 编译为 WebAssembly，原有 MySQL 经 Hyperdrive 连接，媒体存入 R2/S3 兼容存储，保留核心、主题和插件。GPL-2.0。 | <https://hostlesswp.com/> | 维护中 |
 | [AueXUE](https://github.com/AIOVTUE/AueXUE) | 以 Cloudflare D1 和 R2 为数据源的动态博客，支持后台编辑文章、相册、友链和页面内容，并提供 Obsidian 插件管理文章及一键分享。 | <https://aiovtue-blog.pages.dev/> | 维护中 |
+| [ym-blog](https://github.com/YiMing918/ym-blog) | 基于 Cloudflare Pages + D1 + R2 的自研动态博客：手机后台发文、图片视频直传、评论审核、自动备份 | <https://blog.ymblog.cc.cd> | 维护中 |
 
 
 
@@ -207,6 +209,7 @@
 | [K-Vault](https://github.com/katelya77/K-Vault)                                                         | 基于 Cloudflare 的 Serverless 聚合云盘。以 Telegram 为核心，兼容 R2、S3、Discord、HuggingFace 等多存储后端，支持 Webhook 直传、2GB 扩展、内容审核和自定义域名。                                                                                                                                      |                                  | 维护中       |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink)                                                          | 零知识安全传递工具，无账号、端到端加密、服务器无法解密；支持 Password / Passkey 双模式，适合安全传递密码、API Token、恢复码、私密消息和敏感文件。基于 Cloudflare Workers + Durable Objects + R2 构建。                                                                                               | <https://zerolink.dev>           | 维护中       |
 | [cv.cm](https://github.com/mantoufan/cvcm) | 跑在 Cloudflare Workers + D1 上的云剪切板，粘贴文字、图片、视频或文件后生成超短链接，支持 Markdown / HTML 渲染和代码高亮，查看 10 次或 24 小时后自动删除，无需注册。同站还有图片转换、图片转 PDF、水印、音频剪辑等工具，都在浏览器本地处理，文件不上传。MIT 开源。 | <https://cv.cm/zh-cn/clip/> | 维护中 |
+| [ym-transfer](https://github.com/YiMing918/ym-transfer) | 浏览器直传的文件分享工具（Pages + R2 + D1）：免注册，单文件最大 5 GB，文件 24 小时后自动删除、每个链接最多下载 3 次 | | 维护中 |
 
 
 
@@ -225,6 +228,7 @@
 | [SpeedTest](https://speed.cloudflare.com/)                         | 官方的SpeedTest工具。                                                                                                                                                                                      |          | 运行中 |
 | [ip-check](https://github.com/lovegitgit/ip-check)                 | Python 实现的Cloudflare CDN 测速工具，支持多种方式传入ip（文本、ipv4/ipv6、端口、优选域名等）、自定义端口、ip 归属地筛选、ip 组织名筛选等。                                                                |          | 维护中 |
 | [Me2Cloud](https://github.com/yt1988/me2cloud) | 在浏览器里测你自己的网络到 AWS、Azure、Google Cloud、阿里云等 17 家云厂商 361 个区域的延迟、抖动和丢包，能识别代理并生成直连规则。纯静态站点，部署在 Cloudflare Workers 静态资源上。 | <https://m2c.1ms.dog> | 维护中 |
+| [ym-cfip](https://github.com/YiMing918/ym-cfip) | Cloudflare 优选 IP 聚合站：多源自动聚合 1000+ 条、60+ 地区自选，浏览器本地实测可用性与真实落地地区，可生成自动更新的订阅链接 | | 维护中 |
 
 ## 监控
 
@@ -243,6 +247,7 @@
 | [usage-guard-collector](https://github.com/HowardZlh/usage-guard-collector)     | 只读采集账号用量的 Worker：每 6 小时经 GraphQL Analytics API 把 Workers、D1、Durable Objects、KV、R2、Queues 的按日用量写进你的 D1，某项达到 7 天中位数 10 倍时告警，可选 Discord/Slack webhook。Token 只需 Account Analytics: Read。 | —                                                          | 维护中   |
 | [FlareWatch](https://github.com/saminnet/flarewatch)                            | 免费运行在 Cloudflare Workers 上的网站监控、定时任务心跳和状态页。可检查网站、API、TCP 端口、DNS 记录和域名到期，并向 Slack、Discord、Telegram 等发送告警。                                                                        | <https://demo.flarewatch.app/>                             | 维护中   |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | 面向 UptimeRobot 的动态状态页，使用只读 API Key，无需数据库；提供 90 天可用率、响应时间、事件记录、徽章和 Atom 订阅。支持 Cloudflare Workers、Vercel 与 Docker。 | <https://status.webgooh.tech> | 维护中 |
+| [ym-dash](https://github.com/YiMing918/ym-dash) | 自部署的站点状态总览面板（Pages + KV）：独立 Worker 每 30 分钟自动探活，记录可用率与掉线/恢复事件，站长可在页面上增删站点 | <https://dash.ymblog.cc.cd> | 维护中 |
 
 ## 开发者工具
 
@@ -295,6 +300,7 @@
 | [Gateweave Track](https://github.com/gateweavehq/track) | 实时问题追踪器，一个 Worker 即可运行，每个工作区一个 Durable Object，浏览器里有可离线使用的本地副本，并带有给 AI 代理使用的 MCP 服务器。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://track-demo.gateweave.com> | 维护中 |
 | [API Screenshot](https://github.com/matbrons/api-screenshot) | 基于 Cloudflare Workers + Browser Rendering 的开源截图 API，也可用 Docker 部署。整页截图，自动去除 Cookie 弹窗、弹出层、聊天窗口和广告；遇到验证码或拦截页时返回错误而不是截图。支持一键部署、API 密钥、签名链接、缓存、PDF 和 MCP。MIT 开源。 | <https://apiscreenshot.com> | 维护中 |
 | [No Stairs Please](https://nostairsplease.com/) | 基于 Cloudflare Workers + D1 + OAuth 2.1 构建的北美独立音乐演出场地目录与巡演路线 MCP 服务器，支持按载入无障碍条件、容量和驾驶时间查询并直接通过 `/mcp` 接入 AI 助手。 | <https://nostairsplease.com/mcp> | 维护中 |
+| [ym-cf-panel](https://github.com/YiMing918/ym-cf-panel) | 多账号 Cloudflare 管理面板（Pages + KV）：用量监控对照免费额度进度条，并可在线管理 DNS、WAF、KV/D1、R2 文件与 Workers，令牌加密存于自己的 KV | | 维护中 |
 
 ## 文章
 
