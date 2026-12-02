@@ -65,6 +65,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [roim-picx](https://github.com/roimdev/roim-picx) |Una cama de imágenes gratuita basada en CloudFlare Pages y R2. |  |En mantenimiento|
 | [CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed)  | Un servicio gratuito de alojamiento de imágenes basado en la tecnología de Cloudflare Workers, con una interfaz moderna, estética y fácil de usar. Soporta varios métodos de despliegue como Cloudflare y Docker, e integra múltiples canales de almacenamiento como Telegram, Discord, S3, R2, Hugging Face y WebDAV, sin restricciones de formato ni tamaño de archivo. | <https://cfbed.1314883.xyz/> | En mantenimiento |
 | [PixR2](https://github.com/WangQueXL/PixR2) |Plataforma de alojamiento y gestión de imágenes con múltiples puntos de entrada basada en Cloudflare Workers + R2 |   |En mantenimiento|
+| [Pixtale](https://github.com/aslost/pixtale) | Álbum de fotos en cascada basado en Cloudflare Workers, con sincronización para respaldar automáticamente las fotos del ordenador en la nube. Admite almacenamiento local, almacenamiento de objetos, Hugging Face y otros medios de almacenamiento. | <https://pixtale.mornglow.top> | En mantenimiento |
 
 ## Correo electrónico
 
