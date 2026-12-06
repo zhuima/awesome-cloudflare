@@ -295,6 +295,7 @@
 | [Gateweave Track](https://github.com/gateweavehq/track) | 实时问题追踪器，一个 Worker 即可运行，每个工作区一个 Durable Object，浏览器里有可离线使用的本地副本，并带有给 AI 代理使用的 MCP 服务器。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://track-demo.gateweave.com> | 维护中 |
 | [API Screenshot](https://github.com/matbrons/api-screenshot) | 基于 Cloudflare Workers + Browser Rendering 的开源截图 API，也可用 Docker 部署。整页截图，自动去除 Cookie 弹窗、弹出层、聊天窗口和广告；遇到验证码或拦截页时返回错误而不是截图。支持一键部署、API 密钥、签名链接、缓存、PDF 和 MCP。MIT 开源。 | <https://apiscreenshot.com> | 维护中 |
 | [No Stairs Please](https://nostairsplease.com/) | 基于 Cloudflare Workers + D1 + OAuth 2.1 构建的北美独立音乐演出场地目录与巡演路线 MCP 服务器，支持按载入无障碍条件、容量和驾驶时间查询并直接通过 `/mcp` 接入 AI 助手。 | <https://nostairsplease.com/mcp> | 维护中 |
+| [BugSnap](https://github.com/karancdev/bugsnap) | 18 KB 零依赖开源（MIT）网页 Bug 上报小组件，基于 Cloudflare Workers + D1 + Pages（$0 免费额度可运行）或 Node 自托管。平时完全隐藏，仅在 JS 崩溃、死点击、API 失败或页面卡顿时弹出；截图前自动遮罩密码、邮箱、银行卡和支付 iframe，支持一键复制 Markdown 给 Claude Code / Cursor / Codex，或转发至 GitHub Issues / Slack / Discord / Webhook。 | <https://getbugsnap.pages.dev> | 维护中 |
 
 ## 文章
 
