@@ -149,6 +149,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [deploy-mcp](https://github.com/alexpota/deploy-mcp) | Universeller Deployment-Tracker für KI-Assistenten mit Live-Status-Badges und Deployment-Überwachung, einschließlich Cloudflare Pages-Unterstützung. | https://deploy-mcp.io | Aktiv |
 | [FlareWatch](https://github.com/saminnet/flarewatch) | Uptime-Monitoring, Cron-Heartbeats und eine Statusseite, die kostenlos auf Cloudflare Workers laufen. Prüft Websites, APIs, TCP-Ports, DNS-Einträge und den Ablauf von Domains und sendet Alarme an Slack, Discord, Telegram und mehr. | <https://demo.flarewatch.app/> | Wird gewartet |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Animierte UptimeRobot-Statusseite mit schreibgeschütztem API-Schlüssel und ohne Datenbank. Mit 90-Tage-Verfügbarkeit, Antwortzeiten, Vorfällen, Badges und Atom-Feed. Läuft auf Workers, Vercel oder Docker. | <https://status.webgooh.tech> | Wird gewartet |
+| [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100 % Free-Tier-Multi-Edge-Server- und HTTP-Uptime-Monitor auf reinen Web-Standard-APIs ohne Laufzeitabhängigkeiten. Läuft auf Cloudflare Workers + D1 (sowie Vercel/Netlify/Deno + Turso oder Node 22) mit 365-Tage-Rollups, Vorfall-Zeitleiste, SVG-Status-Badges und Webhook-Alarmen. MIT-Lizenz. | | Wird gewartet |
 
 ## Artikel
 
@@ -245,6 +246,9 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [CF Manager](https://github.com/hefy2027/cf-manager) | Cloudflare-Verwaltung für mehrere Konten mit Workers/Pages, DNS, KV/D1/R2, Workers AI und Browser Rendering. Mit selbst gehostetem Express- oder Pages/Hono-Backend und OpenAI-kompatibler API. MIT-Lizenz. | <https://mgrcf.pages.dev/admin/> | Wird gewartet |
 | [CloudSSH](https://github.com/newbietan/CloudSSH) | Web-SSH-Terminal auf Workers, Durable Objects und TCP Sockets mit Sitzungstabs, Schlüsselauthentifizierung, SFTP/trzsz, Sprungservern und KI-Betriebsassistent mit menschlicher Bestätigung. | <https://ssh.newbietan.cn> | Wird gewartet |
 | [ai-token-checkin-workers](https://github.com/DewellNaa/ai-token-checkin-workers) | Automatisiert tägliche Check-ins für KI-Programmierassistenten mit Cloudflare Workers, Cron und KV sowie OAuth-Token-Erneuerung, Feishu-Benachrichtigungen und Statusprüfungen. MIT-Lizenz. | <https://github.com/DewellNaa/ai-token-checkin-workers> | Wird gewartet |
+| [edge-funnel](https://github.com/ridloabelian/edge-funnel) | Serverlose First-Party-Content-Attribution und Same-Age-Kohortenanalyse (D+1/D+3/D+7) auf Cloudflare Workers + D1 + Cron Triggers. Cookie-freies Tracking mit <10ms Smart-Redirects, <2KB Collector-Skript und Umsatz-Attribution per Webhook. MIT-Lizenz. | | Wird gewartet |
+| [edge-anything](https://github.com/ridloabelian/edge-anything) | Agentische Migrations- und Verhaltensparitäts-Engine für den Umzug bestehender Backends auf Cloudflare Workers, D1, KV, R2, Queues und Containers mit Nachweis gleicher Funktionalität. Ohne Laufzeitabhängigkeiten, inkl. CLI, MCP-Server und Agent Skills. MIT-Lizenz. | | Wird gewartet |
+| [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Autonomer Multi-Agenten-KI-Marketingassistent auf Cloudflare Pages, Workers und Workers AI. Analysiert die Meta Ads Library mit 4 parallelen KI-Agenten (Copywriter, Analyst, Strategist, Auditor) in einem Web-Dashboard. MIT-Lizenz. | <https://main.ads-dashboard-4ce.pages.dev> | Wird gewartet |
 
 
 ## Tutorials

@@ -165,6 +165,7 @@
 | [Beam](https://github.com/scobb/beam)                                             | 轻量级、无 Cookie、GDPR 合规的网页分析服务，基于 Cloudflare Workers + D1 构建。无需 Cookie 即可收集页面浏览数据，隐私友好，可自部署。                                                                                                                          | <https://beam.keylightdigital.com/> | 维护中 |
 | [Dozokit Analytics](https://github.com/dozokit/analytics) | 不使用 Cookie 的网站统计，一个 Worker 加一个 D1 数据库，点击 Deploy to Cloudflare 按钮即可部署到自己的 Cloudflare 账号。不存储 IP，支持目标（goals）、utm 参数，并把来自 ChatGPT、Claude、Perplexity 等 AI 助手的访问单独归类。Workers 免费套餐约可支撑每天 9,000 次页面浏览。AGPL-3.0。 | <https://dozokit.com/analytics> | 维护中 |
 | [Replayowl](https://github.com/replayowl/replayowl) | 可自托管的网站会话录制与回放工具。服务端运行于 Cloudflare Workers，会话摘要存 D1/Postgres，录像存 R2/S3，支持浏览器端输入打码。AGPL-3.0。 | <https://replayowl.com/> | 维护中 |
+| [edge-funnel](https://github.com/ridloabelian/edge-funnel) | 基于 Cloudflare Workers + D1 + Cron Triggers 构建的无服务器第一方内容归因与同龄群组分析引擎（D+1/D+3/D+7）。支持无 Cookie 追踪、<10ms 智能跳转、<2KB 采集脚本与收入归因 Webhook。MIT 开源。 | | 维护中 |
 
 
 
@@ -243,6 +244,7 @@
 | [usage-guard-collector](https://github.com/HowardZlh/usage-guard-collector)     | 只读采集账号用量的 Worker：每 6 小时经 GraphQL Analytics API 把 Workers、D1、Durable Objects、KV、R2、Queues 的按日用量写进你的 D1，某项达到 7 天中位数 10 倍时告警，可选 Discord/Slack webhook。Token 只需 Account Analytics: Read。 | —                                                          | 维护中   |
 | [FlareWatch](https://github.com/saminnet/flarewatch)                            | 免费运行在 Cloudflare Workers 上的网站监控、定时任务心跳和状态页。可检查网站、API、TCP 端口、DNS 记录和域名到期，并向 Slack、Discord、Telegram 等发送告警。                                                                        | <https://demo.flarewatch.app/>                             | 维护中   |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | 面向 UptimeRobot 的动态状态页，使用只读 API Key，无需数据库；提供 90 天可用率、响应时间、事件记录、徽章和 Atom 订阅。支持 Cloudflare Workers、Vercel 与 Docker。 | <https://status.webgooh.tech> | 维护中 |
+| [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 基于纯 Web Standard API 构建的零运行时依赖、100% 免费套餐多边缘服务器与 HTTP 可用性监控系统。同一份代码可部署到 Cloudflare Workers + D1（以及 Vercel/Netlify/Deno + Turso 或 Node 22），内置 365 天聚合统计、事件时间线、SVG 状态徽章与 Webhook 告警。MIT 开源。 | | 维护中 |
 
 ## 开发者工具
 
@@ -295,6 +297,7 @@
 | [Gateweave Track](https://github.com/gateweavehq/track) | 实时问题追踪器，一个 Worker 即可运行，每个工作区一个 Durable Object，浏览器里有可离线使用的本地副本，并带有给 AI 代理使用的 MCP 服务器。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://track-demo.gateweave.com> | 维护中 |
 | [API Screenshot](https://github.com/matbrons/api-screenshot) | 基于 Cloudflare Workers + Browser Rendering 的开源截图 API，也可用 Docker 部署。整页截图，自动去除 Cookie 弹窗、弹出层、聊天窗口和广告；遇到验证码或拦截页时返回错误而不是截图。支持一键部署、API 密钥、签名链接、缓存、PDF 和 MCP。MIT 开源。 | <https://apiscreenshot.com> | 维护中 |
 | [No Stairs Please](https://nostairsplease.com/) | 基于 Cloudflare Workers + D1 + OAuth 2.1 构建的北美独立音乐演出场地目录与巡演路线 MCP 服务器，支持按载入无障碍条件、容量和驾驶时间查询并直接通过 `/mcp` 接入 AI 助手。 | <https://nostairsplease.com/mcp> | 维护中 |
+| [edge-anything](https://github.com/ridloabelian/edge-anything) | 面向 AI 代理的后端边缘迁移与行为一致性验证引擎，可将现有后端迁移至 Cloudflare Workers、D1、KV、R2、Queues 与 Containers 并验证行为等价性。零运行时依赖，提供 CLI、MCP 服务器与 Agent Skills。MIT 开源。 | | 维护中 |
 
 ## 文章
 
@@ -407,6 +410,7 @@
 | [Workers Native](https://workersnative.directory) | 可自托管的 Cloudflare 应用目录（Workers、D1、R2、KV）。每个应用都写明部署方式和是否适合免费套餐，并有与对应托管产品的对比页面。 | <https://workersnative.directory> | 维护中 |
 | [Fullbleed](https://github.com/fullbleed-engine/fullbleed-node) | 在 Cloudflare Workers 中通过打包的 WebAssembly 引擎，将 HTML/CSS 或组件生成 PDF；附带字体、可编辑的发票示例及输出检查。MIT 开源。 | <https://docs.fullbleed.dev/guides/cloudflare-pdf/> | 维护中 |
 | [万象棋谱 WXHub](https://wxq.whatsyour.fun) | 部署在 Cloudflare 上的《王者万象棋》非官方玩家工具站，提供英雄与装备图鉴、阵容编辑器、站位模拟器和 Buff 词典，免费且无需登录。 | <https://wxq.whatsyour.fun> | 维护中 |
+| [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | 部署在 Cloudflare Pages、Workers 与 Workers AI 上的自主多智能体 AI 营销助手，支持抓取 Meta 广告库并并行运行 4 个 AI 代理（文案、分析、策略、审计）生成营销报告面板。MIT 开源。 | <https://main.ads-dashboard-4ce.pages.dev> | 维护中 |
 
 ## 教程
 
