@@ -274,6 +274,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [CF Manager](https://github.com/hefy2027/cf-manager) | Panel multicuenta de Cloudflare para Workers/Pages, DNS, KV/D1/R2, Workers AI y Browser Rendering. Backend Express autoalojado o Pages/Hono, con API compatible con OpenAI. Licencia MIT. | <https://mgrcf.pages.dev/admin/> | En mantenimiento |
 | [CloudSSH](https://github.com/newbietan/CloudSSH) | Terminal SSH web en Workers, Durable Objects y TCP Sockets, con pestañas, autenticación por claves, transferencias SFTP/trzsz, servidores de salto y asistente de operaciones IA con confirmación humana. | <https://ssh.newbietan.cn> | En mantenimiento |
 | [ai-token-checkin-workers](https://github.com/DewellNaa/ai-token-checkin-workers) | Automatiza el registro diario de asistentes de programación IA con Cloudflare Workers, Cron y KV; incluye renovación de tokens OAuth, alertas de Feishu y comprobaciones de estado. Licencia MIT. | <https://github.com/DewellNaa/ai-token-checkin-workers> | En mantenimiento |
+| [Waflare](https://github.com/ridloabelian/waflare) | Sistema operativo autoalojado de WhatsApp en un solo Cloudflare Worker + Durable Objects + D1 sin dependencias de ejecución: bandeja CRM 24h, servidor MCP dual de 28 herramientas (Streamable HTTP + stdio/Glama), pipeline de voz Workers AI Whisper/TTS y auditor de transparencia de claves Cloudflare Plexi E2EE. Licencia MIT. | <https://ridlo.id/waflare> | En mantenimiento |
 
 
 ## Tutoriales
