@@ -100,6 +100,7 @@
 | [Ownlist](https://github.com/pfstr/ownlist)                                       | 部署在自己 Cloudflare 账户上的无服务器 Newsletter 系统：订阅表单与嵌入式表单、一键退订、队列群发、RSS 自动发信，订阅者数据保存在自己的 D1 中，发信可接入任意邮件 API。 | | 维护中 |
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Cloudflare 邮件相关开源项目清单：团队网页邮箱、发信 API、Newsletter、AI Agent 邮箱、客服收件箱、临时邮箱和开发库。 | | 维护中 |
 | [AliasMail](https://aliasmail.space/)                                            | 基于 Cloudflare 基础设施构建的零日志邮件别名与转发服务，提供即时临时邮箱与 HMAC-SHA256 签名 Webhook 实时投递。                                                                                                    | <https://aliasmail.space/> | 维护中 |
+| [cloudmail](https://github.com/cloudmail-hq/cloudmail) | 部署在你自己 Cloudflare 账户上的团队邮箱：多域名收发邮件、网页客户端、AI 助手、MCP 服务器（[email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)）、CLI、SDK 和 Webhook，基于 Workers、Durable Objects、R2 和 Email Routing。 | <https://trycloudmail.com/> | 维护中 |
 
 
 ## 博客
