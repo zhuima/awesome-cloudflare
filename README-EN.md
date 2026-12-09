@@ -321,6 +321,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [cloudflare-tunnel](https://dmesg.app/cloudflare) | A series of technical blogs on using Cloudflare Zero Trust to create large intranets and solve issues with blocked servers. | | Updating |
 | [cloudflare-worker-gmail-resend-enterprise-email](https://cleanclip.cc/zh/developer/cloudflare-worker-gmail-resend-enterprise-email) | Cloudflare + Gmail + Resend: Get a Free Enterprise Email in Ten Minutes with Ease. |  | Updating |
 | [Cloudflare setup and troubleshooting guide (Korean)](https://futureinfra.ai/blog/cloudflare) | Korean-language guide to Cloudflare DNS, proxy and TLS setup, with checks for 520–526 errors and origin connectivity. | <https://futureinfra.ai/blog/cloudflare> | Maintaining |
+| [mcp-server-cloudflare-starter](https://github.com/igtmtakan/mcp-server-cloudflare-starter) | MIT-licensed Remote MCP Server starter template for Cloudflare Workers with constant-time Bearer Auth, Claude Code / Cursor configs, and Cloudflare Workers/D1/R2 edge guides. | <https://knowledge.how/knowledge_tech/m/cloudflare-edge-dev-guide> | Maintaining |
 
 ## Group
 
