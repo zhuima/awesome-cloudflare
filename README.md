@@ -295,6 +295,7 @@
 | [Gateweave Track](https://github.com/gateweavehq/track) | 实时问题追踪器，一个 Worker 即可运行，每个工作区一个 Durable Object，浏览器里有可离线使用的本地副本，并带有给 AI 代理使用的 MCP 服务器。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://track-demo.gateweave.com> | 维护中 |
 | [API Screenshot](https://github.com/matbrons/api-screenshot) | 基于 Cloudflare Workers + Browser Rendering 的开源截图 API，也可用 Docker 部署。整页截图，自动去除 Cookie 弹窗、弹出层、聊天窗口和广告；遇到验证码或拦截页时返回错误而不是截图。支持一键部署、API 密钥、签名链接、缓存、PDF 和 MCP。MIT 开源。 | <https://apiscreenshot.com> | 维护中 |
 | [No Stairs Please](https://nostairsplease.com/) | 基于 Cloudflare Workers + D1 + OAuth 2.1 构建的北美独立音乐演出场地目录与巡演路线 MCP 服务器，支持按载入无障碍条件、容量和驾驶时间查询并直接通过 `/mcp` 接入 AI 助手。 | <https://nostairsplease.com/mcp> | 维护中 |
+| [Forge](https://github.com/pixie-agent/forge) | 基于 Cloudflare Workers（D1/KV/R2）的 AI 建站工具：用自然语言描述需求，编程智能体规划并写出多文件 React 站点，可以对话式修改、回退版本、导出源码，一键发布到 app.1forgen.site 的子域名。注册送 5 积分，按积分付费。源码公开（PolyForm Noncommercial 1.0.0），可自部署，商用需授权。 | <https://app.1forgen.site/> | 维护中 |
 
 ## 文章
 
