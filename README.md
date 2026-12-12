@@ -429,3 +429,6 @@
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=zhuima/awesome-cloudflare&type=Timeline)](https://star-history.com/#zhuima/awesome-cloudflare&Timeline)
+
+- [money-agent-guard-api & MCP](https://github.com/mheci/money-agent-guard-mcp) - Cloudflare Workers AI agent security guardrail API ([live](https://money-agent-guard-api.cf-fc2.workers.dev)) & zero-dep stdio MCP server for prompt-injection scanning, SSRF URL guarding, and secret redaction.
+- [shipguard-forge-mcp](https://github.com/mheci/shipguard-forge-mcp) - Cloudflare Workers MCP server ([live](https://money-shipguard-mcp.cf-fc2.workers.dev)) for release readiness gates, diff security guard, and SHA-256 audit receipts.
