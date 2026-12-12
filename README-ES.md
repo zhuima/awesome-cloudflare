@@ -274,6 +274,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [CF Manager](https://github.com/hefy2027/cf-manager) | Panel multicuenta de Cloudflare para Workers/Pages, DNS, KV/D1/R2, Workers AI y Browser Rendering. Backend Express autoalojado o Pages/Hono, con API compatible con OpenAI. Licencia MIT. | <https://mgrcf.pages.dev/admin/> | En mantenimiento |
 | [CloudSSH](https://github.com/newbietan/CloudSSH) | Terminal SSH web en Workers, Durable Objects y TCP Sockets, con pestañas, autenticación por claves, transferencias SFTP/trzsz, servidores de salto y asistente de operaciones IA con confirmación humana. | <https://ssh.newbietan.cn> | En mantenimiento |
 | [ai-token-checkin-workers](https://github.com/DewellNaa/ai-token-checkin-workers) | Automatiza el registro diario de asistentes de programación IA con Cloudflare Workers, Cron y KV; incluye renovación de tokens OAuth, alertas de Feishu y comprobaciones de estado. Licencia MIT. | <https://github.com/DewellNaa/ai-token-checkin-workers> | En mantenimiento |
+| [Sentient Gateway](https://github.com/xyro-nyx/sentient-gateway) | Gateway de inferencia IA 100% gratuito en Cloudflare Workers + KV (licencia MIT), compatible con OpenAI, Anthropic y MCP (18 herramientas) en más de 20 proveedores gratuitos con cambio automático de cuota y recuperación por Cron. | <https://thesentientproject.github.io/> | En mantenimiento |
 
 
 ## Tutoriales
