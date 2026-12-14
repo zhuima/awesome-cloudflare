@@ -165,6 +165,7 @@
 | [Beam](https://github.com/scobb/beam)                                             | 轻量级、无 Cookie、GDPR 合规的网页分析服务，基于 Cloudflare Workers + D1 构建。无需 Cookie 即可收集页面浏览数据，隐私友好，可自部署。                                                                                                                          | <https://beam.keylightdigital.com/> | 维护中 |
 | [Dozokit Analytics](https://github.com/dozokit/analytics) | 不使用 Cookie 的网站统计，一个 Worker 加一个 D1 数据库，点击 Deploy to Cloudflare 按钮即可部署到自己的 Cloudflare 账号。不存储 IP，支持目标（goals）、utm 参数，并把来自 ChatGPT、Claude、Perplexity 等 AI 助手的访问单独归类。Workers 免费套餐约可支撑每天 9,000 次页面浏览。AGPL-3.0。 | <https://dozokit.com/analytics> | 维护中 |
 | [Replayowl](https://github.com/replayowl/replayowl) | 可自托管的网站会话录制与回放工具。服务端运行于 Cloudflare Workers，会话摘要存 D1/Postgres，录像存 R2/S3，支持浏览器端输入打码。AGPL-3.0。 | <https://replayowl.com/> | 维护中 |
+| [HeatmapSEO](https://github.com/BennettBlackCode/heatmapseo) | 面向 SEO 代理机构的开源本地 SEO 工具。它在网格上的每个点运行同一个 Google 地图搜索，并把商家在每个点的排名画成彩色热力图；还能审核 Google 商家资料（GBP）、检查引用（citations），并生成白标客户报告门户。部署到你自己的 Cloudflare 账号（Workers、D1 和 Cron），使用你自己的 DataForSEO 密钥。需要 Workers 付费计划（每月 5 美元）。AGPL-3.0 许可。 | <https://heatmapseo.com> | 维护中 |
 
 
 
