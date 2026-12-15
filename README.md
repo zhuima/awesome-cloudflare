@@ -134,6 +134,7 @@
 | [ShipKit Lite](https://github.com/rice408s/tanstack-start-cloudflare-starter) | 基于 TanStack Start + Cloudflare Workers 的免费 MIT 全栈启动模板：D1 + Drizzle、R2 存储、better-auth 免密码登录（邮箱验证码，可选 Google / GitHub）、Paraglide 中英双语、构建时编译的 MDX 博客和文档，本地开发也跑在 workerd 里，并附带给 Claude Code / Codex / Cursor 用的项目规则。 |  | 维护中 |
 | [Lunora](https://github.com/anolilab/lunora)                                                                                 | 基于 Cloudflare Workers + Durable Objects 的类型安全实时后端框架。定义 schema 并编写 query/mutation/action 函数，客户端即可获得端到端类型安全数据，支持实时订阅、乐观更新与离线队列。Convex 风格开发体验，Vite 优先，部署在你自己的 Cloudflare 账号上。 | <https://lunora.sh>                     | 维护中 |
 | [TANSHIP Template](https://tanship.app) | 面向 Cloudflare Workers 的付费 TanStack Start SaaS 模板，集成 Better Auth、Creem/Stripe/PayPal、Drizzle/D1、Resend、Workers AI 和中英文路由；一次付费、永久许可。 | <https://tanship.app> | 维护中 |
+| [SaaSy Land](https://github.com/saasyland/saasyland.com) | 全栈 TanStack Start (React 19) SaaS 起步套件，即 saasyland.com 的网站源码，运行在 Cloudflare Workers 上，使用 D1 + KV + R2 + Analytics Engine，用 Cloudflare 的 cf CLI 管理。内置 Better Auth（邮箱密码、GitHub / Google 登录、两步验证、角色与管理后台）、Polar 支付（Merchant of Record）、Resend 邮件、Drizzle ORM、Fumadocs 文档、9 种语言、Playwright 端到端测试和 100% 测试覆盖率。网站代码为 MIT 协议（编辑内容与美术素材除外）；生成新项目的 CLI 为付费产品。 | <https://saasyland.com> | 维护中 |
 
 ## 短链
 
