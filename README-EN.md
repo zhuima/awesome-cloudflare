@@ -84,6 +84,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Ownlist](https://github.com/pfstr/ownlist) | Serverless newsletter on your own Cloudflare account: signup and embeddable form, one-click unsubscribe, queued campaigns, RSS-to-email; subscribers stay in your own D1, sending via any email API. | | Maintaining |
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | A curated list of projects for Cloudflare Email Routing and Email Sending: team webmail, sending APIs, newsletters, AI agent inboxes, help desks, temporary email and libraries. | | Maintaining |
 | [AliasMail](https://aliasmail.space/) | Privacy-preserving zero-log email forwarding and alias service built on Cloudflare, with instant inboxes and real-time HMAC-SHA256 signed webhooks. | <https://aliasmail.space/> | Maintaining |
+| [Ownsend](https://github.com/ownsend-dev/ownsend) | Self-hosted transactional email on Cloudflare Email Service with a Resend-compatible send API: an API key per app, a log of every message, webhooks, templates, inbound routing rules and a suppression list filled from bounces. One Worker with D1, KV, R2 and Queues, all in your own account; MIT-licensed. | <https://ownsend.dev> | Maintaining |
 
 ## Blog
 
