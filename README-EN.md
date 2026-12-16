@@ -317,6 +317,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [prisma-on-cloudflare-workers](https://www.prisma.io/docs/guides/deployment/cloudflare-workers) |Add Prisma ORM to a Cloudflare Worker and query PostgreSQL, including Prisma Postgres, from the fetch handler with the nodejs_compat flag, then deploy with Wrangler. | | Active |
 | [redirect-lint](https://github.com/saimulft/redirect-lint) | Redirect chain checker for Cloudflare Pages `_redirects` files: finds loops, chains and clashes, and flattens every chain to one hop. | <https://oss.saimulislam.com/redirect-lint/> | Maintaining |
 | [Markdown Chess](https://github.com/DBordeleau/markdown-chess) | A chess game that runs inside a GitHub README. Visitors click the board image to move pieces, using the HTML ismap attribute, with no JavaScript. One Worker draws the board as SVG and a Durable Object stores the game. Self-hostable on the free plan. | <https://github.com/DBordeleau> | Maintaining |
+| [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) | Telegram bot on Cloudflare Workers, KV, D1, Cron and Workers AI that checks a Solana or EVM token for honeypot flags, taxes, owner powers, holder concentration and liquidity lock before you buy, and alerts the chat when liquidity drops. Free data sources only. MIT licensed. |  | Maintaining |
 
 
 ## Tutorials
