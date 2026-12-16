@@ -432,6 +432,7 @@
 | [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) | 跑在 Cloudflare Workers 上的 Telegram 机器人（Workers、KV、D1、Cron、Workers AI）：买币前检查 Solana 或 EVM 代币的貔貅风险、买卖税、合约权限、持币集中度和流动性锁定，流动性下降时在群里提醒。只用免费数据源，MIT 开源。 |  | 维护中 |
 | [Reddit Lead Finder](https://github.com/Balance0014/reddit-lead-finder) | 用 Cloudflare Workers AI 的 Chrome 扩展：在 Reddit 上找正为你的产品所解决的问题发愁的帖子，用你自己 Cloudflare 账号里的 Workers AI 起草回复，由你修改后自己发。MIT 开源。 |  | 维护中 |
 | [ploq-server](https://github.com/specialith/ploq-server) | Ploq（MuseScore 实时协作）的同步服务器：一个 Worker，每个共享乐谱一个 Durable Object，D1 存账号，R2 存乐谱。多人可同时编辑同一份乐谱，实时看到彼此的光标和选区。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://ploq.app> | 维护中 |
+| [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser, no signup, no watermark. | <https://pdfwordtools.pages.dev> | 维护中 |
 
 ## 教程
 
