@@ -147,6 +147,7 @@
 | [telegram-stars-bot-boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) | 基于 Cloudflare Workers + D1 的 Telegram Stars (XTR) 收款机器人模板：一个文件、零依赖，/buy 发票、pre_checkout 校验、幂等的订阅入账、/refund 退款，免费套餐即可运行。MIT。 | <https://t.me/crypto_price_alerts_777_bot> | 维护中 |
 | [EdgePay](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal) | 基于 Cloudflare Workers + Hono + D1 + PayPal Business Orders API v2 的轻量级 USD 收款 SaaS 脚手架，无需 Stripe 即可面向全球收款。仓库免费开源 PayPal 兼容 CSP 安全头辅助代码与服务端 Capture 校验清单，完整模板一次付费 $19。 | <https://edgepay.feedmycode.com> | 维护中 |
 | [Sextant](https://github.com/AllureCurtain/sextant) | Cloudflare 原生开源 SaaS 模板（MIT）：TanStack Start + Hono + Better Auth + Stripe，独立 Astro 内容站做 SEO/GEO（sitemap/llms.txt/Pagefind），D1 或 PostgreSQL + Drizzle，R2/KV/Queues/Cron，可选 PostHog、Ghost、Chatwoot，CLI 一键创建独立项目。 | <https://sextant.785777.xyz> | 维护中 |
+| [DeepSpace](https://github.com/deepdotspace/deepspace) | 基于 Cloudflare Workers + Durable Objects 的实时协作应用 SDK：认证与角色、实时数据同步、消息、文件存储、支付，一条命令部署到 app.space。 | <https://deep.space> | 维护中 |
 
 ## 短链
 

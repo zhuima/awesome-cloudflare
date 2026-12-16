@@ -112,6 +112,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Waline On Worker](https://github.com/wuyilingwei/Waline_On_Worker) | Cloudflare Workers backend for the Waline comment system, storing data in D1 with no separate server. Compatible with the @waline/client frontend and the @waline/admin panel, with social login, 2FA, Akismet and LLM spam filtering, RSS and data import/export. |  | Maintaining |
 | [Lunora](https://github.com/anolilab/lunora) | Type-safe, real-time backend framework for Cloudflare Workers + Durable Objects. Define a schema and write query/mutation/action functions; clients get end-to-end typed data with live subscriptions, optimistic updates and an offline queue. Convex-style DX, Vite-first, on your own Cloudflare account. | <https://lunora.sh> | Maintenance |
 | [TANSHIP Template](https://tanship.app) | Paid TanStack Start SaaS starter for Cloudflare Workers, with Better Auth, Creem/Stripe/PayPal, Drizzle/D1, Resend, Workers AI and Chinese/English routing. One-time purchase with a perpetual license. | <https://tanship.app> | Maintaining |
+| [DeepSpace](https://github.com/deepdotspace/deepspace) | SDK for real-time collaborative apps on Cloudflare Workers + Durable Objects: auth and roles, live data sync, messaging, file storage and payments, with one-command deploys to app.space. | <https://deep.space> | Maintenance |
 
 ## Short Links
 
