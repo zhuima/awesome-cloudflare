@@ -361,6 +361,7 @@
 | [Bot Scans Were Burning Our Next.js Cloudflare Worker CPU — How We Stopped Unknown Routes in 0–4ms](https://dev.to/aiwget/bot-scans-were-burning-our-nextjs-cloudflare-worker-cpu-how-we-stopped-unknown-routes-in-0-4ms-9e7) | 生产实战记录：OpenNext + Cloudflare Workers 遭遇恶意扫描导致 404 路由触发 Next.js SSR 与 D1 查询飙高 CPU，如何在 Worker 入口最前层加 Fail-Fast 路由门禁将未知探测压到 0–4ms 且零数据库消耗（附实测日志与规则）。 | <https://aiwget.com> | 有效中 |
 | [Cloudflare workerd Cross-Request Promise Poisoning & Astro 7 Edge Caching](https://gmv.dev/engineering/cloudflare-workerd-cross-request-promise-edge-cache) | Cloudflare Workers + D1 + Astro 7 生产排障与优化复盘：含 25 行 Miniflare 5 可复现 `workerd` 跨请求 Promise 隔离毒化 Bug 脚本、`caches.default` 边缘缓存 5 个踩坑点，以及将服务端 SSR TTFB 从 1.92s 压降至 ~20ms 的完整架构方案。 | <https://gmv.dev/engineering> | 有效中 |
 | [Making a Static Site Agent-Ready on the Cloudflare Workers Free Plan](https://s.conao3.com/blog/2026/bb15df) | How to serve Accept: text/markdown on a Cloudflare Free Plan zone by generating static .md files alongside HTML and routing them with two Transform Rules instead of using Workers request quota. | <https://s.conao3.com> | Active |
+| [Building PedalSort on Cloudflare + Astro 5](https://pedalsort.com/blog/building-pedalsort-on-cloudflare-astro) | Production architecture walkthrough of running a 9,376-pedal guitar effects & 72-circuit lineage catalog on Astro 5 Hybrid SSR + 10 Cloudflare primitives (Workers, D1/FTS5, R2, Queues, Workflows, Workers AI `bge-m3`, Vectorize, KV, Turnstile, Cron Triggers) with zero external servers. | <https://pedalsort.com> | Active |
 
 ## 其他
 
