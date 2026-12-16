@@ -326,6 +326,7 @@
 | [SqueezyBridge](https://github.com/luxiaolei/lemon-squeezy-stripe-license-spec) | 开源（MIT）Lemon Squeezy `/v1/licenses/*` 协议兼容规范、零上传浏览器 CSV 许可证审计器与 Cloudflare Workers + KV 参考架构，支持在不更新已发布客户端的前提下将激活与校验平滑迁至 Stripe 或 Polar.sh。 | <https://luxiaolei.github.io/lemon-squeezy-stripe-license-spec/> | 维护中 |
 | [kvport](https://github.com/basartuncay/kvport) | 基于 Cloudflare SQLite Durable Object 的 Deno.Kv 兼容客户端（支持原子操作、版本戳、过期时间、队列和 watch），附带扫描、导出、导入和校验 Deno KV 数据的 CLI，用于在 Deno Deploy 停止服务前迁移到 Cloudflare。 | | 维护中 |
 | [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) | 基于 Cloudflare Workers 与 TypeScript 构建的远程 Streamable HTTP MCP 服务器（MIT 开源，可自部署），集成 x402 Base-USDC 按次计费、LLM 路由成本估算、CI 日志压缩与仓库安全初筛工具，并提供免费预览端点。 | <https://cf-x402-mcp.yan8925298.workers.dev/mcp> | 维护中 |
+| [linkpeek](https://github.com/thegruber/linkpeek) | 轻量的链接预览 / Open Graph 元数据提取库，可直接在 Cloudflare Workers 中运行（也支持 Node、Bun、Deno、Vercel Edge）。只有一个运行时依赖，读到 `</head>` 就停止下载，自动识别 GBK、Shift_JIS 等编码，校验每一次重定向并默认拦截内网 IP（防 SSRF）。MIT 开源。 | <https://linkpeek.js.org> | 维护中 |
 
 ## 文章
 
