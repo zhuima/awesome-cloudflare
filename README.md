@@ -306,6 +306,7 @@
 | [sendm8](https://github.com/m8team/sendmate) | 免费开源的表单后端（Form Backend），基于 Cloudflare Workers、D1、R2 与 Workers AI 构建，全部运行在 Cloudflare 免费套餐内。把任意 HTML 表单的 action 指向 `https://sendm8.com/f/你的邮箱` 即可使用，无需注册；登录后提供收件箱、CSV 导出、AI 垃圾信息过滤，以及邮件、Discord、Slack、Telegram 和签名 Webhook 推送。可部署到自己的 Cloudflare 账号，也可用 Docker 自托管。AGPL-3.0 开源。 | <https://sendm8.com> | 维护中 |
 | [Lantern Works GPU Prices MCP](https://thelanternworks.com/?ref=zhuima-awesome-cloudflare) | 基于 Cloudflare Workers + D1 的免费 MCP 服务器，查询 GPU 云租赁价格（H100、A100、RTX 4090 等）、价格变动和优惠，定期刷新并标注每个价格的数据时间。托管端点无需 API Key，另提供可选的价格监控与提醒；本地 `uvx lantern-works-deals-mcp` 为只读。示例工具调用：`compare_gpu_prices({"gpu": "H100"})`。MIT 开源，[源码](https://github.com/connormatthewdouglas/agent-work-stack-deals)。 | <https://lantern-works-mcp.lantern-works.workers.dev/mcp> | 维护中 |
 | [DomainCheck](https://github.com/clytjpgemini/domain-security-audit) | 零依赖单文件 Cloudflare Worker 域名与邮箱安全体检工具，一键检测 SPF/DMARC/MX/CAA/DNSSEC + HSTS/CSP/XFO 等 HTTP 安全头并给 A+~F 评级与修复建议，支持生成实时 README SVG 安全徽章与 x402 批量审计 API。 | <https://domaincheck.clytjpgemini.workers.dev> | 维护中 |
+| [MongoLite](https://github.com/semics-tech/mongolite) | 在 Durable Objects 自带的 SQLite（`ctx.storage.sql`）上提供 MongoDB Node 驱动风格的 API：insertOne、find、$set、聚合管道、索引、watch() 变更流，以及基于 undo log 模拟的事务。同一套代码也能运行在 Node 和浏览器（sql.js）上，每个 PR 都与真实 MongoDB 7.0 对照测试。MIT 开源。 | <https://www.npmjs.com/package/@semics-tech/mongolite> | 维护中 |
 
 ## 文章
 
