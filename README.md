@@ -139,6 +139,7 @@
 | [TANSHIP Template](https://tanship.app) | 面向 Cloudflare Workers 的付费 TanStack Start SaaS 模板，集成 Better Auth、Creem/Stripe/PayPal、Drizzle/D1、Resend、Workers AI 和中英文路由；一次付费、永久许可。 | <https://tanship.app> | 维护中 |
 | [telegram-stars-bot-boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) | 基于 Cloudflare Workers + D1 的 Telegram Stars (XTR) 收款机器人模板：一个文件、零依赖，/buy 发票、pre_checkout 校验、幂等的订阅入账、/refund 退款，免费套餐即可运行。MIT。 | <https://t.me/crypto_price_alerts_777_bot> | 维护中 |
 | [EdgePay](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal) | 基于 Cloudflare Workers + Hono + D1 + PayPal Business Orders API v2 的轻量级 USD 收款 SaaS 脚手架，无需 Stripe 即可面向全球收款。仓库免费开源 PayPal 兼容 CSP 安全头辅助代码与服务端 Capture 校验清单，完整模板一次付费 $19。 | <https://edgepay.feedmycode.com> | 维护中 |
+| [Sextant](https://github.com/AllureCurtain/sextant) | Cloudflare 原生开源 SaaS 模板（MIT）：TanStack Start + Hono + Better Auth + Stripe，独立 Astro 内容站做 SEO/GEO（sitemap/llms.txt/Pagefind），D1 或 PostgreSQL + Drizzle，R2/KV/Queues/Cron，可选 PostHog、Ghost、Chatwoot，CLI 一键创建独立项目。 | <https://sextant.785777.xyz> | 维护中 |
 
 ## 短链
 
