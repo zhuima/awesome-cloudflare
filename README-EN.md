@@ -329,6 +329,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [KilnVM](https://kilnvm.dev/) | Embeddable Linux container terminals and interactive CLI labs for developer documentation, built on Cloudflare Workers, Containers, Durable Objects and D1. Mounts with two lines of HTML or React/Docusaurus SDKs, with Git-synced YAML labs, Turnstile bot protection and HTTPS egress allowlists. | <https://kilnvm.dev/> | Maintaining |
 | [HelpPuff](https://github.com/knowtific/helppuff) | Open-source AI chat widget for websites, deployed to your own Cloudflare account with one command: Workers AI answers visitors from a knowledge base crawled from your site (D1 full-text search + Vectorize), Durable Objects hand chats over to live agents, and a dashboard keeps conversations and leads. The default setup runs on the Workers Free plan. MIT licensed. | <https://knowtific.github.io/helppuff/> | Maintaining |
 | [kvport](https://github.com/basartuncay/kvport) | Deno.Kv-compatible client on a SQLite-backed Durable Object (atomic operations, versionstamps, expireIn, queues, watch), plus a CLI to scan, export, import and verify Deno KV data when moving off Deno Deploy to Cloudflare. | | Maintaining |
+| [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) | Open-source (MIT) remote Streamable HTTP MCP server built on Cloudflare Workers & TypeScript with x402 Base-USDC per-call metering, LLM cost routing, CI log sieving, repo security triage, and free preview endpoints. | <https://cf-x402-mcp.yan8925298.workers.dev/mcp> | Maintaining |
 
 
 ## Tutorials

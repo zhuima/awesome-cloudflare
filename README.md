@@ -325,6 +325,7 @@
 | [KilnVM](https://kilnvm.dev/) | 基于 Cloudflare Workers、Containers、Durable Objects 与 D1 构建的可嵌入 Linux 容器终端与交互式 CLI 教程沙箱。只需两行 HTML 或 React/Docusaurus 插件即可嵌入开发者文档，支持通过 GitHub Actions 自动同步 YAML 教程、Turnstile 防滥用与 HTTPS 出站白名单。 | <https://kilnvm.dev/> | 维护中 |
 | [SqueezyBridge](https://github.com/luxiaolei/lemon-squeezy-stripe-license-spec) | 开源（MIT）Lemon Squeezy `/v1/licenses/*` 协议兼容规范、零上传浏览器 CSV 许可证审计器与 Cloudflare Workers + KV 参考架构，支持在不更新已发布客户端的前提下将激活与校验平滑迁至 Stripe 或 Polar.sh。 | <https://luxiaolei.github.io/lemon-squeezy-stripe-license-spec/> | 维护中 |
 | [kvport](https://github.com/basartuncay/kvport) | 基于 Cloudflare SQLite Durable Object 的 Deno.Kv 兼容客户端（支持原子操作、版本戳、过期时间、队列和 watch），附带扫描、导出、导入和校验 Deno KV 数据的 CLI，用于在 Deno Deploy 停止服务前迁移到 Cloudflare。 | | 维护中 |
+| [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) | 基于 Cloudflare Workers 与 TypeScript 构建的远程 Streamable HTTP MCP 服务器（MIT 开源，可自部署），集成 x402 Base-USDC 按次计费、LLM 路由成本估算、CI 日志压缩与仓库安全初筛工具，并提供免费预览端点。 | <https://cf-x402-mcp.yan8925298.workers.dev/mcp> | 维护中 |
 
 ## 文章
 
