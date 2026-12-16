@@ -176,6 +176,7 @@
 | [Replayowl](https://github.com/replayowl/replayowl) | 可自托管的网站会话录制与回放工具。服务端运行于 Cloudflare Workers，会话摘要存 D1/Postgres，录像存 R2/S3，支持浏览器端输入打码。AGPL-3.0。 | <https://replayowl.com/> | 维护中 |
 | [FounderData](https://github.com/founderdata/founderdata) | 开源的网站与 iOS 分析工具，把每笔付款（Stripe、App Store、Dodo Payments、RevenueCat）对应到带来买家的那次访问。作为一个 Worker 加一个 D1 数据库运行在你自己的 Cloudflare 账号上，个人项目级别的流量下可用 Cloudflare 免费套餐。核心部分 MIT 许可。 | <https://founderdata.app> | 维护中 |
 | [ProofOfCite AI-Inflow](https://github.com/Lesnak1/proofofcite-ai-inflow) | 零依赖、无 Cookie 的 AI 爬虫与 AI 搜索引擎来源归因中间件，提供即插即用的 Cloudflare Worker 适配器。可识别 OAI-SearchBot、PerplexityBot、GPTBot、ClaudeBot 等爬虫及来自 ChatGPT、Perplexity、Claude、Gemini、Grok 的引荐访问，并配套免费的 Cloudflare WAF 403 与 /llms.txt 在线检测工具。MIT 开源。 | <https://proofofcite.com/tools/ai-crawler-checker> | 维护中 |
+| [FlarePanel](https://github.com/flarepanel-dev/flarepanel) | 开源、无 Cookie 的网站与产品分析（OpenPanel 的 Cloudflare 原生分支）：漏斗、留存、会话回放、AI 爬虫统计、来自 ChatGPT 等 AI 助手的访问归类，以及 MCP 服务器。基于 Workers + D1 + Durable Objects + R2，无需 ClickHouse/Postgres/Redis，可一键部署到自己的 Cloudflare 账号，也支持 Docker。AGPL-3.0。 | <https://flarepanel.dev/> | 维护中 |
 
 
 
