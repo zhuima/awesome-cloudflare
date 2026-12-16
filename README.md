@@ -227,6 +227,7 @@
 | [ZeroLink](https://github.com/yclgkd/ZeroLink)                                                          | 零知识安全传递工具，无账号、端到端加密、服务器无法解密；支持 Password / Passkey 双模式，适合安全传递密码、API Token、恢复码、私密消息和敏感文件。基于 Cloudflare Workers + Durable Objects + R2 构建。                                                                                               | <https://zerolink.dev>           | 维护中       |
 | [cv.cm](https://github.com/mantoufan/cvcm) | 跑在 Cloudflare Workers + D1 上的云剪切板，粘贴文字、图片、视频或文件后生成超短链接，支持 Markdown / HTML 渲染和代码高亮，查看 10 次或 24 小时后自动删除，无需注册。同站还有图片转换、图片转 PDF、水印、音频剪辑等工具，都在浏览器本地处理，文件不上传。MIT 开源。 | <https://cv.cm/zh-cn/clip/> | 维护中 |
 | [ym-transfer](https://github.com/YiMing918/ym-transfer) | 浏览器直传的文件分享工具（Pages + R2 + D1）：免注册，单文件最大 5 GB，文件 24 小时后自动删除、每个链接最多下载 3 次 | | 维护中 |
+| [mshare](https://github.com/minorcell/mshare) | 把本地 HTML 报告、交互原型或前端预览 10 秒变成带密码、默认 7 天自动过期的私有链接，完整运行在你自己的 Cloudflare 免费账号（Workers + R2 + KV）下。适合发给客户或团队点开即看、又不放心放公网的场景：支持全子资源拦截、默认防收录、独立管理域隔离、CLI、内置后台与 AI 3 分钟代部署，MIT 开源。 | <https://share.minorcell.dev/mshare/> | 维护中 |
 
 
 
