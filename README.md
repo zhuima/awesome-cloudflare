@@ -339,6 +339,7 @@
 | [Cloud Egress & R2 2027 FinOps Guard](https://github.com/pjrpjr/cloud-egress-finops-guard) | 零依赖 Python FinOps CLI 与 Infracost GitHub Action，基于精确分数对比 AWS/GCP 出网税、Cloudflare R2 2027（+23.3% 存储调价）与 Backblaze B2 Bandwidth Alliance 成本，自动生成 Terraform HCL 迁移补丁。 | [在线计算器](https://empire.fastmesh.dev/egress) | 正常 |
 | [AI Relay](https://github.com/MoyuFamily/ai-relay) | 轻量个人多中转 AI API 网关，基于 Cloudflare Workers（KV + D1）可一键免费部署，也支持 Vercel、Docker 与零依赖本地 CLI。同时提供 OpenAI（含 `/v1/responses`）、Claude（`/v1/messages`）与 Gemini 原生（`/v1beta`）三协议互通，适配 Claude Code / Codex / Antigravity；支持多中转站（NewAPI/OneAPI）分级路由、429 冷却、402/401 自动隔离、统一余额探测与免登录在线演示。MIT 开源。 | <https://airelay.moyuday.com/demo> | 维护中 |
 | [KDP & AI-GEO Preflight Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) | 基于 Cloudflare Workers 的 MIT 开源 Amazon KDP 出版预检与 `/llms.txt` AI-GEO / EU AI Act Article 50 审计微 API；内置防 SSRF 多跳重定向校验与流式读取上限，附 OpenAPI 3.1 规范。 | <https://kdp-geo-micro-api.f76560453.workers.dev/health> | 维护中 |
+| [AutoHorse](https://github.com/autohorsetoplab/autohorse) | 基于 Cloudflare Workers + Static Assets + D1 构建的零成本自动化效率手册、XKCD 1205 脚本回本计算器与 GitHub 动态工单卡片生成器，支持纸质/暗黑双主题 SVG 边缘缓存与免登录一键嵌入 README。 | <https://autohorse.top> | 维护中 |
 
 ## 文章
 
