@@ -334,6 +334,7 @@
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | 面向 AI 代理的后端边缘迁移与行为一致性验证引擎，可将现有后端迁移至 Cloudflare Workers、D1、KV、R2、Queues 与 Containers 并验证行为等价性。零运行时依赖，提供 CLI、MCP 服务器与 Agent Skills。MIT 开源。 | | 维护中 |
 | [memit](https://github.com/anonsaber/memit) | 给 AI 用的自托管 wiki，扁平字段合约 + 服务端审核，跑在 Cloudflare Workers + D1 上，MCP 接入 | <https://memit.motofans.club> | 维护中 |
 | [QuantForge MCP Hub](https://github.com/quantforge-data/quantforge-mcp-hub) | 基于 Cloudflare Workers 的免鉴权 Streamable HTTP 远程 MCP 沙盒与零依赖开源本地 MCP 服务器（域名 DNS/RDAP/SPF/DMARC 审计、学术论文/BibTeX、RSS 摘要、CSV/JSONL 去重与 PII 脱敏），附带 7 套 MIT 协议 BYOK n8n 工作流模板，固定成本 $0。 | <https://quantforge-hub.quantforge-data.workers.dev> | 维护中 |
+| [Cloud Egress & R2 2027 FinOps Guard](https://github.com/pjrpjr/cloud-egress-finops-guard) | 零依赖 Python FinOps CLI 与 Infracost GitHub Action，基于精确分数对比 AWS/GCP 出网税、Cloudflare R2 2027（+23.3% 存储调价）与 Backblaze B2 Bandwidth Alliance 成本，自动生成 Terraform HCL 迁移补丁。 | [在线计算器](https://empire.fastmesh.dev/egress) | 正常 |
 
 ## 文章
 
