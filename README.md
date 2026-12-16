@@ -336,6 +336,7 @@
 | [memit](https://github.com/anonsaber/memit) | 给 AI 用的自托管 wiki，扁平字段合约 + 服务端审核，跑在 Cloudflare Workers + D1 上，MCP 接入 | <https://memit.motofans.club> | 维护中 |
 | [QuantForge MCP Hub](https://github.com/quantforge-data/quantforge-mcp-hub) | 基于 Cloudflare Workers 的免鉴权 Streamable HTTP 远程 MCP 沙盒与零依赖开源本地 MCP 服务器（域名 DNS/RDAP/SPF/DMARC 审计、学术论文/BibTeX、RSS 摘要、CSV/JSONL 去重与 PII 脱敏），附带 7 套 MIT 协议 BYOK n8n 工作流模板，固定成本 $0。 | <https://quantforge-hub.quantforge-data.workers.dev> | 维护中 |
 | [Cloud Egress & R2 2027 FinOps Guard](https://github.com/pjrpjr/cloud-egress-finops-guard) | 零依赖 Python FinOps CLI 与 Infracost GitHub Action，基于精确分数对比 AWS/GCP 出网税、Cloudflare R2 2027（+23.3% 存储调价）与 Backblaze B2 Bandwidth Alliance 成本，自动生成 Terraform HCL 迁移补丁。 | [在线计算器](https://empire.fastmesh.dev/egress) | 正常 |
+| [AI Relay](https://github.com/MoyuFamily/ai-relay) | 轻量个人多中转 AI API 网关，基于 Cloudflare Workers（KV + D1）可一键免费部署，也支持 Vercel、Docker 与零依赖本地 CLI。同时提供 OpenAI（含 `/v1/responses`）、Claude（`/v1/messages`）与 Gemini 原生（`/v1beta`）三协议互通，适配 Claude Code / Codex / Antigravity；支持多中转站（NewAPI/OneAPI）分级路由、429 冷却、402/401 自动隔离、统一余额探测与免登录在线演示。MIT 开源。 | <https://airelay.moyuday.com/demo> | 维护中 |
 
 ## 文章
 
