@@ -420,6 +420,7 @@
 | [prisma-on-cloudflare-workers](https://www.prisma.io/docs/guides/deployment/cloudflare-workers)                                | 本文介绍了如何在 Cloudflare Worker 中使用 Prisma ORM，通过 nodejs_compat 标志在 fetch 处理程序中查询 PostgreSQL（包括 Prisma Postgres），并使用 Wrangler 部署。                                                                                                        |                                                                                              | 有效中       |
 | [Markdown Chess](https://github.com/DBordeleau/markdown-chess) | 在 GitHub README 里运行的国际象棋。访客直接点击棋盘图片来走棋，利用 HTML 的 ismap 属性实现，无需 JavaScript。一个 Worker 把棋盘渲染成 SVG，对局保存在 Durable Object 中，免费套餐即可自行部署。 | <https://github.com/DBordeleau> | 维护中 |
 | [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) | 跑在 Cloudflare Workers 上的 Telegram 机器人（Workers、KV、D1、Cron、Workers AI）：买币前检查 Solana 或 EVM 代币的貔貅风险、买卖税、合约权限、持币集中度和流动性锁定，流动性下降时在群里提醒。只用免费数据源，MIT 开源。 |  | 维护中 |
+| [Reddit Lead Finder](https://github.com/Balance0014/reddit-lead-finder) | 用 Cloudflare Workers AI 的 Chrome 扩展：在 Reddit 上找正为你的产品所解决的问题发愁的帖子，用你自己 Cloudflare 账号里的 Workers AI 起草回复，由你修改后自己发。MIT 开源。 |  | 维护中 |
 
 ## 教程
 
