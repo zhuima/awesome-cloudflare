@@ -341,6 +341,7 @@
 | [KDP & AI-GEO Preflight Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) | 基于 Cloudflare Workers 的 MIT 开源 Amazon KDP 出版预检与 `/llms.txt` AI-GEO / EU AI Act Article 50 审计微 API；内置防 SSRF 多跳重定向校验与流式读取上限，附 OpenAPI 3.1 规范。 | <https://kdp-geo-micro-api.f76560453.workers.dev/health> | 维护中 |
 | [AutoHorse](https://github.com/autohorsetoplab/autohorse) | 基于 Cloudflare Workers + Static Assets + D1 构建的零成本自动化效率手册、XKCD 1205 脚本回本计算器与 GitHub 动态工单卡片生成器，支持纸质/暗黑双主题 SVG 边缘缓存与免登录一键嵌入 README。 | <https://autohorse.top> | 维护中 |
 | [Forge](https://github.com/pixie-agent/forge) | 基于 Cloudflare Workers（D1/KV/R2）的 AI 建站工具：用自然语言描述需求，编程智能体规划并写出多文件 React 站点，可以对话式修改、回退版本、导出源码，一键发布到 app.1forgen.site 的子域名。注册送 5 积分，按积分付费。源码公开（PolyForm Noncommercial 1.0.0），可自部署，商用需授权。 | <https://app.1forgen.site/> | 维护中 |
+| [77eggs Pricing Packs](https://github.com/77eggsdotcom/pricing-packs) | 开源（MIT）声明式云与 AI 定价包及零依赖 Node CLI/SDK（`@77eggs/pricing-packs`），覆盖 Cloudflare Workers、D1、R2（含 2027 计费方案）、Durable Objects、KV、Queues、Images、Stream、Vectorize 与 Workers AI，内置高精度十进制一致性测试与免登录在线计算器。 | <https://77eggs.com/calculators/cloudflare-full-stack> | 维护中 |
 
 ## 文章
 
