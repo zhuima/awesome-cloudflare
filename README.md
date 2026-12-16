@@ -149,6 +149,7 @@
 | [EdgePay](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal) | 基于 Cloudflare Workers + Hono + D1 + PayPal Business Orders API v2 的轻量级 USD 收款 SaaS 脚手架，无需 Stripe 即可面向全球收款。仓库免费开源 PayPal 兼容 CSP 安全头辅助代码与服务端 Capture 校验清单，完整模板一次付费 $19。 | <https://edgepay.feedmycode.com> | 维护中 |
 | [Sextant](https://github.com/AllureCurtain/sextant) | Cloudflare 原生开源 SaaS 模板（MIT）：TanStack Start + Hono + Better Auth + Stripe，独立 Astro 内容站做 SEO/GEO（sitemap/llms.txt/Pagefind），D1 或 PostgreSQL + Drizzle，R2/KV/Queues/Cron，可选 PostHog、Ghost、Chatwoot，CLI 一键创建独立项目。 | <https://sextant.785777.xyz> | 维护中 |
 | [DeepSpace](https://github.com/deepdotspace/deepspace) | 基于 Cloudflare Workers + Durable Objects 的实时协作应用 SDK：认证与角色、实时数据同步、消息、文件存储、支付，一条命令部署到 app.space。 | <https://deep.space> | 维护中 |
+| [SaaSy Land](https://github.com/saasyland/saasyland.com) | 全栈 TanStack Start (React 19) SaaS 起步套件，即 saasyland.com 的网站源码，运行在 Cloudflare Workers 上，使用 D1 + KV + R2 + Analytics Engine，用 Cloudflare 的 cf CLI 管理。内置 Better Auth（邮箱密码、GitHub / Google 登录、两步验证、角色与管理后台）、Polar 支付（Merchant of Record）、Resend 邮件、Drizzle ORM、Fumadocs 文档、9 种语言、Playwright 端到端测试和 100% 测试覆盖率。网站代码为 MIT 协议（编辑内容与美术素材除外）；生成新项目的 CLI 为付费产品。 | <https://saasyland.com> | 维护中 |
 
 ## 短链
 
