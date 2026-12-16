@@ -332,6 +332,7 @@
 | [linkpeek](https://github.com/thegruber/linkpeek) | 轻量的链接预览 / Open Graph 元数据提取库，可直接在 Cloudflare Workers 中运行（也支持 Node、Bun、Deno、Vercel Edge）。只有一个运行时依赖，读到 `</head>` 就停止下载，自动识别 GBK、Shift_JIS 等编码，校验每一次重定向并默认拦截内网 IP（防 SSRF）。MIT 开源。 | <https://linkpeek.js.org> | 维护中 |
 | [BugSnap](https://github.com/karancdev/bugsnap) | 18 KB 零依赖开源（MIT）网页 Bug 上报小组件，基于 Cloudflare Workers + D1 + Pages（$0 免费额度可运行）或 Node 自托管。平时完全隐藏，仅在 JS 崩溃、死点击、API 失败或页面卡顿时弹出；截图前自动遮罩密码、邮箱、银行卡和支付 iframe，支持一键复制 Markdown 给 Claude Code / Cursor / Codex，或转发至 GitHub Issues / Slack / Discord / Webhook。 | <https://getbugsnap.pages.dev> | 维护中 |
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | 面向 AI 代理的后端边缘迁移与行为一致性验证引擎，可将现有后端迁移至 Cloudflare Workers、D1、KV、R2、Queues 与 Containers 并验证行为等价性。零运行时依赖，提供 CLI、MCP 服务器与 Agent Skills。MIT 开源。 | | 维护中 |
+| [memit](https://github.com/anonsaber/memit) | 给 AI 用的自托管 wiki，扁平字段合约 + 服务端审核，跑在 Cloudflare Workers + D1 上，MCP 接入 | <https://memit.motofans.club> | 维护中 |
 
 ## 文章
 
