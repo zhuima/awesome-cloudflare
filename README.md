@@ -298,6 +298,7 @@
 | [Waflare](https://github.com/ridloabelian/waflare) | 基于单个 Cloudflare Worker + Durable Objects + D1 构建的零运行时依赖自托管 WhatsApp 操作系统：集成 24h CRM 收件箱、28 工具双模式 MCP 服务器（Streamable HTTP + stdio/Glama）、Workers AI Whisper/TTS 语音管线与 Cloudflare Plexi 密钥透明度审计。MIT 开源。 | <https://ridlo.id/waflare> | 维护中 |
 | [siteprobe](https://github.com/saimulft/siteprobe) | 零依赖的网站安全头检查与扫描工具，约 100 项安全、SEO 和速度检查，可作为 CLI 或库运行在 Cloudflare Workers、Node、Deno 和 Bun 上。 | <https://oss.saimulislam.com/siteprobe/> | 维护中 |
 | [redirect-lint](https://github.com/saimulft/redirect-lint) | Cloudflare Pages `_redirects` 重定向规则检查工具：发现循环、重定向链和冲突，并把每条重定向链压平为一跳。 | <https://oss.saimulislam.com/redirect-lint/> | 维护中 |
+| [sendm8](https://github.com/m8team/sendmate) | 免费开源的表单后端（Form Backend），基于 Cloudflare Workers、D1、R2 与 Workers AI 构建，全部运行在 Cloudflare 免费套餐内。把任意 HTML 表单的 action 指向 `https://sendm8.com/f/你的邮箱` 即可使用，无需注册；登录后提供收件箱、CSV 导出、AI 垃圾信息过滤，以及邮件、Discord、Slack、Telegram 和签名 Webhook 推送。可部署到自己的 Cloudflare 账号，也可用 Docker 自托管。AGPL-3.0 开源。 | <https://sendm8.com> | 维护中 |
 
 ## 文章
 
