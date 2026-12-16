@@ -355,6 +355,7 @@
 | [Webin x402 MCP Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) | 基于 Cloudflare Workers 的零冷启动 MCP (Streamable HTTP & Stdio) 与 x402 (Base USDC) 微付费智能网关，内置 `<1ms` 提示词注入/隐藏 Unicode 防火墙、GitHub/DNS/OSV 安全审计、URL 转 Markdown 与交互式免费预览 Playground。 | [Playground](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/) | 维护中 |
 | [Holosol](https://github.com/staccDOTsol/holosol-iaas) | 基于 Cloudflare Workers + KV + Durable Objects 与自建节点构建的多链 HTTP 402 (x402 v2) SuperRPC、实时 SSE Pulse 流（`/pulse`）及 Streamable HTTP MCP 网关，覆盖 Solana 与 13 条 EVM 主网及 11 个链上可验证策略源，免 API Key 按次 USDC 结算，MIT 开源可自部署。 | <https://holosol.xyz/mcp> | 维护中 |
 |[FreeWebApp](https://freewebapp.pages.dev/)|90+ free online tools in one place: PDF tools, image and video editors, whiteboard, file viewer, developer utilities, converters and generators. No signup, runs in your browser, hosted on Cloudflare Pages.|<https://freewebapp.pages.dev/>|Actively maintained|
+| [Onyxcine PDF API & MCP](https://github.com/THANGHYPER/onyxcine-pdf-mcp) | 运行在 Cloudflare Workers 边缘节点的无 Chromium HTML/Markdown/JSON 转 PDF 与 1200x630 OG 图生成 API（含 50 次/月沙盒、零依赖 MIT MCP Server 与 n8n 工作流套件，无需运维 Puppeteer/Gotenberg 容器）。 | <https://onyxcine.com/pdf> | 维护中 |
 
 ## 文章
 
