@@ -354,6 +354,7 @@
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | 基于 Cloudflare Workers + KV 的 100% 免费 AI 推理网关（MIT 开源），兼容 OpenAI、Anthropic 和 MCP（18 个内置工具），聚合 20+ 免费模型提供配额自动切换、余量均衡、Cron 自愈恢复和深度研究。 | <https://thesentientproject.github.io/> | 维护中 |
 | [Webin x402 MCP Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) | 基于 Cloudflare Workers 的零冷启动 MCP (Streamable HTTP & Stdio) 与 x402 (Base USDC) 微付费智能网关，内置 `<1ms` 提示词注入/隐藏 Unicode 防火墙、GitHub/DNS/OSV 安全审计、URL 转 Markdown 与交互式免费预览 Playground。 | [Playground](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/) | 维护中 |
 | [Holosol](https://github.com/staccDOTsol/holosol-iaas) | 基于 Cloudflare Workers + KV + Durable Objects 与自建节点构建的多链 HTTP 402 (x402 v2) SuperRPC、实时 SSE Pulse 流（`/pulse`）及 Streamable HTTP MCP 网关，覆盖 Solana 与 13 条 EVM 主网及 11 个链上可验证策略源，免 API Key 按次 USDC 结算，MIT 开源可自部署。 | <https://holosol.xyz/mcp> | 维护中 |
+|[FreeWebApp](https://freewebapp.pages.dev/)|90+ free online tools in one place: PDF tools, image and video editors, whiteboard, file viewer, developer utilities, converters and generators. No signup, runs in your browser, hosted on Cloudflare Pages.|<https://freewebapp.pages.dev/>|Actively maintained|
 
 ## 文章
 
