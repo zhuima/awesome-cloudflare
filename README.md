@@ -347,6 +347,7 @@
 | [77eggs Pricing Packs](https://github.com/77eggsdotcom/pricing-packs) | 开源（MIT）声明式云与 AI 定价包及零依赖 Node CLI/SDK（`@77eggs/pricing-packs`），覆盖 Cloudflare Workers、D1、R2（含 2027 计费方案）、Durable Objects、KV、Queues、Images、Stream、Vectorize 与 Workers AI，内置高精度十进制一致性测试与免登录在线计算器。 | <https://77eggs.com/calculators/cloudflare-full-stack> | 维护中 |
 | [EXSPEEDITE Freight MCP & Agentic Edge](https://github.com/stjmelliott/exspeedite-freight-mcp) | Deployed on Cloudflare Pages Functions: zero-auth, strictly read-only Streamable HTTP MCP v1.5.0 (24 North America freight/EDI/IFTA/FMCSA tools), A2A v1.0 JSON-RPC (`/a2a`), Microsoft NLWeb (`/ask`), and Edge Markdown (`Accept: text/markdown`) negotiation. MIT licensed, 132.7 ms avg live latency. | <https://exspeedite.com/agentic-web-discovery> | 维护中 |
 | [EU B2B Compliance & Factur-X API](https://github.com/usernamap/eu-b2b-compliance-mcp) | 基于 Cloudflare Workers 构建的零依赖欧洲/法国 2026 B2B 合规与 Factur-X PDF/A-3 电子发票 REST API 及远程 MCP / A2A 服务器。支持 31 国欧盟 VAT 校验、实时 VIES Art. 138 凭证、法国 INSEE SIRENE、SEPA IBAN 与 JSON 转 EN 16931 CII/Peppol UBL XML 生成，零数据留存并附 SHA-256 审计回执，提供免注册沙箱。 | <https://compliance.bltech.tech/> | 维护中 |
+| [wrangler-local-mcp](https://github.com/xudukongju/wrangler-local-mcp) | 只读本地 MCP 服务器与诊断 CLI，无需运行 `wrangler dev` 即可离线检查 `.wrangler/state/v3` 本地状态（D1、KV、R2、Durable Objects、Observability traces），并提供绑定预检。MIT 开源。 | <https://www.npmjs.com/package/wrangler-local-mcp> | 维护中 |
 
 ## 文章
 
