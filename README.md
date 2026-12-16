@@ -409,6 +409,7 @@
 | [Fullbleed](https://github.com/fullbleed-engine/fullbleed-node) | 在 Cloudflare Workers 中通过打包的 WebAssembly 引擎，将 HTML/CSS 或组件生成 PDF；附带字体、可编辑的发票示例及输出检查。MIT 开源。 | <https://docs.fullbleed.dev/guides/cloudflare-pdf/> | 维护中 |
 | [万象棋谱 WXHub](https://wxq.whatsyour.fun) | 部署在 Cloudflare 上的《王者万象棋》非官方玩家工具站，提供英雄与装备图鉴、阵容编辑器、站位模拟器和 Buff 词典，免费且无需登录。 | <https://wxq.whatsyour.fun> | 维护中 |
 | [Rowflare](https://github.com/rowflare/rowflare) | 开源（AGPL-3.0）的 Airtable 替代品，部署在你自己的 Cloudflare 账号上：每个 base 是一个 SQLite Durable Object，支持表格、看板、日历、时间线视图，Airtable 语法公式、自动化、AI 字段、REST API 和 MCP。整个团队只需 Workers Paid（$5/月）。 | <https://app.rowflare.com/demo> | 维护中 |
+| [prisma-on-cloudflare-workers](https://www.prisma.io/docs/guides/deployment/cloudflare-workers)                                | 本文介绍了如何在 Cloudflare Worker 中使用 Prisma ORM，通过 nodejs_compat 标志在 fetch 处理程序中查询 PostgreSQL（包括 Prisma Postgres），并使用 Wrangler 部署。                                                                                                        |                                                                                              | 有效中       |
 
 ## 教程
 
