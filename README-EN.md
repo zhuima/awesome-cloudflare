@@ -135,6 +135,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [GeoScore](https://github.com/sprawf/geoscore) | Free, open-source SEO & AI visibility audit tool. 39 checks covering technical SEO, Core Web Vitals, E-E-A-T signals, structured data, and GEO (AI citation) signals. Checks whether ChatGPT, Perplexity & Gemini would cite your site. No login, no tracking. Built entirely on Cloudflare Workers + Pages. | <https://geoscoreapp.pages.dev> | Maintaining |
 | [Dozokit Analytics](https://github.com/dozokit/analytics) | Cookie-free web analytics in one Worker and a D1 database, deployed into your own Cloudflare account with the Deploy to Cloudflare button. No IP stored; goals, utm tags, and visits from AI assistants (ChatGPT, Claude, Perplexity) sorted into their own channel. The free Workers plan covers about 9,000 pageviews a day. AGPL-3.0. | <https://dozokit.com/analytics> | Maintaining |
 | [Replayowl](https://github.com/replayowl/replayowl) | Self-hosted website session recording and replay. Runs on Cloudflare Workers, with session summaries in D1/Postgres, recordings in R2/S3 and browser-side input masking. AGPL-3.0. | <https://replayowl.com/> | Maintaining |
+| [siteprobe](https://github.com/saimulft/siteprobe) | Zero-dependency security headers checker and website scanner with about 100 security, SEO and speed checks; runs as a CLI or library on Cloudflare Workers, Node, Deno and Bun. | <https://oss.saimulislam.com/siteprobe/> | Maintaining |
 
 ## Tunnel
 
@@ -313,6 +314,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Gateweave Track](https://github.com/gateweavehq/track) | Realtime issue tracker on one Worker, with a Durable Object per workspace, a copy in the browser that works offline, and an MCP server for AI agents. Deploy to Cloudflare button. AGPL-3.0 licensed. | <https://track-demo.gateweave.com> | Maintaining |
 | [Waflare](https://github.com/ridloabelian/waflare) | Self-hosted WhatsApp OS on a single Cloudflare Worker + Durable Objects + D1 with zero runtime deps: 24h CRM inbox, 28-tool dual-mode MCP server (Streamable HTTP + stdio/Glama), Workers AI Whisper/TTS voice pipeline, and Cloudflare Plexi E2EE Key Transparency auditor. MIT licensed. | <https://ridlo.id/waflare> | Maintaining |
 | [prisma-on-cloudflare-workers](https://www.prisma.io/docs/guides/deployment/cloudflare-workers) |Add Prisma ORM to a Cloudflare Worker and query PostgreSQL, including Prisma Postgres, from the fetch handler with the nodejs_compat flag, then deploy with Wrangler. | | Active |
+| [redirect-lint](https://github.com/saimulft/redirect-lint) | Redirect chain checker for Cloudflare Pages `_redirects` files: finds loops, chains and clashes, and flattens every chain to one hop. | <https://oss.saimulislam.com/redirect-lint/> | Maintaining |
 
 
 ## Tutorials

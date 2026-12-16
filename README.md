@@ -296,6 +296,8 @@
 | [API Screenshot](https://github.com/matbrons/api-screenshot) | 基于 Cloudflare Workers + Browser Rendering 的开源截图 API，也可用 Docker 部署。整页截图，自动去除 Cookie 弹窗、弹出层、聊天窗口和广告；遇到验证码或拦截页时返回错误而不是截图。支持一键部署、API 密钥、签名链接、缓存、PDF 和 MCP。MIT 开源。 | <https://apiscreenshot.com> | 维护中 |
 | [No Stairs Please](https://nostairsplease.com/) | 基于 Cloudflare Workers + D1 + OAuth 2.1 构建的北美独立音乐演出场地目录与巡演路线 MCP 服务器，支持按载入无障碍条件、容量和驾驶时间查询并直接通过 `/mcp` 接入 AI 助手。 | <https://nostairsplease.com/mcp> | 维护中 |
 | [Waflare](https://github.com/ridloabelian/waflare) | 基于单个 Cloudflare Worker + Durable Objects + D1 构建的零运行时依赖自托管 WhatsApp 操作系统：集成 24h CRM 收件箱、28 工具双模式 MCP 服务器（Streamable HTTP + stdio/Glama）、Workers AI Whisper/TTS 语音管线与 Cloudflare Plexi 密钥透明度审计。MIT 开源。 | <https://ridlo.id/waflare> | 维护中 |
+| [siteprobe](https://github.com/saimulft/siteprobe) | 零依赖的网站安全头检查与扫描工具，约 100 项安全、SEO 和速度检查，可作为 CLI 或库运行在 Cloudflare Workers、Node、Deno 和 Bun 上。 | <https://oss.saimulislam.com/siteprobe/> | 维护中 |
+| [redirect-lint](https://github.com/saimulft/redirect-lint) | Cloudflare Pages `_redirects` 重定向规则检查工具：发现循环、重定向链和冲突，并把每条重定向链压平为一跳。 | <https://oss.saimulislam.com/redirect-lint/> | 维护中 |
 
 ## 文章
 
