@@ -470,6 +470,7 @@
 | [HelpPuff](https://github.com/knowtific/helppuff) | 开源的网站 AI 客服聊天组件，一条命令部署到你自己的 Cloudflare 账户：Workers + Workers AI 回答访客问题，自动抓取你的网站建立知识库（D1 全文检索 + Vectorize），Durable Objects 实现人工接管的实时聊天，并附带对话与线索管理后台。默认配置可在 Workers 免费套餐运行。MIT 开源。 | <https://knowtific.github.io/helppuff/> | 维护中 |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | 部署在 Cloudflare Pages、Workers 与 Workers AI 上的自主多智能体 AI 营销助手，支持抓取 Meta 广告库并并行运行 4 个 AI 代理（文案、分析、策略、审计）生成营销报告面板。MIT 开源。 | <https://main.ads-dashboard-4ce.pages.dev> | 维护中 |
 | [Play Size Comparison](https://playsizecomparison.com/) | 基于 Cloudflare Workers + R2 边缘托管的 3D 真实比例尺视觉估算与 1:1 尺寸对比实验室：涵盖 269 项真实测量物体/恐龙/建筑/行星与 84 个等面积国家投影，支持 7 语种、零广告课堂嵌入与 CC0 开源数据集 [real-world-scale-247](https://github.com/soler-yang/real-world-scale-247)。 | <https://playsizecomparison.com/> | 维护中 |
+| [Signal Brief（信号早报）](https://github.com/ChengTang1205/signal-brief) | 零成本无服务器中英双语财经与 AI 情报终端，基于 Cloudflare Pages + 3 个 Workers（实时行情与技术指标、7 工具免鉴权 Remote MCP、D1 独立访客统计与邮件订阅）+ GitHub Actions 构建，聚合 116 全球信源、45 资产 K 线、每日双人 AI 播客与 45 标的 SEO 页面，MIT 开源。 | <https://signal-brief-e8i.pages.dev> | 维护中 |
 
 ## 教程
 
