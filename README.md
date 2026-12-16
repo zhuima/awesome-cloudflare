@@ -350,6 +350,7 @@
 | [wrangler-local-mcp](https://github.com/xudukongju/wrangler-local-mcp) | 只读本地 MCP 服务器与诊断 CLI，无需运行 `wrangler dev` 即可离线检查 `.wrangler/state/v3` 本地状态（D1、KV、R2、Durable Objects、Observability traces），并提供绑定预检。MIT 开源。 | <https://www.npmjs.com/package/wrangler-local-mcp> | 维护中 |
 | [HailBytes Security MCP](https://github.com/HailBytes/security-mcp) | 基于 Cloudflare Workers 的远程 MCP 服务器，提供 21 个只读安全工具：CVSS 评分、CVE 查询（含 CISA KEV 与 EPSS）、SBOM 漏洞扫描与比对、网站安全响应头与 CSP 评级、SPF/DKIM/DMARC 检查及 MCP 配置安全扫描。工具调用需自备 RapidAPI Key（各 API 有免费 Basic 套餐），也可本地以 stdio 运行。MIT 开源。 | <https://hailbytes.com/mcp/> | 维护中 |
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | 基于 Cloudflare Workers + KV 的 100% 免费 AI 推理网关（MIT 开源），兼容 OpenAI、Anthropic 和 MCP（18 个内置工具），聚合 20+ 免费模型提供配额自动切换、余量均衡、Cron 自愈恢复和深度研究。 | <https://thesentientproject.github.io/> | 维护中 |
+| [Webin x402 MCP Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) | 基于 Cloudflare Workers 的零冷启动 MCP (Streamable HTTP & Stdio) 与 x402 (Base USDC) 微付费智能网关，内置 `<1ms` 提示词注入/隐藏 Unicode 防火墙、GitHub/DNS/OSV 安全审计、URL 转 Markdown 与交互式免费预览 Playground。 | [Playground](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/) | 维护中 |
 
 ## 文章
 
