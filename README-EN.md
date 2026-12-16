@@ -89,6 +89,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [cloudmail](https://github.com/cloudmail-hq/cloudmail) | Team mailbox on your own Cloudflare account: multi-domain send and receive, web client, AI assistant, an MCP server ([email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)), CLI, SDKs and webhooks, built on Workers, Durable Objects, R2 and Email Routing. | <https://trycloudmail.com/> | Maintaining |
 | [edgepost](https://github.com/gyq901545-rgb/edgepost) | Self-hosted mail domain on Cloudflare Workers + D1: catch-all inbound storage, automatic OTP verification-code extraction, HMAC-authenticated webmail, scoped agent tokens, and a remote MCP server for AI agents. | | Maintaining |
 | [flaremail](https://github.com/sakibhasandev/flaremail) | Open-source email for many domains and mailboxes that runs entirely in your own Cloudflare account: mail arrives through Email Routing, is stored in Durable Objects and R2, and goes out through Email Sending. Web inbox, IMAP, POP3 and SMTP for mail apps through a small proxy, and an HTTP API with webhooks. MIT. | | Maintaining |
+| [Ownsend](https://github.com/ownsend-dev/ownsend) | Self-hosted transactional email on Cloudflare Email Service with a Resend-compatible send API: an API key per app, a log of every message, webhooks, templates, inbound routing rules and a suppression list filled from bounces. One Worker with D1, KV, R2 and Queues, all in your own account; MIT-licensed. | <https://ownsend.dev> | Maintaining |
 
 ## Blog
 

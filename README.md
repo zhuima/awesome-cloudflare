@@ -109,6 +109,7 @@
 | [cloudmail](https://github.com/cloudmail-hq/cloudmail) | 部署在你自己 Cloudflare 账户上的团队邮箱：多域名收发邮件、网页客户端、AI 助手、MCP 服务器（[email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)）、CLI、SDK 和 Webhook，基于 Workers、Durable Objects、R2 和 Email Routing。 | <https://trycloudmail.com/> | 维护中 |
 | [EdgePost](https://github.com/gyq901545-rgb/edgepost) | 基于 Cloudflare Workers + Email Routing + D1 + R2 的自托管多域名邮箱，支持完整 Webmail、多发信通道（Resend/Brevo/Mailgun/SES）、AI 摘要翻译及 AI Agent 专用 API 与 Remote/stdio MCP Server（验证码/验证链接长轮询提取、提示词注入清洗）。 | | 维护中 |
 | [flaremail](https://github.com/sakibhasandev/flaremail) | 部署在你自己 Cloudflare 账户里的开源邮箱，支持多个域名和邮箱：经 Email Routing 收信，存入 Durable Objects 和 R2，经 Email Sending 发信。提供网页收件箱，通过一个小型代理支持 IMAP、POP3、SMTP 邮件客户端，并提供 HTTP API 和 Webhook。MIT。 | | 维护中 |
+| [Ownsend](https://github.com/ownsend-dev/ownsend) | 自托管的事务邮件服务，基于 Cloudflare Email Service，发信 API 兼容 Resend：每个应用独立的 API Key、完整的发信日志、Webhook、模板、收信路由规则，以及根据退信自动维护的抑制名单。单个 Worker 加 D1、KV、R2 和 Queues，全部运行在你自己的 Cloudflare 账号里，MIT 开源。 | <https://ownsend.dev> | 维护中 |
 
 
 ## 博客
