@@ -178,6 +178,7 @@
 | [FounderData](https://github.com/founderdata/founderdata) | 开源的网站与 iOS 分析工具，把每笔付款（Stripe、App Store、Dodo Payments、RevenueCat）对应到带来买家的那次访问。作为一个 Worker 加一个 D1 数据库运行在你自己的 Cloudflare 账号上，个人项目级别的流量下可用 Cloudflare 免费套餐。核心部分 MIT 许可。 | <https://founderdata.app> | 维护中 |
 | [ProofOfCite AI-Inflow](https://github.com/Lesnak1/proofofcite-ai-inflow) | 零依赖、无 Cookie 的 AI 爬虫与 AI 搜索引擎来源归因中间件，提供即插即用的 Cloudflare Worker 适配器。可识别 OAI-SearchBot、PerplexityBot、GPTBot、ClaudeBot 等爬虫及来自 ChatGPT、Perplexity、Claude、Gemini、Grok 的引荐访问，并配套免费的 Cloudflare WAF 403 与 /llms.txt 在线检测工具。MIT 开源。 | <https://proofofcite.com/tools/ai-crawler-checker> | 维护中 |
 | [FlarePanel](https://github.com/flarepanel-dev/flarepanel) | 开源、无 Cookie 的网站与产品分析（OpenPanel 的 Cloudflare 原生分支）：漏斗、留存、会话回放、AI 爬虫统计、来自 ChatGPT 等 AI 助手的访问归类，以及 MCP 服务器。基于 Workers + D1 + Durable Objects + R2，无需 ClickHouse/Postgres/Redis，可一键部署到自己的 Cloudflare 账号，也支持 Docker。AGPL-3.0。 | <https://flarepanel.dev/> | 维护中 |
+| [edge-funnel](https://github.com/ridloabelian/edge-funnel) | 基于 Cloudflare Workers + D1 + Cron Triggers 构建的无服务器第一方内容归因与同龄群组分析引擎（D+1/D+3/D+7）。支持无 Cookie 追踪、<10ms 智能跳转、<2KB 采集脚本与收入归因 Webhook。MIT 开源。 | | 维护中 |
 
 
 
@@ -261,6 +262,7 @@
 | [upbeat](https://github.com/Jubstaaa/upbeat) | 面向 UptimeRobot 的动态状态页，使用只读 API Key，无需数据库；提供 90 天可用率、响应时间、事件记录、徽章和 Atom 订阅。支持 Cloudflare Workers、Vercel 与 Docker。 | <https://status.webgooh.tech> | 维护中 |
 | [workerfuse](https://github.com/paymog/workerfuse) | 运行在 Cloudflare Workers 上的费用保险丝：每 5 分钟经 GraphQL Analytics API 读取用量，按标价估算每个 Worker 脚本的费用。某个脚本超过每小时或每日上限时，只给这个脚本部署一个 stub 版本（Durable Object 存储保留），并发邮件告警，其他 Worker 照常运行。覆盖 Workers、Durable Objects、D1、KV、R2、Queues、Workers AI 等，提供 MCP 服务器。MIT 开源，可一键自部署，也可用托管版。 | <https://workerfuse.com/> | 维护中 |
 | [ym-dash](https://github.com/YiMing918/ym-dash) | 自部署的站点状态总览面板（Pages + KV）：独立 Worker 每 30 分钟自动探活，记录可用率与掉线/恢复事件，站长可在页面上增删站点 | <https://dash.ymblog.cc.cd> | 维护中 |
+| [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 基于纯 Web Standard API 构建的零运行时依赖、100% 免费套餐多边缘服务器与 HTTP 可用性监控系统。同一份代码可部署到 Cloudflare Workers + D1（以及 Vercel/Netlify/Deno + Turso 或 Node 22），内置 365 天聚合统计、事件时间线、SVG 状态徽章与 Webhook 告警。MIT 开源。 | | 维护中 |
 
 ## 开发者工具
 
@@ -328,6 +330,7 @@
 | [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) | 基于 Cloudflare Workers 与 TypeScript 构建的远程 Streamable HTTP MCP 服务器（MIT 开源，可自部署），集成 x402 Base-USDC 按次计费、LLM 路由成本估算、CI 日志压缩与仓库安全初筛工具，并提供免费预览端点。 | <https://cf-x402-mcp.yan8925298.workers.dev/mcp> | 维护中 |
 | [linkpeek](https://github.com/thegruber/linkpeek) | 轻量的链接预览 / Open Graph 元数据提取库，可直接在 Cloudflare Workers 中运行（也支持 Node、Bun、Deno、Vercel Edge）。只有一个运行时依赖，读到 `</head>` 就停止下载，自动识别 GBK、Shift_JIS 等编码，校验每一次重定向并默认拦截内网 IP（防 SSRF）。MIT 开源。 | <https://linkpeek.js.org> | 维护中 |
 | [BugSnap](https://github.com/karancdev/bugsnap) | 18 KB 零依赖开源（MIT）网页 Bug 上报小组件，基于 Cloudflare Workers + D1 + Pages（$0 免费额度可运行）或 Node 自托管。平时完全隐藏，仅在 JS 崩溃、死点击、API 失败或页面卡顿时弹出；截图前自动遮罩密码、邮箱、银行卡和支付 iframe，支持一键复制 Markdown 给 Claude Code / Cursor / Codex，或转发至 GitHub Issues / Slack / Discord / Webhook。 | <https://getbugsnap.pages.dev> | 维护中 |
+| [edge-anything](https://github.com/ridloabelian/edge-anything) | 面向 AI 代理的后端边缘迁移与行为一致性验证引擎，可将现有后端迁移至 Cloudflare Workers、D1、KV、R2、Queues 与 Containers 并验证行为等价性。零运行时依赖，提供 CLI、MCP 服务器与 Agent Skills。MIT 开源。 | | 维护中 |
 
 ## 文章
 
@@ -450,6 +453,7 @@
 | [ploq-server](https://github.com/specialith/ploq-server) | Ploq（MuseScore 实时协作）的同步服务器：一个 Worker，每个共享乐谱一个 Durable Object，D1 存账号，R2 存乐谱。多人可同时编辑同一份乐谱，实时看到彼此的光标和选区。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://ploq.app> | 维护中 |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser, no signup, no watermark. | <https://pdfwordtools.pages.dev> | 维护中 |
 | [HelpPuff](https://github.com/knowtific/helppuff) | 开源的网站 AI 客服聊天组件，一条命令部署到你自己的 Cloudflare 账户：Workers + Workers AI 回答访客问题，自动抓取你的网站建立知识库（D1 全文检索 + Vectorize），Durable Objects 实现人工接管的实时聊天，并附带对话与线索管理后台。默认配置可在 Workers 免费套餐运行。MIT 开源。 | <https://knowtific.github.io/helppuff/> | 维护中 |
+| [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | 部署在 Cloudflare Pages、Workers 与 Workers AI 上的自主多智能体 AI 营销助手，支持抓取 Meta 广告库并并行运行 4 个 AI 代理（文案、分析、策略、审计）生成营销报告面板。MIT 开源。 | <https://main.ads-dashboard-4ce.pages.dev> | 维护中 |
 
 ## 教程
 

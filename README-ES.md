@@ -133,6 +133,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [counterscale](https://github.com/benvinegar/counterscale) | Counterscale es un rastreador y panel de análisis web simple, similar en efecto a umami, que puedes alojar tú mismo en Cloudflare. Está diseñado para ser fácil de desplegar y mantener, y tus costos operativos deberían ser casi nulos incluso bajo tráfico alto (asumiendo que el plan gratuito de Cloudflare puede manejar hasta 100,000 clics por día). | <https://counterscale.dev/> | En mantenimiento |
 | [Replayowl](https://github.com/replayowl/replayowl) | Grabación y reproducción de sesiones web autoalojada. Funciona en Cloudflare Workers, con resúmenes en D1/Postgres, grabaciones en R2/S3 y ocultación de entradas en el navegador. AGPL-3.0. | <https://replayowl.com/> | En mantenimiento |
 | [siteprobe](https://github.com/saimulft/siteprobe) | Verificador de cabeceras de seguridad y escáner de sitios web sin dependencias, con unas 100 comprobaciones de seguridad, SEO y velocidad; funciona como CLI o librería en Cloudflare Workers, Node, Deno y Bun. | <https://oss.saimulislam.com/siteprobe/> | En mantenimiento |
+| [edge-funnel](https://github.com/ridloabelian/edge-funnel) | Motor serverless de atribución de contenido first-party y analítica de cohortes de misma edad (D+1/D+3/D+7) en Cloudflare Workers + D1 + Cron Triggers. Seguimiento sin cookies con redirecciones <10ms, script de <2KB y webhooks de atribución de ingresos. Licencia MIT. | | En mantenimiento |
 
 ## Túneles
 
@@ -182,6 +183,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [ohstatus](https://github.com/oddinpay/ohstatus) | Preciosa página de estado y monitor de tiempo de actividad. Lista para producción nada más instalarla. | <https://status.oddinpay.com/> | Activo |
 | [FlareWatch](https://github.com/saminnet/flarewatch) | Monitoreo de disponibilidad, heartbeats para tareas cron y una página de estado que funcionan gratis en Cloudflare Workers. Revisa sitios web, APIs, puertos TCP, registros DNS y el vencimiento de dominios, y envía alertas a Slack, Discord, Telegram y más. | <https://demo.flarewatch.app/> | En mantenimiento |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Página de estado animada para UptimeRobot con clave API de solo lectura y sin base de datos. Incluye disponibilidad de 90 días, tiempos de respuesta, incidencias, insignias y Atom. Compatible con Workers, Vercel y Docker. | <https://status.webgooh.tech> | En mantenimiento |
+| [edge-pulse](https://github.com/ridloabelian/edge-pulse) | Monitor multi-edge de servidores y disponibilidad HTTP 100 % en plan gratuito, construido sobre Web Standard APIs sin dependencias de ejecución. Se despliega en Cloudflare Workers + D1 (y Vercel/Netlify/Deno + Turso o Node 22), con resúmenes de 365 días, historial de incidencias, insignias SVG y alertas webhook. Licencia MIT. | | En mantenimiento |
 
 
 ## Artículos
@@ -279,6 +281,8 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [Waflare](https://github.com/ridloabelian/waflare) | Sistema operativo autoalojado de WhatsApp en un solo Cloudflare Worker + Durable Objects + D1 sin dependencias de ejecución: bandeja CRM 24h, servidor MCP dual de 28 herramientas (Streamable HTTP + stdio/Glama), pipeline de voz Workers AI Whisper/TTS y auditor de transparencia de claves Cloudflare Plexi E2EE. Licencia MIT. | <https://ridlo.id/waflare> | En mantenimiento |
 | [redirect-lint](https://github.com/saimulft/redirect-lint) | Verificador de cadenas de redirecciones para archivos `_redirects` de Cloudflare Pages: detecta bucles, cadenas y conflictos, y reduce cada cadena a un solo salto. | <https://oss.saimulislam.com/redirect-lint/> | En mantenimiento |
 | [ploq-server](https://github.com/specialith/ploq-server) | Servidor de sincronización de Ploq, colaboración en tiempo real para MuseScore. Un Worker, un Durable Object por partitura compartida, D1 para las cuentas y R2 para las partituras; varias personas editan la misma partitura a la vez y ven los cursores de los demás. Botón Deploy to Cloudflare. Licencia AGPL-3.0. | <https://ploq.app> | En mantenimiento |
+| [edge-anything](https://github.com/ridloabelian/edge-anything) | Motor agéntico de migración y paridad de comportamiento para trasladar backends existentes a Cloudflare Workers, D1, KV, R2, Queues y Containers demostrando comportamiento equivalente. Sin dependencias de ejecución, con CLI, servidor MCP y Agent Skills. Licencia MIT. | | En mantenimiento |
+| [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Asistente autónomo de marketing con IA multiagente desplegado en Cloudflare Pages, Workers y Workers AI. Analiza Meta Ads Library y ejecuta 4 agentes paralelos (Copywriter, Analyst, Strategist, Auditor) en un panel web. Licencia MIT. | <https://main.ads-dashboard-4ce.pages.dev> | En mantenimiento |
 
 
 ## Tutoriales

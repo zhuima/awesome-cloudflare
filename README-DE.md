@@ -150,6 +150,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [deploy-mcp](https://github.com/alexpota/deploy-mcp) | Universeller Deployment-Tracker für KI-Assistenten mit Live-Status-Badges und Deployment-Überwachung, einschließlich Cloudflare Pages-Unterstützung. | https://deploy-mcp.io | Aktiv |
 | [FlareWatch](https://github.com/saminnet/flarewatch) | Uptime-Monitoring, Cron-Heartbeats und eine Statusseite, die kostenlos auf Cloudflare Workers laufen. Prüft Websites, APIs, TCP-Ports, DNS-Einträge und den Ablauf von Domains und sendet Alarme an Slack, Discord, Telegram und mehr. | <https://demo.flarewatch.app/> | Wird gewartet |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Animierte UptimeRobot-Statusseite mit schreibgeschütztem API-Schlüssel und ohne Datenbank. Mit 90-Tage-Verfügbarkeit, Antwortzeiten, Vorfällen, Badges und Atom-Feed. Läuft auf Workers, Vercel oder Docker. | <https://status.webgooh.tech> | Wird gewartet |
+| [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100 % Free-Tier-Multi-Edge-Server- und HTTP-Uptime-Monitor auf reinen Web-Standard-APIs ohne Laufzeitabhängigkeiten. Läuft auf Cloudflare Workers + D1 (sowie Vercel/Netlify/Deno + Turso oder Node 22) mit 365-Tage-Rollups, Vorfall-Zeitleiste, SVG-Status-Badges und Webhook-Alarmen. MIT-Lizenz. | | Wird gewartet |
 
 ## Artikel
 
@@ -250,6 +251,9 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [siteprobe](https://github.com/saimulft/siteprobe) | Abhängigkeitsfreier Security-Header-Checker und Website-Scanner mit rund 100 Prüfungen zu Sicherheit, SEO und Geschwindigkeit; läuft als CLI oder Bibliothek auf Cloudflare Workers, Node, Deno und Bun. | <https://oss.saimulislam.com/siteprobe/> | Wird gewartet |
 | [redirect-lint](https://github.com/saimulft/redirect-lint) | Prüft Redirect-Ketten in `_redirects`-Dateien von Cloudflare Pages: findet Schleifen, Ketten und Konflikte und verkürzt jede Kette auf einen Sprung. | <https://oss.saimulislam.com/redirect-lint/> | Wird gewartet |
 | [ploq-server](https://github.com/specialith/ploq-server) | Sync-Server für Ploq, Echtzeit-Zusammenarbeit für MuseScore. Ein Worker, ein Durable Object pro geteilter Partitur, D1 für Konten und R2 für die Partituren; mehrere Personen bearbeiten dieselbe Partitur gleichzeitig und sehen die Cursor der anderen. Deploy-to-Cloudflare-Button. AGPL-3.0-Lizenz. | <https://ploq.app> | Wird gewartet |
+| [edge-funnel](https://github.com/ridloabelian/edge-funnel) | Serverlose First-Party-Content-Attribution und Same-Age-Kohortenanalyse (D+1/D+3/D+7) auf Cloudflare Workers + D1 + Cron Triggers. Cookie-freies Tracking mit <10ms Smart-Redirects, <2KB Collector-Skript und Umsatz-Attribution per Webhook. MIT-Lizenz. | | Wird gewartet |
+| [edge-anything](https://github.com/ridloabelian/edge-anything) | Agentische Migrations- und Verhaltensparitäts-Engine für den Umzug bestehender Backends auf Cloudflare Workers, D1, KV, R2, Queues und Containers mit Nachweis gleicher Funktionalität. Ohne Laufzeitabhängigkeiten, inkl. CLI, MCP-Server und Agent Skills. MIT-Lizenz. | | Wird gewartet |
+| [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Autonomer Multi-Agenten-KI-Marketingassistent auf Cloudflare Pages, Workers und Workers AI. Analysiert die Meta Ads Library mit 4 parallelen KI-Agenten (Copywriter, Analyst, Strategist, Auditor) in einem Web-Dashboard. MIT-Lizenz. | <https://main.ads-dashboard-4ce.pages.dev> | Wird gewartet |
 
 
 ## Tutorials
