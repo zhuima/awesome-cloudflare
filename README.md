@@ -181,6 +181,7 @@
 | [ProofOfCite AI-Inflow](https://github.com/Lesnak1/proofofcite-ai-inflow) | 零依赖、无 Cookie 的 AI 爬虫与 AI 搜索引擎来源归因中间件，提供即插即用的 Cloudflare Worker 适配器。可识别 OAI-SearchBot、PerplexityBot、GPTBot、ClaudeBot 等爬虫及来自 ChatGPT、Perplexity、Claude、Gemini、Grok 的引荐访问，并配套免费的 Cloudflare WAF 403 与 /llms.txt 在线检测工具。MIT 开源。 | <https://proofofcite.com/tools/ai-crawler-checker> | 维护中 |
 | [FlarePanel](https://github.com/flarepanel-dev/flarepanel) | 开源、无 Cookie 的网站与产品分析（OpenPanel 的 Cloudflare 原生分支）：漏斗、留存、会话回放、AI 爬虫统计、来自 ChatGPT 等 AI 助手的访问归类，以及 MCP 服务器。基于 Workers + D1 + Durable Objects + R2，无需 ClickHouse/Postgres/Redis，可一键部署到自己的 Cloudflare 账号，也支持 Docker。AGPL-3.0。 | <https://flarepanel.dev/> | 维护中 |
 | [edge-funnel](https://github.com/ridloabelian/edge-funnel) | 基于 Cloudflare Workers + D1 + Cron Triggers 构建的无服务器第一方内容归因与同龄群组分析引擎（D+1/D+3/D+7）。支持无 Cookie 追踪、<10ms 智能跳转、<2KB 采集脚本与收入归因 Webhook。MIT 开源。 | | 维护中 |
+| [A7s](https://github.com/A7s-AI/a7s) | 为 AI Agent 时代打造的轻量级（`< 2 KB`）网站与 AI 爬虫分析工具：原生接入 Cloudflare 边缘日志永久归档非 JS AI 爬虫（GPTBot/ClaudeBot/PerplexityBot）与 `4xx`/`5xx` 路径，交叉比对 Google Search Console 自然点击、收入归因与 41 工具远程 MCP（`https://a7s.ai/mcp`）；配套 MIT 开源离线代码审计与爬虫体检套件。 | <https://a7s.ai/zh/share/demo> | 维护中 |
 
 
 
