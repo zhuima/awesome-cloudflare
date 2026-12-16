@@ -323,6 +323,7 @@
 | [ShipCheck](https://github.com/buiphucminhtam/shipcheck-cli) | 基于 Cloudflare Workers + D1 构建的开源（MIT）5 秒上线前诊断 CLI 与免费网页扫描工具，检测 HTTP 安全头（HSTS/CSP/XFO）、`/llms.txt` 与 AI 爬虫策略、OpenGraph 卡片可达性及技术 SEO，无需注册。 | <https://shipcheck.feedmycode.com> | 维护中 |
 | [ym-cf-panel](https://github.com/YiMing918/ym-cf-panel) | 多账号 Cloudflare 管理面板（Pages + KV）：用量监控对照免费额度进度条，并可在线管理 DNS、WAF、KV/D1、R2 文件与 Workers，令牌加密存于自己的 KV | | 维护中 |
 | [KilnVM](https://kilnvm.dev/) | 基于 Cloudflare Workers、Containers、Durable Objects 与 D1 构建的可嵌入 Linux 容器终端与交互式 CLI 教程沙箱。只需两行 HTML 或 React/Docusaurus 插件即可嵌入开发者文档，支持通过 GitHub Actions 自动同步 YAML 教程、Turnstile 防滥用与 HTTPS 出站白名单。 | <https://kilnvm.dev/> | 维护中 |
+| [SqueezyBridge](https://github.com/luxiaolei/lemon-squeezy-stripe-license-spec) | 开源（MIT）Lemon Squeezy `/v1/licenses/*` 协议兼容规范、零上传浏览器 CSV 许可证审计器与 Cloudflare Workers + KV 参考架构，支持在不更新已发布客户端的前提下将激活与校验平滑迁至 Stripe 或 Polar.sh。 | <https://luxiaolei.github.io/lemon-squeezy-stripe-license-spec/> | 维护中 |
 
 ## 文章
 
