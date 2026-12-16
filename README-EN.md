@@ -316,6 +316,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Waflare](https://github.com/ridloabelian/waflare) | Self-hosted WhatsApp OS on a single Cloudflare Worker + Durable Objects + D1 with zero runtime deps: 24h CRM inbox, 28-tool dual-mode MCP server (Streamable HTTP + stdio/Glama), Workers AI Whisper/TTS voice pipeline, and Cloudflare Plexi E2EE Key Transparency auditor. MIT licensed. | <https://ridlo.id/waflare> | Maintaining |
 | [prisma-on-cloudflare-workers](https://www.prisma.io/docs/guides/deployment/cloudflare-workers) |Add Prisma ORM to a Cloudflare Worker and query PostgreSQL, including Prisma Postgres, from the fetch handler with the nodejs_compat flag, then deploy with Wrangler. | | Active |
 | [redirect-lint](https://github.com/saimulft/redirect-lint) | Redirect chain checker for Cloudflare Pages `_redirects` files: finds loops, chains and clashes, and flattens every chain to one hop. | <https://oss.saimulislam.com/redirect-lint/> | Maintaining |
+| [Markdown Chess](https://github.com/DBordeleau/markdown-chess) | A chess game that runs inside a GitHub README. Visitors click the board image to move pieces, using the HTML ismap attribute, with no JavaScript. One Worker draws the board as SVG and a Durable Object stores the game. Self-hostable on the free plan. | <https://github.com/DBordeleau> | Maintaining |
 
 
 ## Tutorials
