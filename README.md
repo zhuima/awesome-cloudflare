@@ -322,6 +322,7 @@
 | [D1 over Postgres for an all-Cloudflare build](https://aiarch.dev/architecture-d1-over-postgres) | Why a production learning platform chose D1 over a managed Postgres — what the decision turned on, the `src/lib/` boundary that keeps the swap a one-file fix, and the single condition that would reverse it. Written from a running Workers + D1 deployment, not from the docs. | <https://aiarch.dev> | Active |
 | [我怎么用 Worker Cron 做友链存活检测的](https://exia.de5.net/p/worker-cron-friend-check) | 用 Cloudflare Workers Cron Triggers + D1 每 20 分钟批量检测友链存活：三态判定（正常 / 4xx-5xx / 拿不到响应）、按 checked_at 轮转配额、并发压测实测数据，以及"删库重建导致部署 500"这类踩坑记录。 | <https://exia.de5.net> | 有效中 |
 | [We only needed one Durable Object](https://good.vibes.diy/blog/collapsing-durable-objects) | [Vibes DIY](https://vibes.diy) 把三个 Durable Object 类合并为一个按分片键打开的类：设计思路与取舍。How we collapsed three Durable Object classes into one class opened against three shard keys. | <https://vibes.diy> | 有效中 |
+| [Bot Scans Were Burning Our Next.js Cloudflare Worker CPU — How We Stopped Unknown Routes in 0–4ms](https://dev.to/aiwget/bot-scans-were-burning-our-nextjs-cloudflare-worker-cpu-how-we-stopped-unknown-routes-in-0-4ms-9e7) | 生产实战记录：OpenNext + Cloudflare Workers 遭遇恶意扫描导致 404 路由触发 Next.js SSR 与 D1 查询飙高 CPU，如何在 Worker 入口最前层加 Fail-Fast 路由门禁将未知探测压到 0–4ms 且零数据库消耗（附实测日志与规则）。 | <https://aiwget.com> | 有效中 |
 
 ## 其他
 
