@@ -87,6 +87,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [AliasMail](https://aliasmail.space/) | Privacy-preserving zero-log email forwarding and alias service built on Cloudflare, with instant inboxes and real-time HMAC-SHA256 signed webhooks. | <https://aliasmail.space/> | Maintaining |
 | [zerobounce-cloudflare-worker](https://github.com/zerobounce/zerobounce-cloudflare-worker) | Cloudflare Worker middleware that validates email addresses submitted through your site's forms with the ZeroBounce API in real time and rewrites invalid ones before they reach your backend. | | Maintaining |
 | [cloudmail](https://github.com/cloudmail-hq/cloudmail) | Team mailbox on your own Cloudflare account: multi-domain send and receive, web client, AI assistant, an MCP server ([email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)), CLI, SDKs and webhooks, built on Workers, Durable Objects, R2 and Email Routing. | <https://trycloudmail.com/> | Maintaining |
+| [edgepost](https://github.com/gyq901545-rgb/edgepost) | Self-hosted mail domain on Cloudflare Workers + D1: catch-all inbound storage, automatic OTP verification-code extraction, HMAC-authenticated webmail, scoped agent tokens, and a remote MCP server for AI agents. | | Maintaining |
 
 ## Blog
 
