@@ -107,6 +107,7 @@
 | [sendmcp](https://github.com/agentfirsthq/sendmcp) | 自托管的 Resend 替代品：兼容 Resend 的邮件 API 和 MCP 服务器，作为一个 Worker 部署在你自己的 Cloudflare 账号里，支持无限域名、收信、Webhook 和模板，AI 智能体可以直接配置和操作。MIT 开源。 | <https://sendmcp.dev/> | 维护中 |
 | [ym-mail](https://github.com/YiMing918/ym-mail) | 基于 Cloudflare Email Routing + Workers + D1 的多用户邮箱：游客临时邮箱可收验证码，注册用户有长期邮箱，全程跑在免费额度上 | | 维护中 |
 | [cloudmail](https://github.com/cloudmail-hq/cloudmail) | 部署在你自己 Cloudflare 账户上的团队邮箱：多域名收发邮件、网页客户端、AI 助手、MCP 服务器（[email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)）、CLI、SDK 和 Webhook，基于 Workers、Durable Objects、R2 和 Email Routing。 | <https://trycloudmail.com/> | 维护中 |
+| [EdgePost](https://github.com/gyq901545-rgb/edgepost) | 基于 Cloudflare Workers + Email Routing + D1 + R2 的自托管多域名邮箱，支持完整 Webmail、多发信通道（Resend/Brevo/Mailgun/SES）、AI 摘要翻译及 AI Agent 专用 API 与 Remote/stdio MCP Server（验证码/验证链接长轮询提取、提示词注入清洗）。 | | 维护中 |
 
 
 ## 博客
