@@ -254,6 +254,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [edge-funnel](https://github.com/ridloabelian/edge-funnel) | Serverlose First-Party-Content-Attribution und Same-Age-Kohortenanalyse (D+1/D+3/D+7) auf Cloudflare Workers + D1 + Cron Triggers. Cookie-freies Tracking mit <10ms Smart-Redirects, <2KB Collector-Skript und Umsatz-Attribution per Webhook. MIT-Lizenz. | | Wird gewartet |
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | Agentische Migrations- und Verhaltensparitäts-Engine für den Umzug bestehender Backends auf Cloudflare Workers, D1, KV, R2, Queues und Containers mit Nachweis gleicher Funktionalität. Ohne Laufzeitabhängigkeiten, inkl. CLI, MCP-Server und Agent Skills. MIT-Lizenz. | | Wird gewartet |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Autonomer Multi-Agenten-KI-Marketingassistent auf Cloudflare Pages, Workers und Workers AI. Analysiert die Meta Ads Library mit 4 parallelen KI-Agenten (Copywriter, Analyst, Strategist, Auditor) in einem Web-Dashboard. MIT-Lizenz. | <https://main.ads-dashboard-4ce.pages.dev> | Wird gewartet |
+| [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Kostenloses AI-Inference-Gateway auf Cloudflare Workers + KV (MIT-Lizenz), kompatibel mit OpenAI, Anthropic und MCP (18 Tools) ueber 20+ Free-Tier-Anbieter mit automatischem Quota-Swap, Headroom-Balancing und Cron-Wiederherstellung. | <https://thesentientproject.github.io/> | Wird gewartet |
 
 
 ## Tutorials

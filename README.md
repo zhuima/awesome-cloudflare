@@ -349,6 +349,7 @@
 | [EU B2B Compliance & Factur-X API](https://github.com/usernamap/eu-b2b-compliance-mcp) | 基于 Cloudflare Workers 构建的零依赖欧洲/法国 2026 B2B 合规与 Factur-X PDF/A-3 电子发票 REST API 及远程 MCP / A2A 服务器。支持 31 国欧盟 VAT 校验、实时 VIES Art. 138 凭证、法国 INSEE SIRENE、SEPA IBAN 与 JSON 转 EN 16931 CII/Peppol UBL XML 生成，零数据留存并附 SHA-256 审计回执，提供免注册沙箱。 | <https://compliance.bltech.tech/> | 维护中 |
 | [wrangler-local-mcp](https://github.com/xudukongju/wrangler-local-mcp) | 只读本地 MCP 服务器与诊断 CLI，无需运行 `wrangler dev` 即可离线检查 `.wrangler/state/v3` 本地状态（D1、KV、R2、Durable Objects、Observability traces），并提供绑定预检。MIT 开源。 | <https://www.npmjs.com/package/wrangler-local-mcp> | 维护中 |
 | [HailBytes Security MCP](https://github.com/HailBytes/security-mcp) | 基于 Cloudflare Workers 的远程 MCP 服务器，提供 21 个只读安全工具：CVSS 评分、CVE 查询（含 CISA KEV 与 EPSS）、SBOM 漏洞扫描与比对、网站安全响应头与 CSP 评级、SPF/DKIM/DMARC 检查及 MCP 配置安全扫描。工具调用需自备 RapidAPI Key（各 API 有免费 Basic 套餐），也可本地以 stdio 运行。MIT 开源。 | <https://hailbytes.com/mcp/> | 维护中 |
+| [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | 基于 Cloudflare Workers + KV 的 100% 免费 AI 推理网关（MIT 开源），兼容 OpenAI、Anthropic 和 MCP（18 个内置工具），聚合 20+ 免费模型提供配额自动切换、余量均衡、Cron 自愈恢复和深度研究。 | <https://thesentientproject.github.io/> | 维护中 |
 
 ## 文章
 
