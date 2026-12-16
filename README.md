@@ -265,6 +265,7 @@
 | [workerfuse](https://github.com/paymog/workerfuse) | 运行在 Cloudflare Workers 上的费用保险丝：每 5 分钟经 GraphQL Analytics API 读取用量，按标价估算每个 Worker 脚本的费用。某个脚本超过每小时或每日上限时，只给这个脚本部署一个 stub 版本（Durable Object 存储保留），并发邮件告警，其他 Worker 照常运行。覆盖 Workers、Durable Objects、D1、KV、R2、Queues、Workers AI 等，提供 MCP 服务器。MIT 开源，可一键自部署，也可用托管版。 | <https://workerfuse.com/> | 维护中 |
 | [ym-dash](https://github.com/YiMing918/ym-dash) | 自部署的站点状态总览面板（Pages + KV）：独立 Worker 每 30 分钟自动探活，记录可用率与掉线/恢复事件，站长可在页面上增删站点 | <https://dash.ymblog.cc.cd> | 维护中 |
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 基于纯 Web Standard API 构建的零运行时依赖、100% 免费套餐多边缘服务器与 HTTP 可用性监控系统。同一份代码可部署到 Cloudflare Workers + D1（以及 Vercel/Netlify/Deno + Turso 或 Node 22），内置 365 天聚合统计、事件时间线、SVG 状态徽章与 Webhook 告警。MIT 开源。 | | 维护中 |
+| [lastping](https://github.com/unitwakes/lastping) | 定时任务的“死人开关”（心跳监控，类似 healthchecks.io 的轻量版）：任务定期 ping 一个 URL，超时未 ping 就通过 Slack/Discord/ntfy webhook 告警，恢复时再通知。Worker + D1 + Cron 触发器，首次 ping 自动创建检查项，带状态页、徽章和 JSON，一键部署。 | <https://ping.unitwakes.dev/> | 维护中 |
 
 ## 开发者工具
 
