@@ -322,6 +322,7 @@
 | [MongoLite](https://github.com/semics-tech/mongolite) | 在 Durable Objects 自带的 SQLite（`ctx.storage.sql`）上提供 MongoDB Node 驱动风格的 API：insertOne、find、$set、聚合管道、索引、watch() 变更流，以及基于 undo log 模拟的事务。同一套代码也能运行在 Node 和浏览器（sql.js）上，每个 PR 都与真实 MongoDB 7.0 对照测试。MIT 开源。 | <https://www.npmjs.com/package/@semics-tech/mongolite> | 维护中 |
 | [ShipCheck](https://github.com/buiphucminhtam/shipcheck-cli) | 基于 Cloudflare Workers + D1 构建的开源（MIT）5 秒上线前诊断 CLI 与免费网页扫描工具，检测 HTTP 安全头（HSTS/CSP/XFO）、`/llms.txt` 与 AI 爬虫策略、OpenGraph 卡片可达性及技术 SEO，无需注册。 | <https://shipcheck.feedmycode.com> | 维护中 |
 | [ym-cf-panel](https://github.com/YiMing918/ym-cf-panel) | 多账号 Cloudflare 管理面板（Pages + KV）：用量监控对照免费额度进度条，并可在线管理 DNS、WAF、KV/D1、R2 文件与 Workers，令牌加密存于自己的 KV | | 维护中 |
+| [KilnVM](https://kilnvm.dev/) | 基于 Cloudflare Workers、Containers、Durable Objects 与 D1 构建的可嵌入 Linux 容器终端与交互式 CLI 教程沙箱。只需两行 HTML 或 React/Docusaurus 插件即可嵌入开发者文档，支持通过 GitHub Actions 自动同步 YAML 教程、Turnstile 防滥用与 HTTPS 出站白名单。 | <https://kilnvm.dev/> | 维护中 |
 
 ## 文章
 
