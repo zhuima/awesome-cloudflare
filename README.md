@@ -77,6 +77,7 @@
 | [imgUU](https://github.com/yestool/imgUU)                                           | 一个基于Cloudflare D1和R2构建的免费图片上传应用Github登陆管理。                                                                                                                               | <https://imguu.net/>          | 维护中   |
 | [cloudflare-r2-telegram-bot](https://github.com/xinycai/cloudflare-r2-telegram-bot) | 基于cloudflare worker与R2存储桶的图床机器人。                                                                                                                                                 |                               | 维护中   |
 | [PixR2](https://github.com/WangQueXL/PixR2)                                         | 基于 Cloudflare Workers + R2 的多入口图床与图片管理平台                                                                                                                                       |                               | 维护中   |
+| [Pixtale](https://github.com/aslost/pixtale)                                         | 基于 Cloudflare Workers 的瀑布流相册应用，带有同步功能，自动备份电脑照片至云端，支持本地、对象存储、Hugging Face 等方式作为存储空间                                                                                                                                  | <https://pixtale.mornglow.top>                              | 维护中   |
 
 
 ## 邮箱
