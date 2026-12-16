@@ -445,6 +445,7 @@
 | [Reddit Lead Finder](https://github.com/Balance0014/reddit-lead-finder) | 用 Cloudflare Workers AI 的 Chrome 扩展：在 Reddit 上找正为你的产品所解决的问题发愁的帖子，用你自己 Cloudflare 账号里的 Workers AI 起草回复，由你修改后自己发。MIT 开源。 |  | 维护中 |
 | [ploq-server](https://github.com/specialith/ploq-server) | Ploq（MuseScore 实时协作）的同步服务器：一个 Worker，每个共享乐谱一个 Durable Object，D1 存账号，R2 存乐谱。多人可同时编辑同一份乐谱，实时看到彼此的光标和选区。支持一键部署到 Cloudflare，AGPL-3.0 许可。 | <https://ploq.app> | 维护中 |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser, no signup, no watermark. | <https://pdfwordtools.pages.dev> | 维护中 |
+| [HelpPuff](https://github.com/knowtific/helppuff) | 开源的网站 AI 客服聊天组件，一条命令部署到你自己的 Cloudflare 账户：Workers + Workers AI 回答访客问题，自动抓取你的网站建立知识库（D1 全文检索 + Vectorize），Durable Objects 实现人工接管的实时聊天，并附带对话与线索管理后台。默认配置可在 Workers 免费套餐运行。MIT 开源。 | <https://knowtific.github.io/helppuff/> | 维护中 |
 
 ## 教程
 
