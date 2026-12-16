@@ -248,6 +248,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Waflare](https://github.com/ridloabelian/waflare) | Selbst gehostetes WhatsApp-OS auf einem einzelnen Cloudflare Worker + Durable Objects + D1 ohne Laufzeitabhängigkeiten: 24h-CRM-Posteingang, Dual-Mode-MCP-Server mit 28 Tools (Streamable HTTP + stdio/Glama), Workers AI Whisper/TTS-Sprachpipeline und Cloudflare Plexi E2EE Key-Transparency-Auditor. MIT-Lizenz. | <https://ridlo.id/waflare> | Wird gewartet |
 | [siteprobe](https://github.com/saimulft/siteprobe) | Abhängigkeitsfreier Security-Header-Checker und Website-Scanner mit rund 100 Prüfungen zu Sicherheit, SEO und Geschwindigkeit; läuft als CLI oder Bibliothek auf Cloudflare Workers, Node, Deno und Bun. | <https://oss.saimulislam.com/siteprobe/> | Wird gewartet |
 | [redirect-lint](https://github.com/saimulft/redirect-lint) | Prüft Redirect-Ketten in `_redirects`-Dateien von Cloudflare Pages: findet Schleifen, Ketten und Konflikte und verkürzt jede Kette auf einen Sprung. | <https://oss.saimulislam.com/redirect-lint/> | Wird gewartet |
+| [ploq-server](https://github.com/specialith/ploq-server) | Sync-Server für Ploq, Echtzeit-Zusammenarbeit für MuseScore. Ein Worker, ein Durable Object pro geteilter Partitur, D1 für Konten und R2 für die Partituren; mehrere Personen bearbeiten dieselbe Partitur gleichzeitig und sehen die Cursor der anderen. Deploy-to-Cloudflare-Button. AGPL-3.0-Lizenz. | <https://ploq.app> | Wird gewartet |
 
 
 ## Tutorials

@@ -319,6 +319,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Markdown Chess](https://github.com/DBordeleau/markdown-chess) | A chess game that runs inside a GitHub README. Visitors click the board image to move pieces, using the HTML ismap attribute, with no JavaScript. One Worker draws the board as SVG and a Durable Object stores the game. Self-hostable on the free plan. | <https://github.com/DBordeleau> | Maintaining |
 | [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) | Telegram bot on Cloudflare Workers, KV, D1, Cron and Workers AI that checks a Solana or EVM token for honeypot flags, taxes, owner powers, holder concentration and liquidity lock before you buy, and alerts the chat when liquidity drops. Free data sources only. MIT licensed. |  | Maintaining |
 | [Reddit Lead Finder](https://github.com/Balance0014/reddit-lead-finder) | Chrome extension that finds Reddit posts from people stuck on the problem your product solves and drafts a reply with Workers AI on your own Cloudflare account, for you to edit and post yourself. MIT licensed. |  | Maintaining |
+| [ploq-server](https://github.com/specialith/ploq-server) | Sync server for Ploq, real-time collaboration for MuseScore. One Worker, a Durable Object per shared score, D1 for accounts and R2 for the scores; several people edit the same score at once and see each other's cursors. Deploy to Cloudflare button. AGPL-3.0 licensed. | <https://ploq.app> | Maintaining |
 
 
 ## Tutorials
