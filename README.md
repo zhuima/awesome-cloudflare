@@ -106,6 +106,7 @@
 | [zerobounce-cloudflare-worker](https://github.com/zerobounce/zerobounce-cloudflare-worker) | 基于 Cloudflare Worker 的表单邮箱验证中间件：拦截网站表单提交，通过 ZeroBounce API 实时校验邮箱地址，并在到达后端前标记无效地址。 | | 维护中 |
 | [sendmcp](https://github.com/agentfirsthq/sendmcp) | 自托管的 Resend 替代品：兼容 Resend 的邮件 API 和 MCP 服务器，作为一个 Worker 部署在你自己的 Cloudflare 账号里，支持无限域名、收信、Webhook 和模板，AI 智能体可以直接配置和操作。MIT 开源。 | <https://sendmcp.dev/> | 维护中 |
 | [ym-mail](https://github.com/YiMing918/ym-mail) | 基于 Cloudflare Email Routing + Workers + D1 的多用户邮箱：游客临时邮箱可收验证码，注册用户有长期邮箱，全程跑在免费额度上 | | 维护中 |
+| [cloudmail](https://github.com/cloudmail-hq/cloudmail) | 部署在你自己 Cloudflare 账户上的团队邮箱：多域名收发邮件、网页客户端、AI 助手、MCP 服务器（[email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)）、CLI、SDK 和 Webhook，基于 Workers、Durable Objects、R2 和 Email Routing。 | <https://trycloudmail.com/> | 维护中 |
 
 
 ## 博客

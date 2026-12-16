@@ -86,6 +86,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | A curated list of projects for Cloudflare Email Routing and Email Sending: team webmail, sending APIs, newsletters, AI agent inboxes, help desks, temporary email and libraries. | | Maintaining |
 | [AliasMail](https://aliasmail.space/) | Privacy-preserving zero-log email forwarding and alias service built on Cloudflare, with instant inboxes and real-time HMAC-SHA256 signed webhooks. | <https://aliasmail.space/> | Maintaining |
 | [zerobounce-cloudflare-worker](https://github.com/zerobounce/zerobounce-cloudflare-worker) | Cloudflare Worker middleware that validates email addresses submitted through your site's forms with the ZeroBounce API in real time and rewrites invalid ones before they reach your backend. | | Maintaining |
+| [cloudmail](https://github.com/cloudmail-hq/cloudmail) | Team mailbox on your own Cloudflare account: multi-domain send and receive, web client, AI assistant, an MCP server ([email-mcp-server](https://github.com/cloudmail-hq/email-mcp-server)), CLI, SDKs and webhooks, built on Workers, Durable Objects, R2 and Email Routing. | <https://trycloudmail.com/> | Maintaining |
 
 ## Blog
 
