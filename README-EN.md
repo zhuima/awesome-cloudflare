@@ -90,6 +90,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [edgepost](https://github.com/gyq901545-rgb/edgepost) | Self-hosted mail domain on Cloudflare Workers + D1: catch-all inbound storage, automatic OTP verification-code extraction, HMAC-authenticated webmail, scoped agent tokens, and a remote MCP server for AI agents. | | Maintaining |
 | [flaremail](https://github.com/sakibhasandev/flaremail) | Open-source email for many domains and mailboxes that runs entirely in your own Cloudflare account: mail arrives through Email Routing, is stored in Durable Objects and R2, and goes out through Email Sending. Web inbox, IMAP, POP3 and SMTP for mail apps through a small proxy, and an HTTP API with webhooks. MIT. | | Maintaining |
 | [Ownsend](https://github.com/ownsend-dev/ownsend) | Self-hosted transactional email on Cloudflare Email Service with a Resend-compatible send API: an API key per app, a log of every message, webhooks, templates, inbound routing rules and a suppression list filled from bounces. One Worker with D1, KV, R2 and Queues, all in your own account; MIT-licensed. | <https://ownsend.dev> | Maintaining |
+| [unit-mail](https://github.com/unitwakes/unit-mail) | Receive-only inbox: a Cloudflare Email Worker stores mail for your domain in KV (30 days), with a dependency-free MIME parser that extracts codes and links, a remote MCP server (list/read/wait_for_message, handy for agents waiting on verification mail), a stdlib Python reader and a Deploy to Cloudflare button. MIT. | | Maintaining |
 
 ## Blog
 
