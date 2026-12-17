@@ -363,6 +363,7 @@
 |[FreeWebApp](https://freewebapp.pages.dev/)|90+ free online tools in one place: PDF tools, image and video editors, whiteboard, file viewer, developer utilities, converters and generators. No signup, runs in your browser, hosted on Cloudflare Pages.|<https://freewebapp.pages.dev/>|Actively maintained|
 | [Onyxcine PDF API & MCP](https://github.com/THANGHYPER/onyxcine-pdf-mcp) | 运行在 Cloudflare Workers 边缘节点的无 Chromium HTML/Markdown/JSON 转 PDF 与 1200x630 OG 图生成 API（含 50 次/月沙盒、零依赖 MIT MCP Server 与 n8n 工作流套件，无需运维 Puppeteer/Gotenberg 容器）。 | <https://onyxcine.com/pdf> | 维护中 |
 | [CleanPage Edge API](https://github.com/bugkerb/cleanpage-edge-api) | 基于 Cloudflare Workers 构建的零依赖、零代理边缘 API：将任意公开网页转换为干净的 LLM Markdown（含 Token 估算）、提取 OpenGraph/Schema.org JSON-LD、识别技术栈与公开联系信号，支持 5 分钟边缘缓存、SSRF 防护与 MCP/n8n 集成。 | <https://cleanpage-landing.pages.dev> | 维护中 |
+| [Korean Romanize](https://korean-romanize.pages.dev/home) | 基于 Cloudflare Pages Functions 的韩文罗马字转写 API，按韩国官方《国语罗马字标记法》将韩文转为拉丁字母。免注册、免 API Key，一次 GET 即可调用（`/api/romanize?text=한글` → `hangeul`），同时提供 OpenAPI 规范和 MCP 端点（`/mcp`）。 | <https://korean-romanize.pages.dev> | 维护中 |
 
 ## 文章
 
