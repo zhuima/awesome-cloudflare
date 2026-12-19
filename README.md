@@ -364,6 +364,7 @@
 | [Onyxcine PDF API & MCP](https://github.com/THANGHYPER/onyxcine-pdf-mcp) | 运行在 Cloudflare Workers 边缘节点的无 Chromium HTML/Markdown/JSON 转 PDF 与 1200x630 OG 图生成 API（含 50 次/月沙盒、零依赖 MIT MCP Server 与 n8n 工作流套件，无需运维 Puppeteer/Gotenberg 容器）。 | <https://onyxcine.com/pdf> | 维护中 |
 | [CleanPage Edge API](https://github.com/bugkerb/cleanpage-edge-api) | 基于 Cloudflare Workers 构建的零依赖、零代理边缘 API：将任意公开网页转换为干净的 LLM Markdown（含 Token 估算）、提取 OpenGraph/Schema.org JSON-LD、识别技术栈与公开联系信号，支持 5 分钟边缘缓存、SSRF 防护与 MCP/n8n 集成。 | <https://cleanpage-landing.pages.dev> | 维护中 |
 | [Korean Romanize](https://korean-romanize.pages.dev/home) | 基于 Cloudflare Pages Functions 的韩文罗马字转写 API，按韩国官方《国语罗马字标记法》将韩文转为拉丁字母。免注册、免 API Key，一次 GET 即可调用（`/api/romanize?text=한글` → `hangeul`），同时提供 OpenAPI 规范和 MCP 端点（`/mcp`）。 | <https://korean-romanize.pages.dev> | 维护中 |
+| [AI-Search SEO & /llms.txt MCP](https://github.com/thanvantuan/llms-txt-seo-auditor) | 基于 Cloudflare Workers + D1 构建的零依赖开源（MIT）AI 搜索 SEO（`/llms.txt`、`GPTBot`/`ClaudeBot` `robots.txt`、Schema JSON-LD、`<sitemapindex>` 子目录解析与 WAF 403 拦截识别）10 项体检工具，提供免鉴权 Streamable HTTP 远程 MCP（6 工具，已上架官方 MCP Registry `io.github.thanvantuan/vn-seller-nd117-xml-mcp`）、`npx` CLI 与 GitHub Action CI 门禁。 | <https://radar-day-gia.radardaygia.workers.dev/> | 维护中 |
 
 ## 文章
 
