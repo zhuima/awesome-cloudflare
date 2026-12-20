@@ -494,6 +494,7 @@
 | [Signal Brief（信号早报）](https://github.com/ChengTang1205/signal-brief) | 零成本无服务器中英双语财经与 AI 情报终端，基于 Cloudflare Pages + 3 个 Workers（实时行情与技术指标、7 工具免鉴权 Remote MCP、D1 独立访客统计与邮件订阅）+ GitHub Actions 构建，聚合 116 全球信源、45 资产 K 线、每日双人 AI 播客与 45 标的 SEO 页面，MIT 开源。 | <https://signal-brief-e8i.pages.dev> | 维护中 |
 | [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) | 基于 Cloudflare Workers + D1 与 SvelteKit + Three.js 构建的开源（AGPL-3.0）浏览器端 2D/3D 多层平面图 CAD 编辑器，支持客户端 AutoCAD DXF 导入/导出、1/4"=1' 比例蓝图 PDF、可 3D 打印 STL/OBJ 模型与实时材料清单，无需注册即可免费绘图。 | <https://www.truedraftcad.com> | 维护中 |
 | [order-activation-gate](https://github.com/tianliang1/order-activation-gate) | 在小红书店铺、闲鱼等平台卖数字商品时，自动发货只能发固定链接+提取码、做不到一单一码；本项目用 Workers+KV 补上按订单校验：买家用提取码+自己的订单号激活，每单限绑设备数，付费内容激活后才下发，支持一键换码防泄露。零依赖，免费版够用。 | <https://order-activation-gate-demo.sky-radar.workers.dev/> | 维护中 |
+| [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | 部署在 Cloudflare Workers 上的免费免登录日本茶工具与每日小游戏合集，包含每日 4×4 茶叶单词归类游戏（[Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)）、24 小时咖啡因半衰期与睡前截止时间计算器（[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)）、每日日本产区地图猜谜与 16 款茶饮实用计算器，支持浏览器本地进度保存与可嵌入微件。 | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | 维护中 |
 
 ## 教程
 
