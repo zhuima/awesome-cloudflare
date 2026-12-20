@@ -10,6 +10,16 @@ Este repositorio solo incluye herramientas de código abierto basadas en Cloudfl
 
 </div>
 
+## Patrocinio / Sponsors
+
+Apoya el mantenimiento: niveles previstos de **$5/mes para agradecimientos, $25/mes para aparecer en el README y $50+/mes para aparecer en la página de inicio**. Consulta la [guía de patrocinio](./SPONSORS.md#english).
+
+**La inscripción en GitHub Sponsors está pendiente; todavía no se aceptan pagos. Actualmente no hay patrocinadores de pago.** Las ubicaciones de pago se marcarán como patrocinadas. La selección editorial mantiene los criterios de revisión existentes.
+
+<!-- sponsors:start -->
+<!-- sponsors:end -->
+
+
 # [<img src="https://img.techrk1688.eu.org/file/e44951f61086ae4dc9591.png" width="250" align="right" alt="Cloudflare">](https://www.cloudflare.com)
 
 > [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&vCenter=true&multiline=true&random=false&height=80&lines=Proyectos+seleccionados+de;+Cloudflare+para+Internet+guías,;+blogs+y+otros+recursos+listados.)](https://git.io/typing-svg)
