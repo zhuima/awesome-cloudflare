@@ -361,7 +361,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | 100% free-tier AI inference gateway built on Cloudflare Workers + KV (MIT licensed). Speaks OpenAI, Anthropic and MCP (18 tools) across 20+ free providers with automatic quota auto-swap, headroom spreading, Cron canary recovery and coding-agent sync. | <https://thesentientproject.github.io/> | Maintaining |
 |[FreeWebApp](https://freewebapp.pages.dev/)|90+ free online tools in one place: PDF tools, image and video editors, whiteboard, file viewer, developer utilities, converters and generators. No signup, runs in your browser, hosted on Cloudflare Pages.|<https://freewebapp.pages.dev/>|Actively maintained|
 | [order-activation-gate](https://github.com/tianliang1/order-activation-gate) | Sell digital products through fixed-link auto-delivery (one shared link + access code for every buyer): buyers activate with the access code + their own order number, each order binds to a limited number of devices, and paid content is served only after activation. Workers + KV, zero dependencies, free tier friendly. | <https://order-activation-gate-demo.sky-radar.workers.dev/> | Under maintenance |
-
+| [Burnside Steps](https://github.com/greenwichsteps/burnside-steps) | Open-source website feedback widget. Visitors drop a pin on a screenshot of the page, and the report becomes a Linear, GitHub, or GitLab issue with the page address, browser, and console messages attached. The relay runs on Cloudflare Workers + KV, so the API token never reaches the browser. AGPL-3.0, free to self-host. | <https://burnsidesteps.com> | Maintaining |
 
 ## Tutorials
 
