@@ -384,6 +384,7 @@
 | [天纪紫微 (Tianji Ziwei MCP)](https://github.com/xuejinwei97/tianji-ziwei-skill) | 基于 Cloudflare Pages 边缘部署的零 LLM 确定性紫微斗数三层叠宫排盘、阳宅 64 卦与 2027 丁未流年工具（含 1,104 页中英双语零登录静态站、免鉴权远程 Streamable HTTP MCP `/mcp`、A2A 1.0 Agent Card 与 WebMCP，MIT 开源）。 | <https://tianji-ziwei-a26.pages.dev/en/> | 维护中 |
 | [SpecForge](https://github.com/specforge-dev/specforge-openapi-cli) | 基于 Cloudflare Pages + Workers + D1 构建的零上传本地优先 OpenAPI 3.x / Swagger 2.0 差异对比工具（含 `#diff=` 分享链接、确定性 Mock 预览）、Webhook 签名调试与回放沙盒（`replay.specforge.dev`），以及 3 个零依赖 MIT 边缘包（`polar-cf-gate`、`webhook-verify-edge`、`specforge-openapi-cli`）。 | <https://specforge.dev> | 维护中 |
 | [LevelPDF & EU E-Invoice MCP](https://github.com/francis-lhj1994/levelpdf-mcp) | 基于 Cloudflare Workers 构建的 100% 免费零上传 PDF 与欧盟 EN 16931 电子发票（德国 XRechnung 3.0、法国 Factur-X PDF/A-3b、比利时 Peppol BIS 3.0、DATEV EXTF、SEPA pain.001 批量付款 XML 及 IBAN 防篡改审计）套件：包含 32 个纯浏览器本地工具、免 API Key 零数据留存边缘 REST API、OpenAPI 3.1 与 Streamable HTTP 远程 MCP 端点（`/mcp`），配套 MIT 开源 MCP Server、CLI 与 GitHub Action。 | <https://levelpdf.com> | 维护中 |
+| [PatchBeam](https://patchbeam.nvkhang96.workers.dev) | Lightweight <8KB Shadow DOM changelog widget, public SSR release page, RSS 2.0/JSON Feed, and GitHub Release auto-publish API built on Cloudflare Workers + D1. | <https://patchbeam.nvkhang96.workers.dev/c/patchbeam> | Actively maintained |
 
 ## 文章
 
