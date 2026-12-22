@@ -1,3 +1,20 @@
+<!-- gamsgo-promotion:start -->
+> **推广｜停止给自动续费送钱！数字订阅“打折大招”来了 🚀**
+>
+> **GamsGo**：AI 工具与影音订阅拼车平台，提供 ChatGPT Plus、Netflix、YouTube Premium 等订阅优惠。
+>
+> AI 效率工具加影音娱乐，订阅预算也能精打细算。查看这些高频订阅的拼车优惠：
+>
+> - 🤖 ChatGPT Plus：参考价 **$4.77/月**
+> - 🎬 Netflix 4K：参考价 **$3.67/月**
+> - 📺 YouTube Premium：参考价 **$5.67/月**
+> - 🎨 Claude / Midjourney：查看平台当前优惠套餐
+>
+> **[查看 GamsGo 订阅优惠 →](https://www.gamsgo.com/share/5zGER)**
+>
+> 推广链接，可能产生佣金。以上为参考价格，实际套餐内容与价格以 GamsGo 结算页面为准；实际节省金额取决于原有套餐和订阅组合。
+<!-- gamsgo-promotion:end -->
+
 <div align="center">
 
 <h1 align="center">Awesome Cloudflare <img src="https://img.shields.io/github/stars/zhuima/awesome-cloudflare?label=Stars" alt="stars"></h1>
@@ -34,6 +51,10 @@
 ## 群组
 
 [一个群](https://t.me/indiehackertools)
+
+<!-- gamsgo-community-promotion:start -->
+**推广**：[GamsGo 数字订阅优惠](https://www.gamsgo.com/share/5zGER) — AI 工具与影音订阅拼车平台，提供 ChatGPT Plus、Netflix、YouTube Premium 等订阅优惠。
+<!-- gamsgo-community-promotion:end -->
 
 
 ## Contents
