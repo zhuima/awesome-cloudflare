@@ -369,6 +369,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [contact-relay](https://github.com/investblog/contact-relay) | Open-source (MIT) contact form to Telegram relay on Cloudflare Workers. Routes form submissions from different domains to different Telegram chats, with a honeypot, a time-to-submit check, rate limiting and optional Turnstile. | | Maintained |
 | [Webmaster Tools](https://github.com/investblog/webmaster-tools) | Open-source (MIT) browser extension for bulk Google Search Console work. When it adds sites in bulk, it can verify them with a DNS TXT record that it creates through the Cloudflare API with your API token. It also requests indexing and submits sitemaps in bulk. | <https://webmaster.software> | Maintained |
 | [Nimbus](https://github.com/svviitzerland/nimbus) | Free, open source course that teaches networking, the web, cloud, security and AI from zero through more than 200 interactive lessons that play like a game, in Indonesian and English. A SvelteKit app on Cloudflare Workers with static assets and D1. MIT, no sign up. | <https://nimbus.farhanaulianda.my.id> | Maintaining |
+| [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-source (MIT) MCP memory server that runs on your own Cloudflare account, built on Workers, D1 and Vectorize. Store something once and recall it in Claude, ChatGPT, Cursor, or any MCP client. | <https://www.thesecondbrain.dev> | Maintained |
 
 
 ## Tutorials
