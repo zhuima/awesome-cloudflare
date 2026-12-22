@@ -194,6 +194,7 @@
 | [A7s](https://github.com/A7s-AI/a7s) | 为 AI Agent 时代打造的轻量级（`< 2 KB`）网站与 AI 爬虫分析工具：原生接入 Cloudflare 边缘日志永久归档非 JS AI 爬虫（GPTBot/ClaudeBot/PerplexityBot）与 `4xx`/`5xx` 路径，交叉比对 Google Search Console 自然点击、收入归因与 41 工具远程 MCP（`https://a7s.ai/mcp`）；配套 MIT 开源离线代码审计与爬虫体检套件。 | <https://a7s.ai/zh/share/demo> | 维护中 |
 | [HeatmapSEO](https://github.com/BennettBlackCode/heatmapseo) | 面向 SEO 代理机构的开源本地 SEO 工具。它在网格上的每个点运行同一个 Google 地图搜索，并把商家在每个点的排名画成彩色热力图；还能审核 Google 商家资料（GBP）、检查引用（citations），并生成白标客户报告门户。部署到你自己的 Cloudflare 账号（Workers、D1 和 Cron），使用你自己的 DataForSEO 密钥。需要 Workers 付费计划（每月 5 美元）。AGPL-3.0 许可。 | <https://heatmapseo.com> | 维护中 |
 | [DotRelay](https://github.com/getdotrelay/tracker) | 基于 Cloudflare Workers 构建的超轻量（`< 2 KB`，1,836 B gzipped）无 Cookie 网站分析与服务端广告转化中继（Meta CAPI & TikTok Events API），支持 `event_id` 去重、自动 WhatsApp 点击追踪、单提示词 AI Coding Agent 安装及托管远程 MCP 服务器（`https://api.dotrelay.app/mcp`）。 | <https://dotrelay.app> | 维护中 |
+| [clx](https://github.com/investblog/clx) | 开源（AGPL-3.0）无 Cookie 访问统计与短链服务：clx 在你自己的 Cloudflare 账户中安装一个 Worker，统计请求发往你自己网站上的路径；短链使用你自己的域名，每条链接都有二维码，可按国家、设备和机器人类型设置规则。报表在 clx.cx 查看，有免费方案。 | <https://clx.cx> | 维护中 |
 
 
 
@@ -382,6 +383,7 @@
 | [CineShot Studio](https://github.com/ylty1516/cineshot-studio) | 部署在 Cloudflare Workers + Static Assets + KV 上的 Windows 与浏览器端开源 Screen Studio 平替：支持阻尼弹簧平滑自动缩放、拖入任意 OBS/系统录屏 MP4 一键本地「智能变焦」热区扫描、320 档时间轴音频波形 + 48kHz AAC 同步，以及浏览器原生硬件 WebCodecs H.264 MP4 / GIF 零上传导出（MIT 开源核心，中英双语免登录免费用）。 | <https://jungal.live/studio/> | 维护中 |
 | [EU Trade Preflight API & MCP](https://github.com/xiaomo945/eu-trade-preflight-api) | 无状态 Cloudflare Workers 微服务与 MIT 开源 stdio MCP 服务器，提供欧盟 EN 16931 / XRechnung 3.0 XML、EUDR GeoJSON 与 GS1 Digital Link DPP 确定性校验（零数据库留存，附 OpenAPI 3.1 规范）。 | <https://eu-trade-preflight-api.f76560453.workers.dev/health> | 维护中 |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 基于 Cloudflare Pages 与 Workers 构建的 15 语言开源健康工具与 WHO 亚太临床计算器平台：60 款零登录纯前端临床计算器（60/60 支持 MCP）、52 套循证健康测评（含公开方法学中心），集成免鉴权 Streamable HTTP 远程 MCP 端点（`https://healthvietnam.com/mcp`，12 个只读工具）、OpenAPI 3.1（`/openapi.json`）、`/llms.txt`、A2A Agent Card 与 5 个可安装 `SKILL.md` 技能包（`npx skills add healthvietnam/healthvietnam.com`）。仅供教育参考，不构成医疗诊断。 | <https://healthvietnam.com/en/tools> | 维护中 |
+| [Webmaster Tools](https://github.com/investblog/webmaster-tools) | 开源（MIT）浏览器扩展，用于批量操作 Google Search Console。批量添加网站时，可以用 Cloudflare API Token 自动创建 DNS TXT 记录完成验证；也可以批量请求编入索引、批量提交站点地图。 | <https://webmaster.software> | 维护中 |
 | [AI Slopsquat & OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | 基于 Cloudflare Workers 的 Streamable-HTTP MCP 网关与 MIT 开源本地 stdio MCP 服务器，用于检查 npm/PyPI 包是否存在及包龄、查询 OSV.dev 漏洞与提示 GPL/AGPL 许可证风险；托管网关需订阅 API Key，附 OpenAPI 3.1 与 `/.well-known/mcp.json`。 | <https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/health> | 维护中 |
 
 ## 文章
@@ -515,6 +517,7 @@
 | [order-activation-gate](https://github.com/tianliang1/order-activation-gate) | 在小红书店铺、闲鱼等平台卖数字商品时，自动发货只能发固定链接+提取码、做不到一单一码；本项目用 Workers+KV 补上按订单校验：买家用提取码+自己的订单号激活，每单限绑设备数，付费内容激活后才下发，支持一键换码防泄露。零依赖，免费版够用。 | <https://order-activation-gate-demo.sky-radar.workers.dev/> | 维护中 |
 | [Offline GIF Editor](https://offlinegifeditor.com/) | 基于 Cloudflare Workers 静态分片托管（`/editor-assets/` 内容哈希不可变缓存）与浏览器本地 WebCodecs / `gifsicle-wasm` 打造的零上传、零水印 GIF/WebP/APNG/MP4 编辑工作室：35 项专精工具、6 语种、核心包 `<95 KB`、零 `COOP/COEP`，配套 MIT 开源解析库 [gif89a-frame-disposal-inspector](https://github.com/soler-yang/gif89a-frame-disposal-inspector)。 | <https://offlinegifeditor.com/> | 维护中 |
 | [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | 部署在 Cloudflare Workers 上的免费免登录日本茶工具与每日小游戏合集，包含每日 4×4 茶叶单词归类游戏（[Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)）、24 小时咖啡因半衰期与睡前截止时间计算器（[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)）、每日日本产区地图猜谜与 16 款茶饮实用计算器，支持浏览器本地进度保存与可嵌入微件。 | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | 维护中 |
+| [contact-relay](https://github.com/investblog/contact-relay) | 开源（MIT）的网站联系表单转发服务，运行在 Cloudflare Workers 上，把表单提交发送到 Telegram：不同域名的表单可以发往不同的 Telegram 聊天，内置蜜罐字段、提交时间检查和限流，可选 Turnstile 验证。 | | 维护中 |
 | [Nimbus](https://github.com/svviitzerland/nimbus) | 免费开源的互动课程，用 200 多节像游戏一样的课从零讲解网络、Web、云、安全和 AI，支持印尼语和英语。基于 SvelteKit，部署在 Cloudflare Workers（静态资源 + D1）。MIT 许可，无需注册。 | <https://nimbus.farhanaulianda.my.id> | 维护中 |
 
 ## 教程
