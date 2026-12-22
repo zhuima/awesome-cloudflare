@@ -390,6 +390,7 @@
 | [Points & Stays MCP](https://github.com/DPWonder/pointsandstays-mcp) | 基于 Cloudflare Workers 部署的免鉴权只读 Streamable HTTP 远程 MCP 服务器（6 个工具）与 CC BY 4.0 旅游细则开放数据集：覆盖信用卡积分转点奖励、即将过期旅行额度、墨西哥与加勒比海旅游税费、美国航司行李及延误现金退款规则、酒店度假村费免除政策及全包度假村真实总价计算，MIT 开源。 | <https://pointsandstays.com/data/> | 维护中 |
 | [CineShot Studio](https://github.com/ylty1516/cineshot-studio) | 部署在 Cloudflare Workers + Static Assets + KV 上的 Windows 与浏览器端开源 Screen Studio 平替：支持阻尼弹簧平滑自动缩放、拖入任意 OBS/系统录屏 MP4 一键本地「智能变焦」热区扫描、320 档时间轴音频波形 + 48kHz AAC 同步，以及浏览器原生硬件 WebCodecs H.264 MP4 / GIF 零上传导出（MIT 开源核心，中英双语免登录免费用）。 | <https://jungal.live/studio/> | 维护中 |
 | [EU Trade Preflight API & MCP](https://github.com/xiaomo945/eu-trade-preflight-api) | 无状态 Cloudflare Workers 微服务与 MIT 开源 stdio MCP 服务器，提供欧盟 EN 16931 / XRechnung 3.0 XML、EUDR GeoJSON 与 GS1 Digital Link DPP 确定性校验（零数据库留存，附 OpenAPI 3.1 规范）。 | <https://eu-trade-preflight-api.f76560453.workers.dev/health> | 维护中 |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 基于 Cloudflare Pages 与 Workers 构建的 15 语言开源健康工具与 WHO 亚太临床计算器平台：60 款零登录纯前端临床计算器（60/60 支持 MCP）、52 套循证健康测评（含公开方法学中心），集成免鉴权 Streamable HTTP 远程 MCP 端点（`https://healthvietnam.com/mcp`，12 个只读工具）、OpenAPI 3.1（`/openapi.json`）、`/llms.txt`、A2A Agent Card 与 5 个可安装 `SKILL.md` 技能包（`npx skills add healthvietnam/healthvietnam.com`）。仅供教育参考，不构成医疗诊断。 | <https://healthvietnam.com/en/tools> | 维护中 |
 
 ## 文章
 
