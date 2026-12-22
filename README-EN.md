@@ -116,6 +116,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [One Stroke Fan](https://github.com/lson-lee/one-stroke) | Multilingual fan site built with Astro and deployed on Cloudflare Pages. Supports 9 languages, 100+ pages, sitemap / hreflang / JSON-LD / llms.txt, and fully static low-cost hosting. | <https://one-stroke.savetimefor.fun> | Maintaining |
 | [HostlessWP](https://github.com/hostlesswp/hostlesswp) | Moves an existing WordPress site to Cloudflare Workers: PHP 8.3 compiled to WebAssembly, MySQL through Hyperdrive and media in R2/S3-compatible storage, keeping the core, theme and plugins. GPL-2.0. | <https://hostlesswp.com/> | Maintaining |
 | [AueXUE](https://github.com/AIOVTUE/AueXUE) | Dynamic blog backed by Cloudflare D1 and R2, with an admin interface for posts, albums, links and page content, plus an Obsidian plugin for publishing and sharing. | <https://aiovtue-blog.pages.dev/> | Maintaining |
+| [Walnut Edge CMS](https://github.com/Meirgoo/walnut-edge-cms-community) | Open-source, edge-native CMS and publishing platform with decoupled themes, modular page assembly, 3-layer datasets, multi-site, i18n, and built-in search. (Replaces WordPress / Ghost) — D1 · R2 · Cron | <https://walnut.meirgoo.com> | Maintaining |
 
 # Scaffolding
 
