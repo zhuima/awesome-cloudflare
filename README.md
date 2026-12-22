@@ -382,6 +382,7 @@
 | [LocaFact Render MCP](https://github.com/applecore2002-sketch/locafact-render-mcp) | 纯 Cloudflare Workers 边缘 SVG→PNG 模板生图 API 与 MCP Server（MIT，无 Headless 浏览器，内置 14 套模板与 OG 体检）。 | <https://locafact.com/> | 维护中 |
 | [AI-Search SEO & /llms.txt MCP](https://github.com/thanvantuan/llms-txt-seo-auditor) | 基于 Cloudflare Workers + D1 构建的零依赖开源（MIT）AI 搜索 SEO（`/llms.txt`、`GPTBot`/`ClaudeBot` `robots.txt`、Schema JSON-LD、`<sitemapindex>` 子目录解析与 WAF 403 拦截识别）10 项体检工具，提供免鉴权 Streamable HTTP 远程 MCP（6 工具，已上架官方 MCP Registry `io.github.thanvantuan/vn-seller-nd117-xml-mcp`）、`npx` CLI 与 GitHub Action CI 门禁。 | <https://radar-day-gia.radardaygia.workers.dev/> | 维护中 |
 | [天纪紫微 (Tianji Ziwei MCP)](https://github.com/xuejinwei97/tianji-ziwei-skill) | 基于 Cloudflare Pages 边缘部署的零 LLM 确定性紫微斗数三层叠宫排盘、阳宅 64 卦与 2027 丁未流年工具（含 1,104 页中英双语零登录静态站、免鉴权远程 Streamable HTTP MCP `/mcp`、A2A 1.0 Agent Card 与 WebMCP，MIT 开源）。 | <https://tianji-ziwei-a26.pages.dev/en/> | 维护中 |
+| [SpecForge](https://github.com/specforge-dev/specforge-openapi-cli) | 基于 Cloudflare Pages + Workers + D1 构建的零上传本地优先 OpenAPI 3.x / Swagger 2.0 差异对比工具（含 `#diff=` 分享链接、确定性 Mock 预览）、Webhook 签名调试与回放沙盒（`replay.specforge.dev`），以及 3 个零依赖 MIT 边缘包（`polar-cf-gate`、`webhook-verify-edge`、`specforge-openapi-cli`）。 | <https://specforge.dev> | 维护中 |
 
 ## 文章
 
