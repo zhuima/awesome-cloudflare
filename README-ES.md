@@ -52,6 +52,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
   - [Túneles](#túneles)
   - [Aceleración](#aceleración)
   - [Compartir archivos](#compartir-archivos)
+  - [Almacenamiento de objetos](#almacenamiento-de-objetos)
   - [Pruebas de velocidad](#pruebas-de-velocidad)
   - [Monitoreo](#monitoreo)
   - [Artículos](#artículos)
@@ -175,6 +176,13 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [dingding](https://github.com/iiop123/dingding) | Una herramienta de transferencia de archivos basada en Cloudflare Workers, con archivos almacenados en Cloudflare KV. |  | Parece que no se mantiene |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Bóveda en la nube serverless construida alrededor de Telegram y Cloudflare. Soporta R2, S3, Discord, HuggingFace, cargas por webhook, moderación de contenido y dominios personalizados. | | En mantenimiento |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Herramienta de transferencia segura de conocimiento cero. Sin cuenta necesaria, cifrado de extremo a extremo, el servidor no puede descifrar. Soporta modos duales Password / Passkey para compartir de forma segura contraseñas, tokens API, códigos de recuperación, mensajes privados y archivos sensibles. Construido sobre Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | En mantenimiento |
+
+## Almacenamiento de objetos
+
+| Nombre | Características | Dirección en línea | Estado |
+| --- | --- | --- | --- |
+| [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Comparativa completa de proveedores de almacenamiento de objetos compatibles con S3, incluido Cloudflare R2. Cubre precios, trampas y costes de migración. | | En mantenimiento |
+| [Nubbo](https://nubbo.app/) | Toma el control de tu almacenamiento de objetos. Un único espacio de trabajo para todo tu almacenamiento compatible con S3, para ti o para tu equipo. | <https://nubbo.app/> | En mantenimiento |
 
 ## Pruebas de velocidad
 

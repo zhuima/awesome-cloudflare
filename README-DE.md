@@ -48,6 +48,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
   - [Tunnel](#tunnel)
   - [Beschleunigung](#beschleunigung)
   - [Dateifreigabe](#dateifreigabe)
+  - [Objektspeicher](#objektspeicher)
   - [Geschwindigkeitstest](#geschwindigkeitstest)
   - [Ueberwachung](#ueberwachung)
   - [Artikel](#artikel)
@@ -143,6 +144,13 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [dingding](https://github.com/iiop123/dingding) | Ein Dateiübertragungstool, das auf Cloudflare Workers basiert, Dateien werden in Cloudflare KV gespeichert | | Scheint nicht gewartet zu werden |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverlose aggregierte Cloud-Disk auf Basis von Telegram und Cloudflare. Unterstützt R2, S3, Discord, HuggingFace, Webhook-Direktupload, Inhaltsmoderation und benutzerdefinierte Domains. | | Wird gewartet |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-Knowledge-Sicherheitsübertragungstool. Kein Konto erforderlich, Ende-zu-Ende-verschlüsselt, Server kann nicht entschlüsseln. Unterstützt Password / Passkey Dualmodus für die sichere Weitergabe von Passwörtern, API-Tokens, Wiederherstellungscodes, privaten Nachrichten und sensiblen Dateien. Basiert auf Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Wird gewartet |
+
+## Objektspeicher
+
+| Name | Merkmale | Online-Adresse | Status |
+| --- | --- | --- | --- |
+| [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Umfassender Vergleich von S3-kompatiblen Objektspeicher-Anbietern, einschließlich Cloudflare R2. Behandelt Preise, Fallstricke und Migrationskosten. | | Wird gewartet |
+| [Nubbo](https://nubbo.app/) | Übernimm die Kontrolle über deinen Objektspeicher. Ein Workspace für deinen gesamten S3-kompatiblen Speicher, allein oder mit deinem Team. | <https://nubbo.app/> | Wird gewartet |
 
 ## Geschwindigkeitstest
 
