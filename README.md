@@ -392,6 +392,7 @@
 | [CineShot Studio](https://github.com/ylty1516/cineshot-studio) | 部署在 Cloudflare Workers + Static Assets + KV 上的 Windows 与浏览器端开源 Screen Studio 平替：支持阻尼弹簧平滑自动缩放、拖入任意 OBS/系统录屏 MP4 一键本地「智能变焦」热区扫描、320 档时间轴音频波形 + 48kHz AAC 同步，以及浏览器原生硬件 WebCodecs H.264 MP4 / GIF 零上传导出（MIT 开源核心，中英双语免登录免费用）。 | <https://jungal.live/studio/> | 维护中 |
 | [EU Trade Preflight API & MCP](https://github.com/xiaomo945/eu-trade-preflight-api) | 无状态 Cloudflare Workers 微服务与 MIT 开源 stdio MCP 服务器，提供欧盟 EN 16931 / XRechnung 3.0 XML、EUDR GeoJSON 与 GS1 Digital Link DPP 确定性校验（零数据库留存，附 OpenAPI 3.1 规范）。 | <https://eu-trade-preflight-api.f76560453.workers.dev/health> | 维护中 |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 基于 Cloudflare Pages 与 Workers 构建的 15 语言开源健康工具与 WHO 亚太临床计算器平台：60 款零登录纯前端临床计算器（60/60 支持 MCP）、52 套循证健康测评（含公开方法学中心），集成免鉴权 Streamable HTTP 远程 MCP 端点（`https://healthvietnam.com/mcp`，12 个只读工具）、OpenAPI 3.1（`/openapi.json`）、`/llms.txt`、A2A Agent Card 与 5 个可安装 `SKILL.md` 技能包（`npx skills add healthvietnam/healthvietnam.com`）。仅供教育参考，不构成医疗诊断。 | <https://healthvietnam.com/en/tools> | 维护中 |
+| [AI Slopsquat & OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | 基于 Cloudflare Workers 的 Streamable-HTTP MCP 网关与 MIT 开源本地 stdio MCP 服务器，在 CI/CD 与编程助手工作流中拦截 AI 幻觉依赖包（npm/PyPI slopsquatting）、查询 OSV.dev 漏洞并审计 GPL/AGPL 许可证冲突（附 OpenAPI 3.1 与 `/.well-known/mcp.json`）。 | <https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/health> | 维护中 |
 
 ## 文章
 
