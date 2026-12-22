@@ -387,6 +387,7 @@
 | [PatchBeam](https://patchbeam.nvkhang96.workers.dev) | Lightweight <8KB Shadow DOM changelog widget, public SSR release page, RSS 2.0/JSON Feed, and GitHub Release auto-publish API built on Cloudflare Workers + D1. | <https://patchbeam.nvkhang96.workers.dev/c/patchbeam> | Actively maintained |
 | [Minuteform](https://github.com/vedetile-code/minuteform) | MIT 开源表单后端与零依赖 WordPress 白标线索提醒插件，基于 Cloudflare Pages + D1 构建，支持将 CF7/WPForms/Gravity Forms/Elementor 表单提交秒级推送至 Slack、Teams、Discord、ntfy 或 HMAC-SHA256 签名 Webhook。 | <https://minuteform.pages.dev/> | 维护中 |
 | [Freeploy](https://github.com/pullely/freeploy) | 用 TypeScript 重写的 Coolify：控制面运行在 Cloudflare Workers，数据存于 Supabase Postgres，把应用部署到你自己的服务器。Apache-2.0 开源，可 fork 后部署到自己的 Cloudflare 与 Supabase 账户。 | <https://freeploy.io> | 维护中 |
+| [Points & Stays MCP](https://github.com/DPWonder/pointsandstays-mcp) | 基于 Cloudflare Workers 部署的免鉴权只读 Streamable HTTP 远程 MCP 服务器（6 个工具）与 CC BY 4.0 旅游细则开放数据集：覆盖信用卡积分转点奖励、即将过期旅行额度、墨西哥与加勒比海旅游税费、美国航司行李及延误现金退款规则、酒店度假村费免除政策及全包度假村真实总价计算，MIT 开源。 | <https://pointsandstays.com/data/> | 维护中 |
 
 ## 文章
 
