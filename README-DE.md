@@ -276,6 +276,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | Agentische Migrations- und Verhaltensparitäts-Engine für den Umzug bestehender Backends auf Cloudflare Workers, D1, KV, R2, Queues und Containers mit Nachweis gleicher Funktionalität. Ohne Laufzeitabhängigkeiten, inkl. CLI, MCP-Server und Agent Skills. MIT-Lizenz. | | Wird gewartet |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Autonomer Multi-Agenten-KI-Marketingassistent auf Cloudflare Pages, Workers und Workers AI. Analysiert die Meta Ads Library mit 4 parallelen KI-Agenten (Copywriter, Analyst, Strategist, Auditor) in einem Web-Dashboard. MIT-Lizenz. | <https://main.ads-dashboard-4ce.pages.dev> | Wird gewartet |
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Kostenloses AI-Inference-Gateway auf Cloudflare Workers + KV (MIT-Lizenz), kompatibel mit OpenAI, Anthropic und MCP (18 Tools) ueber 20+ Free-Tier-Anbieter mit automatischem Quota-Swap, Headroom-Balancing und Cron-Wiederherstellung. | <https://thesentientproject.github.io/> | Wird gewartet |
+| [Seonix free SEO tools](https://seonix.ai/tools) | 14 kostenlose SEO-Werkzeuge ohne Anmeldung: Vorschau von Meta-Tags, Weiterleitungsketten, Generatoren für robots.txt, llms.txt und Sitemap, Schema-Prüfung, hreflang und Zugriff von KI-Crawlern. Die Website ist eine Next.js-App auf Cloudflare Workers mit OpenNext. | <https://seonix.ai/tools> | Wird gewartet |
 
 
 ## Tutorials
