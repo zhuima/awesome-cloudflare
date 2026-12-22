@@ -524,6 +524,7 @@
 | [order-activation-gate](https://github.com/tianliang1/order-activation-gate) | 在小红书店铺、闲鱼等平台卖数字商品时，自动发货只能发固定链接+提取码、做不到一单一码；本项目用 Workers+KV 补上按订单校验：买家用提取码+自己的订单号激活，每单限绑设备数，付费内容激活后才下发，支持一键换码防泄露。零依赖，免费版够用。 | <https://order-activation-gate-demo.sky-radar.workers.dev/> | 维护中 |
 | [Offline GIF Editor](https://offlinegifeditor.com/) | 基于 Cloudflare Workers 静态分片托管（`/editor-assets/` 内容哈希不可变缓存）与浏览器本地 WebCodecs / `gifsicle-wasm` 打造的零上传、零水印 GIF/WebP/APNG/MP4 编辑工作室：35 项专精工具、6 语种、核心包 `<95 KB`、零 `COOP/COEP`，配套 MIT 开源解析库 [gif89a-frame-disposal-inspector](https://github.com/soler-yang/gif89a-frame-disposal-inspector)。 | <https://offlinegifeditor.com/> | 维护中 |
 | [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | 部署在 Cloudflare Workers 上的免费免登录日本茶工具与每日小游戏合集，包含每日 4×4 茶叶单词归类游戏（[Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)）、24 小时咖啡因半衰期与睡前截止时间计算器（[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)）、每日日本产区地图猜谜与 16 款茶饮实用计算器，支持浏览器本地进度保存与可嵌入微件。 | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | 维护中 |
+| [Nimbus](https://github.com/svviitzerland/nimbus) | 免费开源的互动课程，用 200 多节像游戏一样的课从零讲解网络、Web、云、安全和 AI，支持印尼语和英语。基于 SvelteKit，部署在 Cloudflare Workers（静态资源 + D1）。MIT 许可，无需注册。 | <https://nimbus.farhanaulianda.my.id> | 维护中 |
 
 ## 教程
 
