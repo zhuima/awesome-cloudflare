@@ -295,6 +295,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | Motor agéntico de migración y paridad de comportamiento para trasladar backends existentes a Cloudflare Workers, D1, KV, R2, Queues y Containers demostrando comportamiento equivalente. Sin dependencias de ejecución, con CLI, servidor MCP y Agent Skills. Licencia MIT. | | En mantenimiento |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Asistente autónomo de marketing con IA multiagente desplegado en Cloudflare Pages, Workers y Workers AI. Analiza Meta Ads Library y ejecuta 4 agentes paralelos (Copywriter, Analyst, Strategist, Auditor) en un panel web. Licencia MIT. | <https://main.ads-dashboard-4ce.pages.dev> | En mantenimiento |
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Gateway de inferencia IA 100% gratuito en Cloudflare Workers + KV (licencia MIT), compatible con OpenAI, Anthropic y MCP (18 herramientas) en más de 20 proveedores gratuitos con cambio automático de cuota y recuperación por Cron. | <https://thesentientproject.github.io/> | En mantenimiento |
+| [Hatch MCP](https://github.com/wized2/Hatch) | Servidor MCP remoto autoalojado en tu propio Cloudflare Worker con KV: añade herramientas propias (texto o API HTTPS) desde un panel protegido con contraseña, sin volver a desplegar. Incluye notas, lectura de páginas web y herramientas de GitHub. Licencia MIT. |  | En mantenimiento |
 
 
 ## Tutoriales

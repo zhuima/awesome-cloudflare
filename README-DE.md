@@ -266,6 +266,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | Agentische Migrations- und Verhaltensparitäts-Engine für den Umzug bestehender Backends auf Cloudflare Workers, D1, KV, R2, Queues und Containers mit Nachweis gleicher Funktionalität. Ohne Laufzeitabhängigkeiten, inkl. CLI, MCP-Server und Agent Skills. MIT-Lizenz. | | Wird gewartet |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Autonomer Multi-Agenten-KI-Marketingassistent auf Cloudflare Pages, Workers und Workers AI. Analysiert die Meta Ads Library mit 4 parallelen KI-Agenten (Copywriter, Analyst, Strategist, Auditor) in einem Web-Dashboard. MIT-Lizenz. | <https://main.ads-dashboard-4ce.pages.dev> | Wird gewartet |
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Kostenloses AI-Inference-Gateway auf Cloudflare Workers + KV (MIT-Lizenz), kompatibel mit OpenAI, Anthropic und MCP (18 Tools) ueber 20+ Free-Tier-Anbieter mit automatischem Quota-Swap, Headroom-Balancing und Cron-Wiederherstellung. | <https://thesentientproject.github.io/> | Wird gewartet |
+| [Hatch MCP](https://github.com/wized2/Hatch) | Selbst gehosteter Remote-MCP-Server auf deinem eigenen Cloudflare Worker mit KV: eigene Tools (Text oder HTTPS-API) über eine passwortgeschützte Admin-Seite hinzufügen, ohne neu zu deployen. Mit Notizen, Web-Abruf und GitHub-Tools. MIT-Lizenz. |  | Wird gewartet |
 
 
 ## Tutorials
