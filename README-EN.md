@@ -10,16 +10,6 @@ This repository only includes open source tools based on Cloudflare, to provide 
 
 </div>
 
-## Sponsors
-
-Support ongoing maintenance: planned tiers are **$5/month acknowledgement, $25/month README placement, and $50+/month homepage placement**. See the [sponsorship guide](./SPONSORS.md#english).
-
-**GitHub Sponsors onboarding is pending; payments are not open yet. There are currently no paid sponsors.** Paid placements will be labeled Sponsored. Editorial inclusion follows the existing review criteria.
-
-<!-- sponsors:start -->
-<!-- sponsors:end -->
-
-
 # [<img src="https://img.techrk1688.eu.org/file/e44951f61086ae4dc9591.png" width="250" align="right" alt="Cloudflare">](https://www.cloudflare.com)
 
 > [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&vCenter=true&multiline=true&random=false&height=80&lines=Selected+open+source+projects;+from+Cloudflare+guides,+blogs+and;+other+resources+listed.)](https://git.io/typing-svg)
