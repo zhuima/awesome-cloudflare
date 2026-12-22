@@ -201,6 +201,7 @@
 | [edge-funnel](https://github.com/ridloabelian/edge-funnel) | 基于 Cloudflare Workers + D1 + Cron Triggers 构建的无服务器第一方内容归因与同龄群组分析引擎（D+1/D+3/D+7）。支持无 Cookie 追踪、<10ms 智能跳转、<2KB 采集脚本与收入归因 Webhook。MIT 开源。 | | 维护中 |
 | [A7s](https://github.com/A7s-AI/a7s) | 为 AI Agent 时代打造的轻量级（`< 2 KB`）网站与 AI 爬虫分析工具：原生接入 Cloudflare 边缘日志永久归档非 JS AI 爬虫（GPTBot/ClaudeBot/PerplexityBot）与 `4xx`/`5xx` 路径，交叉比对 Google Search Console 自然点击、收入归因与 41 工具远程 MCP（`https://a7s.ai/mcp`）；配套 MIT 开源离线代码审计与爬虫体检套件。 | <https://a7s.ai/zh/share/demo> | 维护中 |
 | [HeatmapSEO](https://github.com/BennettBlackCode/heatmapseo) | 面向 SEO 代理机构的开源本地 SEO 工具。它在网格上的每个点运行同一个 Google 地图搜索，并把商家在每个点的排名画成彩色热力图；还能审核 Google 商家资料（GBP）、检查引用（citations），并生成白标客户报告门户。部署到你自己的 Cloudflare 账号（Workers、D1 和 Cron），使用你自己的 DataForSEO 密钥。需要 Workers 付费计划（每月 5 美元）。AGPL-3.0 许可。 | <https://heatmapseo.com> | 维护中 |
+| [DotRelay](https://github.com/getdotrelay/tracker) | 基于 Cloudflare Workers 构建的超轻量（`< 2 KB`，1,836 B gzipped）无 Cookie 网站分析与服务端广告转化中继（Meta CAPI & TikTok Events API），支持 `event_id` 去重、自动 WhatsApp 点击追踪、单提示词 AI Coding Agent 安装及托管远程 MCP 服务器（`https://api.dotrelay.app/mcp`）。 | <https://dotrelay.app> | 维护中 |
 
 
 
