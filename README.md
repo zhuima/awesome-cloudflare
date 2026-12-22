@@ -386,6 +386,7 @@
 | [LevelPDF & EU E-Invoice MCP](https://github.com/francis-lhj1994/levelpdf-mcp) | 基于 Cloudflare Workers 构建的 100% 免费零上传 PDF 与欧盟 EN 16931 电子发票（德国 XRechnung 3.0、法国 Factur-X PDF/A-3b、比利时 Peppol BIS 3.0、DATEV EXTF、SEPA pain.001 批量付款 XML 及 IBAN 防篡改审计）套件：包含 32 个纯浏览器本地工具、免 API Key 零数据留存边缘 REST API、OpenAPI 3.1 与 Streamable HTTP 远程 MCP 端点（`/mcp`），配套 MIT 开源 MCP Server、CLI 与 GitHub Action。 | <https://levelpdf.com> | 维护中 |
 | [PatchBeam](https://patchbeam.nvkhang96.workers.dev) | Lightweight <8KB Shadow DOM changelog widget, public SSR release page, RSS 2.0/JSON Feed, and GitHub Release auto-publish API built on Cloudflare Workers + D1. | <https://patchbeam.nvkhang96.workers.dev/c/patchbeam> | Actively maintained |
 | [Minuteform](https://github.com/vedetile-code/minuteform) | MIT 开源表单后端与零依赖 WordPress 白标线索提醒插件，基于 Cloudflare Pages + D1 构建，支持将 CF7/WPForms/Gravity Forms/Elementor 表单提交秒级推送至 Slack、Teams、Discord、ntfy 或 HMAC-SHA256 签名 Webhook。 | <https://minuteform.pages.dev/> | 维护中 |
+| [Freeploy](https://github.com/pullely/freeploy) | 用 TypeScript 重写的 Coolify：控制面运行在 Cloudflare Workers，数据存于 Supabase Postgres，把应用部署到你自己的服务器。Apache-2.0 开源，可 fork 后部署到自己的 Cloudflare 与 Supabase 账户。 | <https://freeploy.io> | 维护中 |
 
 ## 文章
 
