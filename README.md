@@ -379,6 +379,7 @@
 | [Korean Romanize](https://korean-romanize.pages.dev/home) | 基于 Cloudflare Pages Functions 的韩文罗马字转写 API，按韩国官方《国语罗马字标记法》将韩文转为拉丁字母。免注册、免 API Key，一次 GET 即可调用（`/api/romanize?text=한글` → `hangeul`），同时提供 OpenAPI 规范和 MCP 端点（`/mcp`）。 | <https://korean-romanize.pages.dev> | 维护中 |
 | [NetIntel Edge API](https://github.com/bugkerb/netintel-edge-api) | 基于 Cloudflare Workers 构建的零依赖网络情报边缘 API：提供官方 IANA RDAP 域名 WHOIS（注册商、域龄、到期天数、DNSSEC）、IP CIDR/归属与滥用邮箱查询、边缘 IP 地理位置/ASN (`/v1/myip`) 及全记录并行 DNS 查询（A/AAAA/CNAME/MX/NS/TXT/CAA/SOA）。 | <https://netintel-edge-api.jiratthapol.workers.dev> | 维护中 |
 | [LocaFact Render MCP](https://github.com/applecore2002-sketch/locafact-render-mcp) | 纯 Cloudflare Workers 边缘 SVG→PNG 模板生图 API 与 MCP Server（MIT，无 Headless 浏览器，内置 14 套模板与 OG 体检）。 | <https://locafact.com/> | 维护中 |
+| [AI-Search SEO & /llms.txt MCP](https://github.com/thanvantuan/llms-txt-seo-auditor) | 基于 Cloudflare Workers + D1 构建的零依赖开源（MIT）AI 搜索 SEO（`/llms.txt`、`GPTBot`/`ClaudeBot` `robots.txt`、Schema JSON-LD、`<sitemapindex>` 子目录解析与 WAF 403 拦截识别）10 项体检工具，提供免鉴权 Streamable HTTP 远程 MCP（6 工具，已上架官方 MCP Registry `io.github.thanvantuan/vn-seller-nd117-xml-mcp`）、`npx` CLI 与 GitHub Action CI 门禁。 | <https://radar-day-gia.radardaygia.workers.dev/> | 维护中 |
 
 ## 文章
 
