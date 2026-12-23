@@ -273,6 +273,7 @@
 | [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | 21个S3兼容对象存储提供商的全面比较，包括Cloudflare R2。涵盖定价、陷阱和迁移成本。 | <https://storage.mixpeek.com> | 维护中 |
 | [Nubbo](https://nubbo.app/) | Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team. | <https://nubbo.app/> | 维护中 |
 | [Nette Cloudflare R2](https://github.com/nks-hub/nette-cloudflare-r2) | 面向 Nette 框架的 Cloudflare R2 扩展和 PHP 客户端，基于 AWS SDK for PHP：支持分片上传、预签名 URL、生命周期规则和自定义域名管理，并提供 Tracy 调试面板。在使用 R2 的 PHP 应用里运行，不部署到 Workers。 | [Packagist](https://packagist.org/packages/nks-hub/nette-cloudflare-r2) | 维护中 |
+| [BucketPilot](https://bucketpilot.io) | 在一个网页应用中搜索、备份和迁移 Cloudflare R2、Amazon S3 和 Google Cloud Storage 存储桶。商业产品，提供 14 天免费试用。 | <https://bucketpilot.io> | 维护中 |
 
 ## 测速
 

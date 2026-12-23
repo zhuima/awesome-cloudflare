@@ -142,6 +142,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | --- | --- | --- | --- |
 | [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Umfassender Vergleich von S3-kompatiblen Objektspeicher-Anbietern, einschließlich Cloudflare R2. Behandelt Preise, Fallstricke und Migrationskosten. | | Wird gewartet |
 | [Nubbo](https://nubbo.app/) | Übernimm die Kontrolle über deinen Objektspeicher. Ein Workspace für deinen gesamten S3-kompatiblen Speicher, allein oder mit deinem Team. | <https://nubbo.app/> | Wird gewartet |
+| [BucketPilot](https://bucketpilot.io) | Cloudflare-R2-, Amazon-S3- und Google-Cloud-Storage-Buckets in einer Web-App durchsuchen, sichern und migrieren. Kommerziell, 14 Tage kostenlos testen. | <https://bucketpilot.io> | Wird gewartet |
 
 ## Geschwindigkeitstest
 
