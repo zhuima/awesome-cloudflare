@@ -269,6 +269,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [FreeWeave](https://github.com/xjvmdutl/freeweave) | Open-Source-CLI (MIT), die Frontend, Backend, Datenbank, Speicher und Queues aus einer `stack.yaml` auf die Gratis-Pläne von Cloudflare (Workers, D1, R2, Queues, Durable Objects) und anderer Clouds verteilt, deployt und verbindet und vor dem Erreichen eines Gratis-Limits warnt. `npx freeweave demo` läuft ohne Konto. | <https://xjvmdutl.github.io/freeweave/> | Wird gewartet |
 | [Hatch MCP](https://github.com/wized2/Hatch) | Selbst gehosteter Remote-MCP-Server auf deinem eigenen Cloudflare Worker mit KV: eigene Tools (Text oder HTTPS-API) über eine passwortgeschützte Admin-Seite hinzufügen, ohne neu zu deployen. Mit Notizen, Web-Abruf und GitHub-Tools. MIT-Lizenz. |  | Wird gewartet |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-Source-MCP-Speicherserver (MIT), der in deinem eigenen Cloudflare-Konto auf Workers, D1 und Vectorize läuft. Einmal speichern und in Claude, ChatGPT, Cursor oder jedem MCP-Client wieder abrufen. | <https://www.thesecondbrain.dev> | Wird gewartet |
+| [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | Abhängigkeitsfreie Open-Source-CLI und ESM-Bibliothek (MIT) zur kryptografischen Offline-Verifizierung manipulationssicherer, PII-freier täglicher NDJSON-SHA-256-Hashketten-Audit-Logs auf Cloudflare R2 (prüft `GENESIS`-Kette, monotone Zeitstempel und Mandantenisolierung). | <https://gatewall.io> | Wird gewartet |
 
 
 ## Tutorials
