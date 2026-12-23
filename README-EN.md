@@ -186,6 +186,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [dingding](https://github.com/iiop123/dingding) |A file transfer tool based on Cloudflare Workers, storing files in Cloudflare KV. |  | Seems unmaintained |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverless cloud vault built around Telegram and Cloudflare. Supports R2, S3, Discord, HuggingFace, webhook uploads, content moderation, custom domains, and larger file extensions. |  | Maintaining |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-knowledge secure sharing tool. No account needed, end-to-end encrypted, server cannot decrypt. Supports Password / Passkey dual modes for securely sharing passwords, API tokens, recovery codes, private messages, and sensitive files. Built on Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Maintaining |
+| [Clipboard Share](https://github.com/Kangchanghwan/only_ai_project) | An MIT-licensed browser clipboard for sharing text, screenshots and files across devices. Join a room by QR code or link. Built with Vue 3, Socket.IO and Cloudflare R2. The default file limit is 5 GB. The project states that files are kept for up to about a day. Devices sharing a public IP may join the same sharing space automatically, so check the audience before sharing. | <https://www.clipboardapp.org> | Maintaining |
 
 ## Object Storage
 
