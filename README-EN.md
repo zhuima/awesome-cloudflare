@@ -373,6 +373,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [FreeWeave](https://github.com/xjvmdutl/freeweave) | Open-source CLI (MIT) that places a frontend, backend, database, storage and queues from one `stack.yaml` on the free plans of Cloudflare (Workers, D1, R2, Queues, Durable Objects) and other clouds, deploys and wires them, and warns before a free limit runs out. `npx freeweave demo` runs without an account. | <https://xjvmdutl.github.io/freeweave/> | Maintaining |
 | [Hatch MCP](https://github.com/wized2/Hatch) | Self-hosted remote MCP server on your own Cloudflare Worker and KV: add custom tools (text or HTTPS API) from a password-protected admin page without redeploying, with built-in notes, web fetching and GitHub tools. MIT, with a Deploy to Cloudflare button. |  | Maintaining |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-source (MIT) MCP memory server that runs on your own Cloudflare account, built on Workers, D1 and Vectorize. Store something once and recall it in Claude, ChatGPT, Cursor, or any MCP client. | <https://www.thesecondbrain.dev> | Maintained |
+| [AnyHook](https://anyhook.net) | Hosted inbound webhook relay with its edge ingress on Cloudflare Workers. Stores each webhook before delivering it to your server, retries failed deliveries with backoff, and keeps headers and body for replay. Free plan: 10,000 events a month, 1 app, 3 days kept. | <https://anyhook.net> | Maintaining |
 
 
 ## Tutorials
