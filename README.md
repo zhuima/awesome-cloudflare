@@ -406,6 +406,7 @@
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 基于 Cloudflare Pages 与 Workers 构建的 15 语言开源健康工具与 WHO 亚太临床计算器平台：60 款零登录纯前端临床计算器（60/60 支持 MCP）、52 套循证健康测评（含公开方法学中心），集成免鉴权 Streamable HTTP 远程 MCP 端点（`https://healthvietnam.com/mcp`，12 个只读工具）、OpenAPI 3.1（`/openapi.json`）、`/llms.txt`、A2A Agent Card 与 5 个可安装 `SKILL.md` 技能包（`npx skills add healthvietnam/healthvietnam.com`）。仅供教育参考，不构成医疗诊断。 | <https://healthvietnam.com/en/tools> | 维护中 |
 | [Webmaster Tools](https://github.com/investblog/webmaster-tools) | 开源（MIT）浏览器扩展，用于批量操作 Google Search Console。批量添加网站时，可以用 Cloudflare API Token 自动创建 DNS TXT 记录完成验证；也可以批量请求编入索引、批量提交站点地图。 | <https://webmaster.software> | 维护中 |
 | [AI Slopsquat & OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | 基于 Cloudflare Workers 的 Streamable-HTTP MCP 网关与 MIT 开源本地 stdio MCP 服务器，用于检查 npm/PyPI 包是否存在及包龄、查询 OSV.dev 漏洞与提示 GPL/AGPL 许可证风险；托管网关需订阅 API Key，附 OpenAPI 3.1 与 `/.well-known/mcp.json`。 | <https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/health> | 维护中 |
+| [FreeWeave](https://github.com/xjvmdutl/freeweave) | 开源 CLI（MIT），用一个 `stack.yaml` 把前端、后端、数据库、存储和队列放到 Cloudflare（Workers、D1、R2、Queues、Durable Objects）及其他云的免费套餐上，自动部署并连接各组件，在免费额度用完前提醒。`npx freeweave demo` 无需账号即可体验。 | <https://xjvmdutl.github.io/freeweave/> | 维护中 |
 
 ## 文章
 
