@@ -412,6 +412,7 @@
 | [MCP Security & Token FinOps Gateway](https://github.com/xiaomo945/mcp-security-token-auditor) | MIT 开源的本地 stdio MCP 服务，按规则检查配置权限和疑似密钥泄漏，估算提示缓存与 Token 成本。另有 Cloudflare Workers 托管网关，文档标注每日 20 次免费试用。含敏感信息的配置建议仅在本地检查。 | <https://mcp-secops-finops-gateway.f76560453.workers.dev/health> | 维护中 |
 | [Hatch MCP](https://github.com/wized2/Hatch) | 可自托管的远程 MCP 服务器，运行在你自己的 Cloudflare Worker 与 KV 上：在带密码保护的管理页面中添加自定义工具（文本或 HTTPS API），无需重新部署；内置笔记、网页抓取与 GitHub 工具。MIT 开源，支持一键部署。 |  | 维护中 |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | 开源（MIT）的 MCP 记忆服务器，部署在你自己的 Cloudflare 账号上，基于 Workers、D1 和 Vectorize。只需存储一次，即可在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中检索。 | <https://www.thesecondbrain.dev> | 维护中 |
+| [B2B E-Invoice & Compliance Validation Micro-API](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk) | 基于 Cloudflare Workers 的零 PII 双协议（REST + Streamable-HTTP MCP）合规校验边缘 API 与 Node/Python/n8n SDK，支持 Peppol EN 16931 / XRechnung 3.0、欧盟 CBAM XML、NACHA ACH 94 字节与 W3C Sec-GPC 校验（每日 20 次免注册沙盒，附 OpenAPI 3.1 与 `/.well-known/mcp.json`）。 | <https://b2b-einvoice-compliance-api.f76560453.workers.dev/openapi.json> | 维护中 |
 
 ## 文章
 
