@@ -407,6 +407,7 @@
 | [Webmaster Tools](https://github.com/investblog/webmaster-tools) | 开源（MIT）浏览器扩展，用于批量操作 Google Search Console。批量添加网站时，可以用 Cloudflare API Token 自动创建 DNS TXT 记录完成验证；也可以批量请求编入索引、批量提交站点地图。 | <https://webmaster.software> | 维护中 |
 | [AI Slopsquat & OSV License Guard MCP](https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp) | 基于 Cloudflare Workers 的 Streamable-HTTP MCP 网关与 MIT 开源本地 stdio MCP 服务器，用于检查 npm/PyPI 包是否存在及包龄、查询 OSV.dev 漏洞与提示 GPL/AGPL 许可证风险；托管网关需订阅 API Key，附 OpenAPI 3.1 与 `/.well-known/mcp.json`。 | <https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/health> | 维护中 |
 | [FreeWeave](https://github.com/xjvmdutl/freeweave) | 开源 CLI（MIT），用一个 `stack.yaml` 把前端、后端、数据库、存储和队列放到 Cloudflare（Workers、D1、R2、Queues、Durable Objects）及其他云的免费套餐上，自动部署并连接各组件，在免费额度用完前提醒。`npx freeweave demo` 无需账号即可体验。 | <https://xjvmdutl.github.io/freeweave/> | 维护中 |
+| [MCP Security & Token FinOps Gateway](https://github.com/xiaomo945/mcp-security-token-auditor) | MIT 开源的本地 stdio MCP 服务，按规则检查配置权限和疑似密钥泄漏，估算提示缓存与 Token 成本。另有 Cloudflare Workers 托管网关，文档标注每日 20 次免费试用。含敏感信息的配置建议仅在本地检查。 | <https://mcp-secops-finops-gateway.f76560453.workers.dev/health> | 维护中 |
 
 ## 文章
 
