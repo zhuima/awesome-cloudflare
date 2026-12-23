@@ -12,7 +12,7 @@
 >
 > **[查看 GamsGo 订阅优惠 →](https://www.gamsgo.com/share/5zGER)**
 >
-> 推广链接，可能产生佣金。以上为参考价格，实际套餐内容与价格以 GamsGo 结算页面为准；实际节省金额取决于原有套餐和订阅组合。
+> 以上为参考价格，实际套餐内容与价格以 GamsGo 结算页面为准；实际节省金额取决于原有套餐和订阅组合。
 <!-- gamsgo-promotion:end -->
 
 <div align="center">
