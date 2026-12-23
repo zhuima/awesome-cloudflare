@@ -268,6 +268,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Kostenloses AI-Inference-Gateway auf Cloudflare Workers + KV (MIT-Lizenz), kompatibel mit OpenAI, Anthropic und MCP (18 Tools) ueber 20+ Free-Tier-Anbieter mit automatischem Quota-Swap, Headroom-Balancing und Cron-Wiederherstellung. | <https://thesentientproject.github.io/> | Wird gewartet |
 | [FreeWeave](https://github.com/xjvmdutl/freeweave) | Open-Source-CLI (MIT), die Frontend, Backend, Datenbank, Speicher und Queues aus einer `stack.yaml` auf die Gratis-Pläne von Cloudflare (Workers, D1, R2, Queues, Durable Objects) und anderer Clouds verteilt, deployt und verbindet und vor dem Erreichen eines Gratis-Limits warnt. `npx freeweave demo` läuft ohne Konto. | <https://xjvmdutl.github.io/freeweave/> | Wird gewartet |
 | [Hatch MCP](https://github.com/wized2/Hatch) | Selbst gehosteter Remote-MCP-Server auf deinem eigenen Cloudflare Worker mit KV: eigene Tools (Text oder HTTPS-API) über eine passwortgeschützte Admin-Seite hinzufügen, ohne neu zu deployen. Mit Notizen, Web-Abruf und GitHub-Tools. MIT-Lizenz. |  | Wird gewartet |
+| [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-Source-MCP-Speicherserver (MIT), der in deinem eigenen Cloudflare-Konto auf Workers, D1 und Vectorize läuft. Einmal speichern und in Claude, ChatGPT, Cursor oder jedem MCP-Client wieder abrufen. | <https://www.thesecondbrain.dev> | Wird gewartet |
 
 
 ## Tutorials
