@@ -412,6 +412,7 @@
 | [MCP Security & Token FinOps Gateway](https://github.com/xiaomo945/mcp-security-token-auditor) | MIT 开源的本地 stdio MCP 服务，按规则检查配置权限和疑似密钥泄漏，估算提示缓存与 Token 成本。另有 Cloudflare Workers 托管网关，文档标注每日 20 次免费试用。含敏感信息的配置建议仅在本地检查。 | <https://mcp-secops-finops-gateway.f76560453.workers.dev/health> | 维护中 |
 | [Hatch MCP](https://github.com/wized2/Hatch) | 可自托管的远程 MCP 服务器，运行在你自己的 Cloudflare Worker 与 KV 上：在带密码保护的管理页面中添加自定义工具（文本或 HTTPS API），无需重新部署；内置笔记、网页抓取与 GitHub 工具。MIT 开源，支持一键部署。 |  | 维护中 |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | 开源（MIT）的 MCP 记忆服务器，部署在你自己的 Cloudflare 账号上，基于 Workers、D1 和 Vectorize。只需存储一次，即可在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中检索。 | <https://www.thesecondbrain.dev> | 维护中 |
+| [zero-fee-storefront-kit](https://github.com/chaladshop/zero-fee-storefront-kit) | 开源（MIT）自托管零平台费数字商品商店套件，基于 Cloudflare Workers、D1、Stripe 与 Resend（$0/月免费额度部署）。内置零依赖 Python CLI 与 4 工具 stdio MCP 服务器，支持 Stripe HMAC-SHA256 Webhook 校验、300 秒重放防护、CSPRNG 授权码生成与敏感信息扫描。 | <https://www.chaladshop.store> | 维护中 |
 
 ## 文章
 
