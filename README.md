@@ -546,6 +546,7 @@
 | [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | 部署在 Cloudflare Workers 上的免费免登录日本茶工具与每日小游戏合集，包含每日 4×4 茶叶单词归类游戏（[Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)）、24 小时咖啡因半衰期与睡前截止时间计算器（[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)）、每日日本产区地图猜谜与 16 款茶饮实用计算器，支持浏览器本地进度保存与可嵌入微件。 | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | 维护中 |
 | [contact-relay](https://github.com/investblog/contact-relay) | 开源（MIT）的网站联系表单转发服务，运行在 Cloudflare Workers 上，把表单提交发送到 Telegram：不同域名的表单可以发往不同的 Telegram 聊天，内置蜜罐字段、提交时间检查和限流，可选 Turnstile 验证。 | | 维护中 |
 | [Nimbus](https://github.com/svviitzerland/nimbus) | 免费开源的互动课程，用 200 多节像游戏一样的课从零讲解网络、Web、云、安全和 AI，支持印尼语和英语。基于 SvelteKit，部署在 Cloudflare Workers（静态资源 + D1）。MIT 许可，无需注册。 | <https://nimbus.farhanaulianda.my.id> | 维护中 |
+| [2FA](https://github.com/wuzf/2fa) | 基于 Cloudflare Workers + KV 的开源（MIT）自托管两步验证器，支持一键部署。提供 TOTP/HOTP 与 Steam Guard 令牌生成、Chrome/Edge/Firefox 浏览器扩展自动填码、手机端离线 PWA、可选 AES-256-GCM 加密与 WebDAV/S3/OneDrive/Google Drive 自动备份、主流验证器批量迁移导入导出、15 种语言及社区主题。 | <https://2fa-dev.wzf.workers.dev><br>演示密码：`2fa-Demo.` | 维护中 |
 
 ## 教程
 
