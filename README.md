@@ -546,6 +546,7 @@
 | [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | 部署在 Cloudflare Workers 上的免费免登录日本茶工具与每日小游戏合集，包含每日 4×4 茶叶单词归类游戏（[Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)）、24 小时咖啡因半衰期与睡前截止时间计算器（[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)）、每日日本产区地图猜谜与 16 款茶饮实用计算器，支持浏览器本地进度保存与可嵌入微件。 | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | 维护中 |
 | [contact-relay](https://github.com/investblog/contact-relay) | 开源（MIT）的网站联系表单转发服务，运行在 Cloudflare Workers 上，把表单提交发送到 Telegram：不同域名的表单可以发往不同的 Telegram 聊天，内置蜜罐字段、提交时间检查和限流，可选 Turnstile 验证。 | | 维护中 |
 | [Nimbus](https://github.com/svviitzerland/nimbus) | 免费开源的互动课程，用 200 多节像游戏一样的课从零讲解网络、Web、云、安全和 AI，支持印尼语和英语。基于 SvelteKit，部署在 Cloudflare Workers（静态资源 + D1）。MIT 许可，无需注册。 | <https://nimbus.farhanaulianda.my.id> | 维护中 |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 免费 VPN 和免费代理二合一：自动寻找公开服务器，逐个检测，连接能用的，失效后自动换下一个。可在免费服务器之后再接一层 Cloudflare WARP：服务器主人看不到你访问的网站，Cloudflare 看不到你的地址。开源（AGPL-3.0），支持 Windows、macOS、Linux 和 Android，无需注册。 | <https://proxyworkbench.com> | 维护中 |
 
 ## 教程
 
