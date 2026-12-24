@@ -546,6 +546,7 @@
 | [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | 部署在 Cloudflare Workers 上的免费免登录日本茶工具与每日小游戏合集，包含每日 4×4 茶叶单词归类游戏（[Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)）、24 小时咖啡因半衰期与睡前截止时间计算器（[Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)）、每日日本产区地图猜谜与 16 款茶饮实用计算器，支持浏览器本地进度保存与可嵌入微件。 | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | 维护中 |
 | [contact-relay](https://github.com/investblog/contact-relay) | 开源（MIT）的网站联系表单转发服务，运行在 Cloudflare Workers 上，把表单提交发送到 Telegram：不同域名的表单可以发往不同的 Telegram 聊天，内置蜜罐字段、提交时间检查和限流，可选 Turnstile 验证。 | | 维护中 |
 | [Nimbus](https://github.com/svviitzerland/nimbus) | 免费开源的互动课程，用 200 多节像游戏一样的课从零讲解网络、Web、云、安全和 AI，支持印尼语和英语。基于 SvelteKit，部署在 Cloudflare Workers（静态资源 + D1）。MIT 许可，无需注册。 | <https://nimbus.farhanaulianda.my.id> | 维护中 |
+| [Cookoff Champs](https://github.com/hostedinthebarn/cookoffchamps) | 开源（MIT）的家庭厨艺比赛盲投应用：主办方为每道菜拍照并打印二维码海报，客人扫码投票，投票时不知道菜是谁做的；投票结束后依次揭晓第三、第二和第一名。基于 Cloudflare Workers、D1、R2 和 Turnstile 构建，可部署到自己的 Cloudflare 账号。 | <https://cookoffchamps.com> | 维护中 |
 
 ## 教程
 
