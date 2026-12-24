@@ -412,6 +412,7 @@
 | [MCP Security & Token FinOps Gateway](https://github.com/xiaomo945/mcp-security-token-auditor) | MIT 开源的本地 stdio MCP 服务，按规则检查配置权限和疑似密钥泄漏，估算提示缓存与 Token 成本。另有 Cloudflare Workers 托管网关，文档标注每日 20 次免费试用。含敏感信息的配置建议仅在本地检查。 | <https://mcp-secops-finops-gateway.f76560453.workers.dev/health> | 维护中 |
 | [Hatch MCP](https://github.com/wized2/Hatch) | 可自托管的远程 MCP 服务器，运行在你自己的 Cloudflare Worker 与 KV 上：在带密码保护的管理页面中添加自定义工具（文本或 HTTPS API），无需重新部署；内置笔记、网页抓取与 GitHub 工具。MIT 开源，支持一键部署。 |  | 维护中 |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | 开源（MIT）的 MCP 记忆服务器，部署在你自己的 Cloudflare 账号上，基于 Workers、D1 和 Vectorize。只需存储一次，即可在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中检索。 | <https://www.thesecondbrain.dev> | 维护中 |
+| [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | 开源（MIT）的 PDF 生成 API，运行在 Cloudflare Workers 上，用 pdf-lib 从 JSON 生成发票（invoice）、收据（receipt）、报价单（quote）和证书（certificate）PDF，无需 Puppeteer/Chromium。提供免费带水印预览、OpenAPI 3.1 与 llms.txt；正式 PDF 可按次用 Base USDC（x402，0.05 USDC/PDF）或 Ko-fi 预付额度支付。 | <https://pdf-gate.quynguyenbac.workers.dev> | 维护中 |
 
 ## 文章
 
