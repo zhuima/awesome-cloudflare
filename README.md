@@ -417,6 +417,7 @@
 | [Alook](https://github.com/alookai/alook) | 基于 Cloudflare Workers、Durable Objects、D1 和 R2 的开源团队聊天平台（Apache-2.0）。支持频道和私信，可接入本地编程助手。自部署需要 Workers 付费套餐。 | <https://alook.ai> | 维护中 |
 | [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | 离线校验 Cloudflare Workers 写入 R2 的每日 NDJSON 审计日志，检查哈希链连续性、时间戳顺序、租户标识和禁用字段。提供 MIT 开源命令行工具和 ESM 库。 | <https://gatewall.io> | 维护中 |
 | [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | 可自部署的开源 PDF 生成 API（MIT）。在 Cloudflare Workers 上用 pdf-lib 将 JSON 转为发票、收据、报价单和证书。托管版提供免费带水印预览，生成无水印 PDF 需付费。 | <https://pdf-gate.quynguyenbac.workers.dev> | 维护中 |
+| [RenderBox x402](https://github.com/jimmyhype/renderbox-mcp-templates) | 使用 Cloudflare Workers 和 Browser Run 将 HTML、Markdown 或 SVG 渲染为 PDF 或 PNG。MCP 客户端、命令行工具和 10 套模板以 MIT 许可证开源。仓库不含渲染服务端源码。每天可免费试用 5 次，去水印渲染需付费。 | <https://renderbox-x402.hype-support.workers.dev> | 维护中 |
 
 ## 文章
 
