@@ -418,6 +418,7 @@
 | [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | 离线校验 Cloudflare Workers 写入 R2 的每日 NDJSON 审计日志，检查哈希链连续性、时间戳顺序、租户标识和禁用字段。提供 MIT 开源命令行工具和 ESM 库。 | <https://gatewall.io> | 维护中 |
 | [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | 可自部署的开源 PDF 生成 API（MIT）。在 Cloudflare Workers 上用 pdf-lib 将 JSON 转为发票、收据、报价单和证书。托管版提供免费带水印预览，生成无水印 PDF 需付费。 | <https://pdf-gate.quynguyenbac.workers.dev> | 维护中 |
 | [RenderBox x402](https://github.com/jimmyhype/renderbox-mcp-templates) | 使用 Cloudflare Workers 和 Browser Run 将 HTML、Markdown 或 SVG 渲染为 PDF 或 PNG。MCP 客户端、命令行工具和 10 套模板以 MIT 许可证开源。仓库不含渲染服务端源码。每天可免费试用 5 次，去水印渲染需付费。 | <https://renderbox-x402.hype-support.workers.dev> | 维护中 |
+| [B2B E-Invoice & Compliance Validation Micro-API](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk) | 运行在 Cloudflare Workers 上的电子发票与合规校验 API。公开仓库提供 Node.js、Python、n8n 调用示例和 OpenAPI 规范，不含服务端校验源码。沙盒每个 IP 每天可免费调用 20 次。数据会发送到远端，建议仅用脱敏样本测试。 | <https://b2b-einvoice-compliance-api.f76560453.workers.dev/openapi.json> | 维护中 |
 
 ## 文章
 
