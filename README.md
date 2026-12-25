@@ -420,6 +420,7 @@
 | [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | 可自部署的开源 PDF 生成 API（MIT）。在 Cloudflare Workers 上用 pdf-lib 将 JSON 转为发票、收据、报价单和证书。托管版提供免费带水印预览，生成无水印 PDF 需付费。 | <https://pdf-gate.quynguyenbac.workers.dev> | 维护中 |
 | [RenderBox x402](https://github.com/jimmyhype/renderbox-mcp-templates) | 使用 Cloudflare Workers 和 Browser Run 将 HTML、Markdown 或 SVG 渲染为 PDF 或 PNG。MCP 客户端、命令行工具和 10 套模板以 MIT 许可证开源。仓库不含渲染服务端源码。每天可免费试用 5 次，去水印渲染需付费。 | <https://renderbox-x402.hype-support.workers.dev> | 维护中 |
 | [B2B E-Invoice & Compliance Validation Micro-API](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk) | 运行在 Cloudflare Workers 上的电子发票与合规校验 API。公开仓库提供 Node.js、Python、n8n 调用示例和 OpenAPI 规范，不含服务端校验源码。沙盒每个 IP 每天可免费调用 20 次。数据会发送到远端，建议仅用脱敏样本测试。 | <https://b2b-einvoice-compliance-api.f76560453.workers.dev/openapi.json> | 维护中 |
+| [zero-fee-storefront-kit](https://github.com/chaladshop/zero-fee-storefront-kit) | 面向数字商品商店的开发套件。MIT 开源版包含 Cloudflare Workers 示例、D1 表结构、Python 命令行工具和 MCP 服务器，可校验商品目录与 Stripe Webhook。完整结账、签名下载和邮件交付功能需要付费版。 | <https://www.chaladshop.store> | 维护中 |
 
 ## 文章
 
