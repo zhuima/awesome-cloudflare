@@ -431,6 +431,7 @@
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | 用于管理 Cloudflare DNS 的开源命令行工具（MIT）。可导出记录快照、预览单条记录的改动，执行前校验变更计划，写入后重新读取记录核对结果。 | <https://cto-legends.com/modules/legends-cloudflare> | 维护中 |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | 浏览器音频可视化工具包，支持波形分析和 SVG 导出。工具包和示例以 MIT 许可证开源。据提交者介绍，配套在线编辑器使用 Cloudflare Pages 和 R2。 | <https://audiovisualizeronline.com/> | 维护中 |
 | [sidecart](https://github.com/tao-clstr/sidecart) | 开源命令行工具（MIT），通过 Cloudflare Workers 为 Shopify 商店接入 Whop 结账。可配置支付回调、备份商店主题并回滚改动。 | | 维护中 |
+| [Timebox](https://github.com/prataykarali/timebox) | 零依赖 Cloudflare Worker（免费套餐，KV + 每分钟 Cron Triggers），同时暴露 Streamable HTTP MCP（`/mcp`）和 OpenAPI 3.1，为 ChatGPT、Claude、Gemini 提供真实墙钟时间感知、4 阶段时间预算节奏与主动提醒通知。MIT 开源。 | <https://prataykarali.github.io/timebox/> | 维护中 |
 
 ## 文章
 
