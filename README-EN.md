@@ -379,6 +379,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | MIT-licensed CLI and ESM library for offline checks of daily NDJSON audit logs written to R2 by Cloudflare Workers. Checks hash chain continuity, timestamp order, tenant IDs and prohibited fields. | <https://gatewall.io> | Maintained |
 | [仙人指路 (website-navigation)](https://github.com/bingoYB/website-navigation) | Open-source (MIT), self-hostable Chinese web directory. The pages and the site submission API run on Cloudflare Workers, with site search, personal favorites, an admin console and dead-link checks. | <https://nav.imbingo.top> | Maintaining |
 | [2FA](https://github.com/wuzf/2fa) | Self-hosted, open-source authenticator (MIT) on Cloudflare Workers and KV. Supports TOTP, HOTP, Steam Guard, browser autofill, offline use and remote backups. | <https://2fa-dev.wzf.workers.dev><br>Demo password: `2fa-Demo.`<br>**Public demo. Do not enter real secrets.** | Maintaining |
+| [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | Self-hostable PDF API (MIT) that uses pdf-lib on Cloudflare Workers to generate invoices, receipts, quotes and certificates from JSON. The hosted service offers free watermarked previews and charges for PDFs without a watermark. | <https://pdf-gate.quynguyenbac.workers.dev> | Maintaining |
 
 
 ## Tutorials

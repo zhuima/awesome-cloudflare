@@ -415,6 +415,7 @@
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | 开源（MIT）的 MCP 记忆服务器，部署在你自己的 Cloudflare 账号上，基于 Workers、D1 和 Vectorize。只需存储一次，即可在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中检索。 | <https://www.thesecondbrain.dev> | 维护中 |
 | [Alook](https://github.com/alookai/alook) | 基于 Cloudflare Workers、Durable Objects、D1 和 R2 的开源团队聊天平台（Apache-2.0）。支持频道和私信，可接入本地编程助手。自部署需要 Workers 付费套餐。 | <https://alook.ai> | 维护中 |
 | [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | 离线校验 Cloudflare Workers 写入 R2 的每日 NDJSON 审计日志，检查哈希链连续性、时间戳顺序、租户标识和禁用字段。提供 MIT 开源命令行工具和 ESM 库。 | <https://gatewall.io> | 维护中 |
+| [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | 可自部署的开源 PDF 生成 API（MIT）。在 Cloudflare Workers 上用 pdf-lib 将 JSON 转为发票、收据、报价单和证书。托管版提供免费带水印预览，生成无水印 PDF 需付费。 | <https://pdf-gate.quynguyenbac.workers.dev> | 维护中 |
 
 ## 文章
 
