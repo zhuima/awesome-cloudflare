@@ -174,6 +174,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | --- | --- | --- | --- |
 | [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Comparativa completa de proveedores de almacenamiento de objetos compatibles con S3, incluido Cloudflare R2. Cubre precios, trampas y costes de migración. | | En mantenimiento |
 | [Nubbo](https://nubbo.app/) | Toma el control de tu almacenamiento de objetos. Un único espacio de trabajo para todo tu almacenamiento compatible con S3, para ti o para tu equipo. | <https://nubbo.app/> | En mantenimiento |
+| [BucketPilot](https://bucketpilot.io) | Permite buscar, respaldar y migrar buckets de Cloudflare R2, Amazon S3 y Google Cloud Storage. Servicio comercial con 14 días de prueba gratuita. Al terminar la prueba, la consulta y la descarga de archivos siguen siendo gratuitas. No se encontró código fuente público del servicio. | <https://bucketpilot.io> | En mantenimiento |
 
 ## Pruebas de velocidad
 
