@@ -413,6 +413,7 @@
 | [Hatch MCP](https://github.com/wized2/Hatch) | 可自托管的远程 MCP 服务器，运行在你自己的 Cloudflare Worker 与 KV 上：在带密码保护的管理页面中添加自定义工具（文本或 HTTPS API），无需重新部署；内置笔记、网页抓取与 GitHub 工具。MIT 开源，支持一键部署。 |  | 维护中 |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | 开源（MIT）的 MCP 记忆服务器，部署在你自己的 Cloudflare 账号上，基于 Workers、D1 和 Vectorize。只需存储一次，即可在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中检索。 | <https://www.thesecondbrain.dev> | 维护中 |
 | [Alook](https://github.com/alookai/alook) | 基于 Cloudflare Workers、Durable Objects、D1 和 R2 的开源团队聊天平台（Apache-2.0）。支持频道和私信，可接入本地编程助手。自部署需要 Workers 付费套餐。 | <https://alook.ai> | 维护中 |
+| [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | 离线校验 Cloudflare Workers 写入 R2 的每日 NDJSON 审计日志，检查哈希链连续性、时间戳顺序、租户标识和禁用字段。提供 MIT 开源命令行工具和 ESM 库。 | <https://gatewall.io> | 维护中 |
 
 ## 文章
 

@@ -299,6 +299,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [Hatch MCP](https://github.com/wized2/Hatch) | Servidor MCP remoto autoalojado en tu propio Cloudflare Worker con KV: añade herramientas propias (texto o API HTTPS) desde un panel protegido con contraseña, sin volver a desplegar. Incluye notas, lectura de páginas web y herramientas de GitHub. Licencia MIT. |  | En mantenimiento |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Servidor de memoria MCP de código abierto (MIT) que se ejecuta en tu propia cuenta de Cloudflare, basado en Workers, D1 y Vectorize. Guarda algo una vez y recupéralo en Claude, ChatGPT, Cursor o cualquier cliente MCP. | <https://www.thesecondbrain.dev> | En mantenimiento |
 | [Alook](https://github.com/alookai/alook) | Chat de equipo de código abierto (Apache-2.0) con canales, mensajes directos e integración opcional de asistentes de programación locales. El despliegue en Cloudflare Workers con Durable Objects, D1 y R2 requiere un plan de pago de Workers. | <https://alook.ai> | En mantenimiento |
+| [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | Herramienta de línea de comandos y biblioteca ESM con licencia MIT para verificar sin conexión los registros de auditoría diarios en NDJSON que Cloudflare Workers guarda en R2. Comprueba la continuidad de la cadena de hashes, el orden de las marcas de tiempo, los identificadores de cliente y los campos prohibidos. | <https://gatewall.io> | En mantenimiento |
 
 
 ## Tutoriales
