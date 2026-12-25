@@ -378,6 +378,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Alook](https://github.com/alookai/alook) | Open-source team chat (Apache-2.0) with channels, direct messages and optional local coding agents. Self-hosting uses Cloudflare Workers, Durable Objects, D1 and R2 and requires a paid Workers plan. | <https://alook.ai> | Maintained |
 | [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | MIT-licensed CLI and ESM library for offline checks of daily NDJSON audit logs written to R2 by Cloudflare Workers. Checks hash chain continuity, timestamp order, tenant IDs and prohibited fields. | <https://gatewall.io> | Maintained |
 | [仙人指路 (website-navigation)](https://github.com/bingoYB/website-navigation) | Open-source (MIT), self-hostable Chinese web directory. The pages and the site submission API run on Cloudflare Workers, with site search, personal favorites, an admin console and dead-link checks. | <https://nav.imbingo.top> | Maintaining |
+| [2FA](https://github.com/wuzf/2fa) | Self-hosted, open-source authenticator (MIT) on Cloudflare Workers and KV. Supports TOTP, HOTP, Steam Guard, browser autofill, offline use and remote backups. | <https://2fa-dev.wzf.workers.dev><br>Demo password: `2fa-Demo.`<br>**Public demo. Do not enter real secrets.** | Maintaining |
 
 
 ## Tutorials
