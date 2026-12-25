@@ -57,7 +57,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | Nombre | Características | Dirección en línea | Estado |
 | --- | --- | --- | --- |
 | [Telegraph-Image-Hosting](https://github.com/missuo/Telegraph-Image-Hosting) | Uso de Telegraph para alojamiento gratuito de imágenes | | No se mantiene |
-| [cf-image-hosting](https://github.com/ifyour/cf-image-hosting) | Alojamiento ilimitado y gratuito de imágenes en Telegraph, desplegado en Cloudflare. | <https://images.mingming.dev> | En mantenimiento |
+| [cf-image-hosting](https://github.com/ifyour/cf-image-hosting) | Alojamiento ilimitado y gratuito de imágenes en Telegraph, desplegado en Cloudflare. | | No se mantiene |
 | [img-mom](https://github.com/beilunyang/img-mom) | Basado en Cloudflare Workers runtime, ligero y completamente gratuito, soporta múltiples hostings de imágenes (Telegram/Cloudflare R2/Backblaze B2, más hostings en soporte), despliegue rápido. Uso de Wrangler para despliegue rápido | | En mantenimiento |
 | [workers-image-hosting](https://github.com/iiop123/workers-image-hosting) | Hosting de imágenes basado en Cloudflare workers, datos almacenados en KV | | En mantenimiento |
 | [Telegraph-Image](https://github.com/cf-pages/Telegraph-Image) | Solución gratuita de hosting de imágenes, alternativa a Flickr/imgur. Usando Cloudflare Pages y Telegraph. | <https://im.gurl.eu.org/> | En mantenimiento |
