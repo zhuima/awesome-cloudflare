@@ -553,6 +553,7 @@
 | [Nimbus](https://github.com/svviitzerland/nimbus) | 免费开源的互动课程，用 200 多节像游戏一样的课从零讲解网络、Web、云、安全和 AI，支持印尼语和英语。基于 SvelteKit，部署在 Cloudflare Workers（静态资源 + D1）。MIT 许可，无需注册。 | <https://nimbus.farhanaulianda.my.id> | 维护中 |
 | [仙人指路](https://github.com/bingoYB/website-navigation) | 开源（MIT）可自部署的中文网址导航站，页面和推荐接口都跑在 Cloudflare Workers 上，带站内搜索、个人收藏、管理后台和失效巡检。 | <https://nav.imbingo.top> | 维护中 |
 | [2FA](https://github.com/wuzf/2fa) | 可自托管的开源两步验证器（MIT），运行在 Cloudflare Workers 和 KV 上。支持 TOTP、HOTP、Steam Guard、浏览器自动填充、离线使用及远程备份。 | <https://2fa-dev.wzf.workers.dev><br>演示密码：`2fa-Demo.`<br>**公开演示，请勿输入真实密钥。** | 维护中 |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 开源的跨平台代理管理工具，支持 Windows、macOS、Linux 和 Android，可选用 Cloudflare WARP。使用公共代理存在隐私风险，无法保证匿名。 | <https://proxyworkbench.com> | 维护中 |
 
 ## 教程
 
