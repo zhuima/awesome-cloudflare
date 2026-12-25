@@ -265,6 +265,7 @@
 | [mshare](https://github.com/minorcell/mshare) | 把本地 HTML 报告、交互原型或前端预览 10 秒变成带密码、默认 7 天自动过期的私有链接，完整运行在你自己的 Cloudflare 免费账号（Workers + R2 + KV）下。适合发给客户或团队点开即看、又不放心放公网的场景：支持全子资源拦截、默认防收录、独立管理域隔离、CLI、内置后台与 AI 3 分钟代部署，MIT 开源。 | <https://share.minorcell.dev/mshare/> | 维护中 |
 | [Clipboard Share](https://github.com/Kangchanghwan/only_ai_project) | MIT 开源的网页剪贴板，在手机和电脑之间分享文本、截图和文件，支持二维码或链接加入房间。使用 Vue 3、Socket.IO 和 Cloudflare R2。单文件默认上限 5 GB，按项目说明最多保留约 1 天。同一公网 IP 下的设备可能自动加入同一共享空间，请注意分享范围。 | <https://www.clipboardapp.org> | 维护中 |
 | [ClipSync](https://github.com/zlylong/clipsync) | 在 Linux、Windows 和 Android 之间同步剪贴板文本与图片并传输文件。内容端到端加密，由 Cloudflare Workers 和 Durable Objects 中转。 | | 维护中 |
+| [fusen](https://github.com/souvikinator/fusen) | 开源（MIT）工具，可在编程智能体（Claude Code、Codex、OpenCode 等）生成的 HTML 报告、方案和原型上直接评论，由智能体修改文件。分享时，页面和评论发布到你自己的 Cloudflare 账号（Workers + Durable Objects），对方打开链接即可评论，无需注册。免费套餐即可使用。 | <https://getfusen.dev> | 维护中 |
 
 
 

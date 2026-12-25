@@ -145,6 +145,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverlose aggregierte Cloud-Disk auf Basis von Telegram und Cloudflare. Unterstützt R2, S3, Discord, HuggingFace, Webhook-Direktupload, Inhaltsmoderation und benutzerdefinierte Domains. | | Wird gewartet |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-Knowledge-Sicherheitsübertragungstool. Kein Konto erforderlich, Ende-zu-Ende-verschlüsselt, Server kann nicht entschlüsseln. Unterstützt Password / Passkey Dualmodus für die sichere Weitergabe von Passwörtern, API-Tokens, Wiederherstellungscodes, privaten Nachrichten und sensiblen Dateien. Basiert auf Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Wird gewartet |
 | [ClipSync](https://github.com/zlylong/clipsync) | Synchronisiert Texte und Bilder aus der Zwischenablage und überträgt Dateien zwischen Linux, Windows und Android. Cloudflare Workers und Durable Objects leiten die Ende-zu-Ende-verschlüsselten Daten weiter. | | Wird gewartet |
+| [fusen](https://github.com/souvikinator/fusen) | Open-Source-Kommentarebene (MIT) für HTML-Berichte, Pläne und Mockups, die Coding-Agenten (Claude Code, Codex, OpenCode und andere) schreiben; der Agent korrigiert die Datei. Beim Teilen werden Seite und Kommentare im eigenen Cloudflare-Konto veröffentlicht (Workers und Durable Objects), und andere kommentieren über den Link ohne Registrierung. Der Gratis-Plan reicht aus. | <https://getfusen.dev> | Wird gewartet |
 
 ## Objektspeicher
 
