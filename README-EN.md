@@ -381,6 +381,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [2FA](https://github.com/wuzf/2fa) | Self-hosted, open-source authenticator (MIT) on Cloudflare Workers and KV. Supports TOTP, HOTP, Steam Guard, browser autofill, offline use and remote backups. | <https://2fa-dev.wzf.workers.dev><br>Demo password: `2fa-Demo.`<br>**Public demo. Do not enter real secrets.** | Maintaining |
 | [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | Self-hostable PDF API (MIT) that uses pdf-lib on Cloudflare Workers to generate invoices, receipts, quotes and certificates from JSON. The hosted service offers free watermarked previews and charges for PDFs without a watermark. | <https://pdf-gate.quynguyenbac.workers.dev> | Maintaining |
 | [Cookoff Champs](https://github.com/hostedinthebarn/cookoffchamps) | Open-source (MIT) blind voting for family cookoffs: the organizer photographs each dish and prints a QR poster, guests scan it and vote without knowing who cooked what, then the results are revealed from third place to first. Built on Workers, D1, R2 and Turnstile; you can deploy your own copy. | <https://cookoffchamps.com> | Maintained |
+| [Seonix free SEO tools](https://seonix.ai/tools) | 14 free SEO tools built with Next.js and deployed to Cloudflare Workers via OpenNext. Check redirects, sitemaps, structured data and AI crawler access, or generate robots.txt and llms.txt without signing up. No public source code found for the service. | <https://seonix.ai/tools> | Maintaining |
 
 
 ## Tutorials

@@ -557,6 +557,7 @@
 | [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | 开源的跨平台代理管理工具，支持 Windows、macOS、Linux 和 Android，可选用 Cloudflare WARP。使用公共代理存在隐私风险，无法保证匿名。 | <https://proxyworkbench.com> | 维护中 |
 | [Cookoff Champs](https://github.com/hostedinthebarn/cookoffchamps) | 开源（MIT）的家庭厨艺比赛盲投应用：主办方为每道菜拍照并打印二维码海报，客人扫码投票，投票时不知道菜是谁做的；投票结束后依次揭晓第三、第二和第一名。基于 Cloudflare Workers、D1、R2 和 Turnstile 构建，可部署到自己的 Cloudflare 账号。 | <https://cookoffchamps.com> | 维护中 |
 | [JLPT Read](https://jlptread.com/words/furigana) | 基于 Cloudflare Workers、D1、R2 和 KV 的日语分级阅读网站。假名标注、汉字笔顺和字帖工具可免费使用，另有付费会员。未找到该网站的公开源码。 | <https://jlptread.com/words/furigana> | 维护中 |
+| [Seonix free SEO tools](https://seonix.ai/tools) | 通过 OpenNext 部署在 Cloudflare Workers 上的在线 SEO 工具集。14 款工具免费且无需注册，可检查重定向链、站点地图、结构化数据和 AI 爬虫访问权限，也可生成 robots.txt 和 llms.txt。未找到该服务的公开源码。 | <https://seonix.ai/tools> | 维护中 |
 
 ## 教程
 
