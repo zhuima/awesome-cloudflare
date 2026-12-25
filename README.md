@@ -194,6 +194,7 @@
 | [Sink](https://github.com/ccbikai/Sink)                                                 | ccbikai/Sink 是一个在 Cloudflare 上完全运行的简单、快速、安全的链接缩短器，具备分析功能和控制台面板.                                                                                                                                                                                                             | <https://sink.cool/>                                             | 维护中         |
 | [short](https://github.com/molikai-work/short)                                          | 基于 x-dr/short 的项目修改，新增了可以设置短链密码和管理短链、使用 Turnstile 人机验证、黑名单域名管理、跳转页面配置、多域名配置使用。                                                                                                                                                                            | [Demo 地址](https://c1n.top/)                                    | 维护中         |
 | [CFWorkerUrls](https://github.com/PIKACHUIM/CFWorkerUrls)                               | 一个基于CF Worker的短链接跳转服务，支持Lucky STUN自动化 。                                                                                                                                                                                                                                                       | <https://1web.us.kg/>                                            | 维护中         |
+| [Linkrovia](https://github.com/enjoydarts/linkrovia) | 基于 Cloudflare Workers 和 D1 的自托管短链服务，支持按设备、国家或语言设置跳转规则并统计点击量。 | <https://linkrovia.com> | 维护中 |
 
 
 
@@ -227,6 +228,7 @@
 | [Cloudflared-web](https://github.com/WisdomSky/Cloudflared-web) | Cloudflared-web 是一个 docker 镜像，它打包了 cloudflared cli 和简单的 Web UI，以便轻松启动/停止 cloudflare 隧道。 |          | 维护中 |
 | [Cloudflare-Edgetunnel](https://github.com/Royo-Qiao/Cloudflare-Edgetunnel) | 本地 Web 向导，一键把 cmliu/edgetunnel（VLESS+WS+TLS）节点部署到 Cloudflare Pages：自动创建 KV/Pages 项目、绑定自定义域名，TCP 测速优选 CF IP 写入订阅，Clash 导入即用；含自托管管理后台，MIT 许可。 |          | 维护中 |
 | [cfex-cli](https://github.com/muthuishere/cfex-cli)             | 命令行工具，通过 Cloudflare Tunnel 将本地服务用自己的域名暴露到公网，无需端口转发或静态 IP，一条命令即可创建 HTTPS 端点。                                        |          | 维护中 |
+| [VPN Builder](https://github.com/NikiTea/vpn-builder) | 用于在 Cloudflare Pages 上部署 BPB Worker Panel 的桌面工具，支持 KV 和 Gcore CDN。需有 Cloudflare 和 Gcore 账号。 | <https://nikitea.github.io/vpn-builder/> | 维护中 |
 
 ## 加速
 
@@ -262,6 +264,7 @@
 | [ym-transfer](https://github.com/YiMing918/ym-transfer) | 浏览器直传的文件分享工具（Pages + R2 + D1）：免注册，单文件最大 5 GB，文件 24 小时后自动删除、每个链接最多下载 3 次 | | 维护中 |
 | [mshare](https://github.com/minorcell/mshare) | 把本地 HTML 报告、交互原型或前端预览 10 秒变成带密码、默认 7 天自动过期的私有链接，完整运行在你自己的 Cloudflare 免费账号（Workers + R2 + KV）下。适合发给客户或团队点开即看、又不放心放公网的场景：支持全子资源拦截、默认防收录、独立管理域隔离、CLI、内置后台与 AI 3 分钟代部署，MIT 开源。 | <https://share.minorcell.dev/mshare/> | 维护中 |
 | [Clipboard Share](https://github.com/Kangchanghwan/only_ai_project) | MIT 开源的网页剪贴板，在手机和电脑之间分享文本、截图和文件，支持二维码或链接加入房间。使用 Vue 3、Socket.IO 和 Cloudflare R2。单文件默认上限 5 GB，按项目说明最多保留约 1 天。同一公网 IP 下的设备可能自动加入同一共享空间，请注意分享范围。 | <https://www.clipboardapp.org> | 维护中 |
+| [ClipSync](https://github.com/zlylong/clipsync) | 在 Linux、Windows 和 Android 之间同步剪贴板文本与图片并传输文件。内容端到端加密，由 Cloudflare Workers 和 Durable Objects 中转。 | | 维护中 |
 
 
 
@@ -271,7 +274,7 @@
 | 项目                                                                        | 简介                                                                              | 在线地址                      | 状态   |
 | --------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------- | ------ |
 | [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | 21个S3兼容对象存储提供商的全面比较，包括Cloudflare R2。涵盖定价、陷阱和迁移成本。 | <https://storage.mixpeek.com> | 维护中 |
-| [Nubbo](https://nubbo.app/) | Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team. | <https://nubbo.app/> | 维护中 |
+| [Nubbo](https://nubbo.app/) | 面向个人和团队的在线文件管理工具，可连接 Cloudflare R2 和其他兼容 S3 的对象存储。 | <https://nubbo.app/> | 维护中 |
 | [Nette Cloudflare R2](https://github.com/nks-hub/nette-cloudflare-r2) | 面向 Nette 框架的 Cloudflare R2 扩展和 PHP 客户端，基于 AWS SDK for PHP：支持分片上传、预签名 URL、生命周期规则和自定义域名管理，并提供 Tracy 调试面板。在使用 R2 的 PHP 应用里运行，不部署到 Workers。 | [Packagist](https://packagist.org/packages/nks-hub/nette-cloudflare-r2) | 维护中 |
 | [BucketPilot](https://bucketpilot.io) | 在线搜索、备份和迁移 Cloudflare R2、Amazon S3 和 Google Cloud Storage 存储桶。商业服务，提供 14 天免费试用，到期后仍可免费浏览和下载文件。未找到该服务的公开源码。 | <https://bucketpilot.io> | 维护中 |
 
@@ -421,6 +424,13 @@
 | [RenderBox x402](https://github.com/jimmyhype/renderbox-mcp-templates) | 使用 Cloudflare Workers 和 Browser Run 将 HTML、Markdown 或 SVG 渲染为 PDF 或 PNG。MCP 客户端、命令行工具和 10 套模板以 MIT 许可证开源。仓库不含渲染服务端源码。每天可免费试用 5 次，去水印渲染需付费。 | <https://renderbox-x402.hype-support.workers.dev> | 维护中 |
 | [B2B E-Invoice & Compliance Validation Micro-API](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk) | 运行在 Cloudflare Workers 上的电子发票与合规校验 API。公开仓库提供 Node.js、Python、n8n 调用示例和 OpenAPI 规范，不含服务端校验源码。沙盒每个 IP 每天可免费调用 20 次。数据会发送到远端，建议仅用脱敏样本测试。 | <https://b2b-einvoice-compliance-api.f76560453.workers.dev/openapi.json> | 维护中 |
 | [zero-fee-storefront-kit](https://github.com/chaladshop/zero-fee-storefront-kit) | 面向数字商品商店的开发套件。MIT 开源版包含 Cloudflare Workers 示例、D1 表结构、Python 命令行工具和 MCP 服务器，可校验商品目录与 Stripe Webhook。完整结账、签名下载和邮件交付功能需要付费版。 | <https://www.chaladshop.store> | 维护中 |
+| [Claudius](https://github.com/PMDevSolutions/Claudius) | 可用脚本或 React 组件嵌入网站的 Claude 聊天工具。Cloudflare Worker 在服务端保管 Anthropic API 密钥，并通过 KV 限制请求频率。 | <https://claudius-playground.pages.dev> | 维护中 |
+| [Reylo](https://github.com/reylosql/reylo) | 在 TypeScript 中直接导入 SQL 文件，推断查询参数和结果类型。支持 Cloudflare D1 和 Durable Objects 内置的 SQLite。 | <https://reylo.dev/docs/d1> | 维护中 |
+| [Elsinore TikTok Shop Alerts](https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts) | MIT 开源的本地 MCP 服务和集成模板，通过 Elsinore API 只读查询美国 TikTok Shop 的价格、促销和上下架变化。据提交者介绍，线上服务使用 Cloudflare Workers 和 D1。 | <https://elsinore.app/tiktok-shop-mcp> | 维护中 |
+| [t3flare](https://github.com/spiritledsoftware/t3flare) | 非官方的 T3 Code 自托管环境，基于 Cloudflare Workers、Durable Objects 和按需容器运行编程智能体。采用 MIT 许可，处于实验阶段，需 Workers 付费套餐。 | | 维护中 |
+| [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | 用于管理 Cloudflare DNS 的开源命令行工具（MIT）。可导出记录快照、预览单条记录的改动，执行前校验变更计划，写入后重新读取记录核对结果。 | <https://cto-legends.com/modules/legends-cloudflare> | 维护中 |
+| [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | 浏览器音频可视化工具包，支持波形分析和 SVG 导出。工具包和示例以 MIT 许可证开源。据提交者介绍，配套在线编辑器使用 Cloudflare Pages 和 R2。 | <https://audiovisualizeronline.com/> | 维护中 |
+| [sidecart](https://github.com/tao-clstr/sidecart) | 开源命令行工具（MIT），通过 Cloudflare Workers 为 Shopify 商店接入 Whop 结账。可配置支付回调、备份商店主题并回滚改动。 | | 维护中 |
 
 ## 文章
 
@@ -563,6 +573,10 @@
 | [JLPT Read](https://jlptread.com/words/furigana) | 基于 Cloudflare Workers、D1、R2 和 KV 的日语分级阅读网站。假名标注、汉字笔顺和字帖工具可免费使用，另有付费会员。未找到该网站的公开源码。 | <https://jlptread.com/words/furigana> | 维护中 |
 | [Seonix free SEO tools](https://seonix.ai/tools) | 通过 OpenNext 部署在 Cloudflare Workers 上的在线 SEO 工具集。14 款工具免费且无需注册，可检查重定向链、站点地图、结构化数据和 AI 爬虫访问权限，也可生成 robots.txt 和 llms.txt。未找到该服务的公开源码。 | <https://seonix.ai/tools> | 维护中 |
 | [VideoTranslator.org](https://videotranslator.org/) | 基于 Cloudflare Workers、Workers AI、D1 和 R2 的视频翻译与配音服务。[SRT 字幕翻译器](https://videotranslator.org/tools/srt-translator)支持免登录翻译 50 条字幕，免费账号每个文件可翻译 500 条。完整视频翻译按量或按月收费。未找到该服务的公开源码。 | <https://videotranslator.org/> | 维护中 |
+| [Paper Generals 纸上谈兵](https://github.com/hehehai/papergenerals) | 在线中国象棋、国际象棋和将棋游戏，使用 Cloudflare Workers 和 Durable Objects 管理实时对局。代码采用 Apache-2.0，素材另有授权条款。 | <https://papergenerals.com> | 维护中 |
+| [声屿（Shengyu）](https://github.com/HuaBofeng/neteasemusic-cloudflare) | 基于 Cloudflare Workers 和静态资源托管的非官方网易云音乐网页客户端，支持搜索和歌单管理。默认使用第三方 API。 | <https://music.blueni.dpdns.org/> | 维护中 |
+| [FlareTune](https://github.com/arctan303/FlareTune) | 部署在 Cloudflare Workers 上的私人音乐服务器。D1 管理曲库索引，私有 R2 存储音频和封面。 | <https://flaretune.arcinks.com/> | 维护中 |
+| [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | 基于 Cloudflare Workers 的自托管 Brave 浏览器同步服务，每条同步链使用独立的 SQLite Durable Object。 | | 维护中 |
 
 ## 教程
 

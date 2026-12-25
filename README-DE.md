@@ -35,12 +35,14 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
   - [E-Mail](#e-mail)
   - [Blog](#blog)
 - [Gerüst](#gerüst)
+  - [Kurzlinks](#kurzlinks)
   - [Tunnel](#tunnel)
   - [Beschleunigung](#beschleunigung)
   - [Dateifreigabe](#dateifreigabe)
   - [Objektspeicher](#objektspeicher)
   - [Geschwindigkeitstest](#geschwindigkeitstest)
   - [Ueberwachung](#ueberwachung)
+  - [Entwicklerwerkzeuge](#entwicklerwerkzeuge)
   - [Artikel](#artikel)
   - [Sonstiges](#sonstiges)
   - [Tutorials](#tutorials)
@@ -107,11 +109,18 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [a7S Builder](https://github.com/A7s-AI/a7s-builder) | Kostenloses, MIT-lizenziertes, Agent-natives Full-Stack-Starterkit für KI-Produkte und SaaS auf Basis von TanStack Start und Cloudflare (Workers mit Static Assets, D1, R2, Containers / `@cloudflare/sandbox`, Email Service und optionalem Turnstile), vollständig verwaltet mit Cloudflares offizieller `cf`-CLI und `cloudflare.config.ts` (ohne wrangler). Bietet `start.md`-gestütztes Scaffolding, 10 bedarfsgesteuerte Module, lokale Vorschau ohne Docker für $0, Magic-Link-/Passwort-/Google-Anmeldung, getrennte Einzel- und Team-Guthabenbücher, Zahlungen über Waffo Pancake/Dodo Payments/Stripe (Abos, Credit-Pakete, Einmalkäufe), externe `/api/v1/media/*`- und `/mcp`-Endpunkte, 8 Sprachen sowie optionale A7s-Analytics-Integration. | <https://builder.a7s.ai> | Wird gewartet |
 | [MCP Server Kit](https://github.com/debanhq/mcp-server-kit) | Open-Source-Vorlage (MIT) in TypeScript für Remote-MCP-Server auf Basis des offiziellen MCP TypeScript SDK v2 und Hono: Streamable HTTP (MCP 2026-07-28, kompatibel mit Clients für 2025-11-25 / 2025-06-18), OAuth-2.1-Resource-Server (RFC-9728-Metadaten, Prüfung von JWT-Signatur und Audience, Scopes pro Tool), eine Codebasis für Cloudflare Workers (Beispieldaten in KV) oder Node / Docker, offizielle MCP-Konformitätstests in CI. |  | Wird gewartet |
 
+## Kurzlinks
+
+| Name | Merkmale | Online-Adresse | Status |
+| --- | --- | --- | --- |
+| [Linkrovia](https://github.com/enjoydarts/linkrovia) | URL-Kürzer zum Selbsthosten mit Cloudflare Workers und D1. Erfasst Klicks und leitet Besucher je nach Gerät, Land oder Sprache weiter. | <https://linkrovia.com> | Wird gewartet |
+
 ## Tunnel
 
 | Name | Merkmale | Online-Adresse | Status |
 | --- | --- | --- | --- |
 | [Cloudflared-web](https://github.com/WisdomSky/Cloudflared-web) | Cloudflared-web ist ein Docker-Image, das cloudflared CLI und eine einfache Web-UI integriert, um Cloudflare-Tunnel leicht zu starten/stoppen. | | Wird gewartet |
+| [VPN Builder](https://github.com/NikiTea/vpn-builder) | Desktop-App für die Bereitstellung von BPB Worker Panel auf Cloudflare Pages mit KV und dem CDN von Gcore. Konten bei Cloudflare und Gcore sind erforderlich. | <https://nikitea.github.io/vpn-builder/> | Wird gewartet |
 
 ## Beschleunigung
 
@@ -135,13 +144,14 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [dingding](https://github.com/iiop123/dingding) | Ein Dateiübertragungstool, das auf Cloudflare Workers basiert, Dateien werden in Cloudflare KV gespeichert | | Scheint nicht gewartet zu werden |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverlose aggregierte Cloud-Disk auf Basis von Telegram und Cloudflare. Unterstützt R2, S3, Discord, HuggingFace, Webhook-Direktupload, Inhaltsmoderation und benutzerdefinierte Domains. | | Wird gewartet |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-Knowledge-Sicherheitsübertragungstool. Kein Konto erforderlich, Ende-zu-Ende-verschlüsselt, Server kann nicht entschlüsseln. Unterstützt Password / Passkey Dualmodus für die sichere Weitergabe von Passwörtern, API-Tokens, Wiederherstellungscodes, privaten Nachrichten und sensiblen Dateien. Basiert auf Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Wird gewartet |
+| [ClipSync](https://github.com/zlylong/clipsync) | Synchronisiert Texte und Bilder aus der Zwischenablage und überträgt Dateien zwischen Linux, Windows und Android. Cloudflare Workers und Durable Objects leiten die Ende-zu-Ende-verschlüsselten Daten weiter. | | Wird gewartet |
 
 ## Objektspeicher
 
 | Name | Merkmale | Online-Adresse | Status |
 | --- | --- | --- | --- |
 | [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Umfassender Vergleich von S3-kompatiblen Objektspeicher-Anbietern, einschließlich Cloudflare R2. Behandelt Preise, Fallstricke und Migrationskosten. | | Wird gewartet |
-| [Nubbo](https://nubbo.app/) | Übernimm die Kontrolle über deinen Objektspeicher. Ein Workspace für deinen gesamten S3-kompatiblen Speicher, allein oder mit deinem Team. | <https://nubbo.app/> | Wird gewartet |
+| [Nubbo](https://nubbo.app/) | Webanwendung für Einzelpersonen und Teams zur Dateiverwaltung in Cloudflare R2 und anderen S3-kompatiblen Speicherdiensten. | <https://nubbo.app/> | Wird gewartet |
 | [BucketPilot](https://bucketpilot.io) | Buckets in Cloudflare R2, Amazon S3 und Google Cloud Storage durchsuchen, sichern und migrieren. Kommerzieller Dienst mit 14-tägiger kostenloser Testphase. Dateien lassen sich danach weiterhin kostenlos ansehen und herunterladen. Kein öffentlicher Quellcode für den Dienst gefunden. | <https://bucketpilot.io> | Wird gewartet |
 
 ## Geschwindigkeitstest
@@ -163,6 +173,18 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [FlareWatch](https://github.com/saminnet/flarewatch) | Uptime-Monitoring, Cron-Heartbeats und eine Statusseite, die kostenlos auf Cloudflare Workers laufen. Prüft Websites, APIs, TCP-Ports, DNS-Einträge und den Ablauf von Domains und sendet Alarme an Slack, Discord, Telegram und mehr. | <https://demo.flarewatch.app/> | Wird gewartet |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Animierte UptimeRobot-Statusseite mit schreibgeschütztem API-Schlüssel und ohne Datenbank. Mit 90-Tage-Verfügbarkeit, Antwortzeiten, Vorfällen, Badges und Atom-Feed. Läuft auf Workers, Vercel oder Docker. | <https://status.webgooh.tech> | Wird gewartet |
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100 % Free-Tier-Multi-Edge-Server- und HTTP-Uptime-Monitor auf reinen Web-Standard-APIs ohne Laufzeitabhängigkeiten. Läuft auf Cloudflare Workers + D1 (sowie Vercel/Netlify/Deno + Turso oder Node 22) mit 365-Tage-Rollups, Vorfall-Zeitleiste, SVG-Status-Badges und Webhook-Alarmen. MIT-Lizenz. | | Wird gewartet |
+
+## Entwicklerwerkzeuge
+
+| Name | Merkmale | Online-Adresse | Status |
+| --- | --- | --- | --- |
+| [Claudius](https://github.com/PMDevSolutions/Claudius) | Bindet einen Claude-Chat per Skript oder React-Komponente in Websites ein. Ein Cloudflare Worker verwahrt den API-Schlüssel für Anthropic auf dem Server und begrenzt die Anfragerate mit KV. | <https://claudius-playground.pages.dev> | Wird gewartet |
+| [Reylo](https://github.com/reylosql/reylo) | Importiert SQL-Dateien in TypeScript und leitet die Typen von Parametern und Ergebnissen ab. Unterstützt Cloudflare D1 und SQLite in Durable Objects. | <https://reylo.dev/docs/d1> | Wird gewartet |
+| [Elsinore TikTok Shop Alerts](https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts) | Lokaler MCP-Server und Integrationsvorlagen unter MIT-Lizenz für den lesenden Zugriff auf Preis-, Aktions- und Sortimentsänderungen bei TikTok Shop in den USA über die Elsinore-API. Laut Autor nutzt der Onlinedienst Cloudflare Workers und D1. | <https://elsinore.app/tiktok-shop-mcp> | Wird gewartet |
+| [t3flare](https://github.com/spiritledsoftware/t3flare) | Inoffizielle, experimentelle T3-Code-Umgebung unter MIT-Lizenz zum Selbsthosten von Programmieragenten mit Cloudflare Workers, Durable Objects und Containern nach Bedarf. Ein kostenpflichtiger Workers-Tarif ist erforderlich. | | Wird gewartet |
+| [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | CLI für Cloudflare DNS unter MIT-Lizenz. Sie sichert DNS-Einträge, zeigt geplante Änderungen einzelner Einträge an, prüft vorab den Hash des Plans und liest das Ergebnis zur Kontrolle aus. | <https://cto-legends.com/modules/legends-cloudflare> | Wird gewartet |
+| [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | Browserbibliothek zur Analyse von Audiowellenformen und zum SVG-Export. Die Bibliothek und die Beispiele stehen unter der MIT-Lizenz. Laut Autor nutzt der Online-Editor Cloudflare Pages und R2. | <https://audiovisualizeronline.com/> | Wird gewartet |
+| [sidecart](https://github.com/tao-clstr/sidecart) | CLI unter MIT-Lizenz für die Einbindung von Whop in den Shopify-Checkout über Cloudflare Workers. Sie richtet Zahlungswebhooks ein, sichert das Theme und kann Änderungen zurücknehmen. | | Wird gewartet |
 
 ## Artikel
 
@@ -277,6 +299,10 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Seonix free SEO tools](https://seonix.ai/tools) | 14 kostenlose SEO-Tools ohne Anmeldung, mit OpenNext auf Cloudflare Workers bereitgestellt. Sie prüfen Weiterleitungen, Sitemaps, strukturierte Daten und den Zugriff von KI-Crawlern und erstellen robots.txt und llms.txt. Kein öffentlicher Quellcode für den Dienst gefunden. | <https://seonix.ai/tools> | Wird gewartet |
 | [VideoTranslator.org](https://videotranslator.org/) | Videoübersetzung und Synchronisation auf Cloudflare Workers, Workers AI, D1 und R2. Der [SRT-Übersetzer](https://videotranslator.org/tools/srt-translator) übersetzt ohne Anmeldung 50 Untertitel, mit kostenlosem Konto 500 pro Datei. Für vollständige Videos sind Guthaben oder ein Monatsabo erforderlich. Kein öffentlicher Quellcode für den Dienst gefunden. | <https://videotranslator.org/> | Wird gewartet |
 | [zero-fee-storefront-kit](https://github.com/chaladshop/zero-fee-storefront-kit) | Werkzeuge für Shops mit digitalen Produkten. Die MIT-Version enthält ein Beispiel für Cloudflare Workers, ein D1-Schema, eine Python-CLI und einen MCP-Server zur Prüfung von Produktkatalogen und Stripe-Webhooks. Der vollständige Checkout, signierte Downloads und der E-Mail-Versand erfordern die kostenpflichtige Version. | <https://www.chaladshop.store> | Wird gewartet |
+| [Paper Generals](https://github.com/hehehai/papergenerals) | Xiangqi, Schach und Shōgi im Browser. Cloudflare Workers und Durable Objects verwalten die Spielräume in Echtzeit. Der Code steht unter Apache-2.0. Für Grafiken und weitere Materialien gelten eigene Bedingungen. | <https://papergenerals.com> | Wird gewartet |
+| [Shengyu](https://github.com/HuaBofeng/neteasemusic-cloudflare) | Inoffizieller Webclient für NetEase Cloud Music auf Cloudflare Workers mit statischen Inhalten, Suche und Wiedergabelistenverwaltung. Nutzt standardmäßig eine externe API eines Drittanbieters. | <https://music.blueni.dpdns.org/> | Wird gewartet |
+| [FlareTune](https://github.com/arctan303/FlareTune) | Persönlicher Musikserver auf Cloudflare Workers. D1 indexiert die Musikbibliothek, ein privater R2-Bucket speichert Audiodateien und Cover. | <https://flaretune.arcinks.com/> | Wird gewartet |
+| [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | Selbst gehosteter Synchronisierungsserver für den Brave-Browser auf Cloudflare Workers. Jede Synchronisierungskette nutzt ein eigenes Durable Object mit SQLite. | | Wird gewartet |
 
 
 ## Tutorials
