@@ -431,6 +431,7 @@
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | 用于管理 Cloudflare DNS 的开源命令行工具（MIT）。可导出记录快照、预览单条记录的改动，执行前校验变更计划，写入后重新读取记录核对结果。 | <https://cto-legends.com/modules/legends-cloudflare> | 维护中 |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | 浏览器音频可视化工具包，支持波形分析和 SVG 导出。工具包和示例以 MIT 许可证开源。据提交者介绍，配套在线编辑器使用 Cloudflare Pages 和 R2。 | <https://audiovisualizeronline.com/> | 维护中 |
 | [sidecart](https://github.com/tao-clstr/sidecart) | 开源命令行工具（MIT），通过 Cloudflare Workers 为 Shopify 商店接入 Whop 结账。可配置支付回调、备份商店主题并回滚改动。 | | 维护中 |
+| [tunfetch](https://github.com/oxcl/tunfetch) | 可直接替代 `fetch()` 的开源库（MIT），让 Cloudflare Workers 通过 HTTP、HTTPS 和 SOCKS5 代理发送请求。使用 Rust 编写并编译为 WebAssembly，内置 TLS。HTTPS 请求通常需要 Workers 付费套餐。 | | 维护中 |
 
 ## 文章
 
