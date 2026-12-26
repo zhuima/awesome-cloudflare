@@ -185,6 +185,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | CLI für Cloudflare DNS unter MIT-Lizenz. Sie sichert DNS-Einträge, zeigt geplante Änderungen einzelner Einträge an, prüft vorab den Hash des Plans und liest das Ergebnis zur Kontrolle aus. | <https://cto-legends.com/modules/legends-cloudflare> | Wird gewartet |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | Browserbibliothek zur Analyse von Audiowellenformen und zum SVG-Export. Die Bibliothek und die Beispiele stehen unter der MIT-Lizenz. Laut Autor nutzt der Online-Editor Cloudflare Pages und R2. | <https://audiovisualizeronline.com/> | Wird gewartet |
 | [sidecart](https://github.com/tao-clstr/sidecart) | CLI unter MIT-Lizenz für die Einbindung von Whop in den Shopify-Checkout über Cloudflare Workers. Sie richtet Zahlungswebhooks ein, sichert das Theme und kann Änderungen zurücknehmen. | | Wird gewartet |
+| [VeriSwarm](https://github.com/noy23777/veriswarm) | Abhängigkeitsfreier 5-Agenten-DAG-Orchestrator zur Web-Verifizierung mit manipulationssicherer SHA-256-Beweiskette auf Cloudflare Workers (MIT). Führt Live-HTTP-, DOM-, Manifest- und JSON-Schema-Prüfungen mit SSRF-Schutz, Circuit-Breakern pro Host und Hash-Ketten-Verifizierung durch. | <https://veriswarm.usesitemirror.com> | Wird gewartet |
 
 ## Artikel
 
