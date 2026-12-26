@@ -431,6 +431,7 @@
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | 用于管理 Cloudflare DNS 的开源命令行工具（MIT）。可导出记录快照、预览单条记录的改动，执行前校验变更计划，写入后重新读取记录核对结果。 | <https://cto-legends.com/modules/legends-cloudflare> | 维护中 |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | 浏览器音频可视化工具包，支持波形分析和 SVG 导出。工具包和示例以 MIT 许可证开源。据提交者介绍，配套在线编辑器使用 Cloudflare Pages 和 R2。 | <https://audiovisualizeronline.com/> | 维护中 |
 | [sidecart](https://github.com/tao-clstr/sidecart) | 开源命令行工具（MIT），通过 Cloudflare Workers 为 Shopify 商店接入 Whop 结账。可配置支付回调、备份商店主题并回滚改动。 | | 维护中 |
+| [VeriSwarm](https://github.com/noy23777/veriswarm) | 基于 Cloudflare Workers 的零运行时依赖 5 智能体 DAG 网页验证与防篡改 SHA-256 证据链编排器（MIT 开源）。支持实时 HTTP/DOM/清单/JSON Schema 探测、SSRF 防护、按主机熔断重试及链式溯源校验。 | <https://veriswarm.usesitemirror.com> | 维护中 |
 
 ## 文章
 
