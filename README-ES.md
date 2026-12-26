@@ -213,6 +213,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | CLI para Cloudflare DNS con licencia MIT. Guarda instantáneas de los registros, muestra los cambios de cada registro, comprueba el hash del plan antes de aplicarlo y verifica el resultado. | <https://cto-legends.com/modules/legends-cloudflare> | En mantenimiento |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | Biblioteca para analizar ondas de audio y exportarlas a SVG en el navegador. La biblioteca y los ejemplos tienen licencia MIT. Según el autor, el editor en línea usa Cloudflare Pages y R2. | <https://audiovisualizeronline.com/> | En mantenimiento |
 | [sidecart](https://github.com/tao-clstr/sidecart) | CLI con licencia MIT que integra el pago por Whop en Shopify mediante Cloudflare Workers. Configura los webhooks de pago, guarda una copia del tema y permite revertir cambios. | | En mantenimiento |
+| [VeriSwarm](https://github.com/noy23777/veriswarm) | Orquestador sin dependencias de 5 agentes en DAG para verificación web con cadena de evidencias SHA-256 a prueba de manipulaciones en Cloudflare Workers (MIT). Ejecuta sondas reales de HTTP, DOM, manifiestos y JSON Schema con defensa SSRF, disyuntores por host y verificación de trazas. | <https://veriswarm.usesitemirror.com> | En mantenimiento |
 
 ## Artículos
 
