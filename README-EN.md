@@ -239,6 +239,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | MIT-licensed Cloudflare DNS CLI that exports record snapshots, previews changes to individual records, checks the plan hash before applying changes and reads back the result. | <https://cto-legends.com/modules/legends-cloudflare> | Maintained |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | MIT-licensed browser toolkit for audio waveform analysis and SVG export. The author reports that the online editor uses Cloudflare Pages and R2. The repository covers the toolkit and examples only. | <https://audiovisualizeronline.com/> | Maintained |
 | [sidecart](https://github.com/tao-clstr/sidecart) | MIT-licensed CLI that connects a Shopify store to Whop checkout through Cloudflare Workers. It configures payment webhooks, backs up the theme and supports rollbacks. | | Maintained |
+| [VeriSwarm](https://github.com/noy23777/veriswarm) | Zero-dependency 5-agent DAG web verification and tamper-evident SHA-256 evidence orchestrator running on Cloudflare Workers (MIT). Performs live HTTP, DOM, manifest and JSON Schema probes with SSRF defense, per-host circuit breakers and hash-chained trace verification. | <https://veriswarm.usesitemirror.com> | Maintained |
 
 ## Articles
 
