@@ -434,6 +434,7 @@
 | [sidecart](https://github.com/tao-clstr/sidecart) | 开源命令行工具（MIT），通过 Cloudflare Workers 为 Shopify 商店接入 Whop 结账。可配置支付回调、备份商店主题并回滚改动。 | | 维护中 |
 | [LocaFact SaaS Billing UI MCP](https://github.com/applecore2002-sketch/saas-billing-ui-mcp) | 连接 LocaFact 托管服务的开源 MCP 桥接器（MIT），可获取结账、催款和订阅变更等场景的 React 与 Tailwind 组件。10 个组件免费，完整 24 个组件需付费。作者称托管服务运行在 Cloudflare Workers 上，公开仓库不含服务端源码。 | <https://locafact.com/ui> | 维护中 |
 | [tunfetch](https://github.com/oxcl/tunfetch) | 为 Cloudflare Workers 提供类似 `fetch()` 的请求接口，支持 HTTP、HTTPS 和 SOCKS5 代理。使用 Rust 和 WebAssembly 实现（MIT）。代理请求仅支持 HTTP/1.1，访问 HTTPS 目标时的 CPU 用量可能超过免费额度。 | | 维护中 |
+| [Timebox](https://github.com/prataykarali/timebox) | 可自托管的 AI 计时与提醒工具（MIT）。通过 Cloudflare Workers 提供 MCP 和 OpenAPI 接口，使用 KV 保存计时状态，结合 Cron Triggers 和 Durable Objects 触发提醒。推送通知需另行配置。 | <https://prataykarali.github.io/timebox/> | 维护中 |
 
 ## 文章
 
