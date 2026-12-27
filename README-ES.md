@@ -216,6 +216,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | Biblioteca para analizar ondas de audio y exportarlas a SVG en el navegador. La biblioteca y los ejemplos tienen licencia MIT. Según el autor, el editor en línea usa Cloudflare Pages y R2. | <https://audiovisualizeronline.com/> | En mantenimiento |
 | [sidecart](https://github.com/tao-clstr/sidecart) | CLI con licencia MIT que integra el pago por Whop en Shopify mediante Cloudflare Workers. Configura los webhooks de pago, guarda una copia del tema y permite revertir cambios. | | En mantenimiento |
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | Herramienta de verificación web con licencia MIT para Cloudflare Workers. Revisa respuestas HTTP, contenido y manifiestos del sitio, valida datos JSON frente a un esquema y registra cada paso en una cadena de hashes. La integración de modelos es opcional. | <https://veriswarm.usesitemirror.com> | En mantenimiento |
+| [Herdlake](https://github.com/herdlake/herdlake) | Sincroniza los cambios de muchas bases D1, Durable Objects con SQLite y Turso en un solo data lake para consultarlos con una única consulta SQL. Motor en Rust, AGPL-3.0, necesita tu propio PostgreSQL; también hay una versión alojada. | <https://herdlake.com/d1-analytics> | En mantenimiento |
 
 ## Artículos
 
