@@ -158,6 +158,7 @@
 | [AueXUE](https://github.com/AIOVTUE/AueXUE) | 以 Cloudflare D1 和 R2 为数据源的动态博客，支持后台编辑文章、相册、友链和页面内容，并提供 Obsidian 插件管理文章及一键分享。 | <https://aiovtue-blog.pages.dev/> | 维护中 |
 | [ym-blog](https://github.com/YiMing918/ym-blog) | 基于 Cloudflare Pages + D1 + R2 的自研动态博客：手机后台发文、图片视频直传、评论审核、自动备份 | <https://blog.ymblog.cc.cd> | 维护中 |
 | [Walnut Edge CMS](https://github.com/Meirgoo/walnut-edge-cms-community) | 基于 Cloudflare Workers + D1 + R2 的边缘原生开源 CMS（MIT）。支持文章、微内容、页面积木装配与三层自定义数据集，内置主题解耦契约、单实例无限多站点、动态多语言、内置全文搜索、两层边缘缓存与定时任务，可选 Cloudflare Zero Trust（CFA）零信任构建。 | <https://walnut.meirgoo.com> | 维护中 |
+| [arumi-blog](https://github.com/kshooto-cmyk/arumi-blog) | 用于创建和维护 Markdown 静态博客的开源智能体技能（MIT），提供通过 GitHub Actions 发布到 Cloudflare Workers 静态资源的模板，支持站内搜索、RSS 和定时发布。 | <https://arumi-blog-demo.arumi-contact.workers.dev/> | 维护中 |
 
 
 
