@@ -438,6 +438,8 @@
 | [tunfetch](https://github.com/oxcl/tunfetch) | 为 Cloudflare Workers 提供类似 `fetch()` 的请求接口，支持 HTTP、HTTPS 和 SOCKS5 代理。使用 Rust 和 WebAssembly 实现（MIT）。代理请求仅支持 HTTP/1.1，访问 HTTPS 目标时的 CPU 用量可能超过免费额度。 | | 维护中 |
 | [Timebox](https://github.com/prataykarali/timebox) | 可自托管的 AI 计时与提醒工具（MIT）。通过 Cloudflare Workers 提供 MCP 和 OpenAPI 接口，使用 KV 保存计时状态，结合 Cron Triggers 和 Durable Objects 触发提醒。推送通知需另行配置。 | <https://prataykarali.github.io/timebox/> | 维护中 |
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | 运行在 Cloudflare Workers 上的开源网页检查工具（MIT）。分阶段检查 HTTP 响应、页面内容和站点清单，校验 JSON 数据结构，并用哈希链记录检查过程。可选接入自有模型。 | <https://veriswarm.usesitemirror.com> | 维护中 |
+| [ShipPulse Studio](https://github.com/Darren-Ter/shippulse-audit-mcp) | 检查网站首字节时间、安全响应头、技术 SEO 和 `llms.txt`。命令行工具以 MIT 许可证开源，Cloudflare Workers 上的基础检查和远程 MCP 服务免费，扩展套件另收费。 | <https://shippulse-audit.tzyong990808.workers.dev> | 维护中 |
+| [EdgeMCP Inspector](https://github.com/Darren-Ter/edgemcp-inspector-cli) | 检查远程 MCP 服务的握手、工具清单、参数结构、响应头和延迟。命令行工具以 MIT 许可证开源，Cloudflare Workers 上的在线检查免费，部署模板另收费。 | <https://edgemcp-kit.tzyong990808.workers.dev> | 维护中 |
 
 ## 文章
 
