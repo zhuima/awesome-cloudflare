@@ -172,6 +172,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [K-Vault](https://github.com/katelya77/K-Vault) | Bóveda en la nube serverless construida alrededor de Telegram y Cloudflare. Soporta R2, S3, Discord, HuggingFace, cargas por webhook, moderación de contenido y dominios personalizados. | | En mantenimiento |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Herramienta de transferencia segura de conocimiento cero. Sin cuenta necesaria, cifrado de extremo a extremo, el servidor no puede descifrar. Soporta modos duales Password / Passkey para compartir de forma segura contraseñas, tokens API, códigos de recuperación, mensajes privados y archivos sensibles. Construido sobre Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | En mantenimiento |
 | [ClipSync](https://github.com/zlylong/clipsync) | Sincroniza texto e imágenes del portapapeles y permite enviar archivos entre Linux, Windows y Android. Cloudflare Workers y Durable Objects retransmiten los datos cifrados de extremo a extremo. | | En mantenimiento |
+| [fusen](https://github.com/souvikinator/fusen) | Permite comentar informes y prototipos HTML creados por asistentes de programación. Publica la página y los comentarios en tu cuenta de Cloudflare con Workers y Durable Objects. Quien tenga el enlace puede comentar sin registrarse. Licencia MIT. | <https://getfusen.dev> | En mantenimiento |
 
 ## Almacenamiento de objetos
 
