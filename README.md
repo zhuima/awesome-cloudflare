@@ -431,6 +431,7 @@
 | [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | 用于管理 Cloudflare DNS 的开源命令行工具（MIT）。可导出记录快照、预览单条记录的改动，执行前校验变更计划，写入后重新读取记录核对结果。 | <https://cto-legends.com/modules/legends-cloudflare> | 维护中 |
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | 浏览器音频可视化工具包，支持波形分析和 SVG 导出。工具包和示例以 MIT 许可证开源。据提交者介绍，配套在线编辑器使用 Cloudflare Pages 和 R2。 | <https://audiovisualizeronline.com/> | 维护中 |
 | [sidecart](https://github.com/tao-clstr/sidecart) | 开源命令行工具（MIT），通过 Cloudflare Workers 为 Shopify 商店接入 Whop 结账。可配置支付回调、备份商店主题并回滚改动。 | | 维护中 |
+| [LocaFact SaaS Billing UI MCP](https://github.com/applecore2002-sketch/saas-billing-ui-mcp) | 连接 LocaFact 托管服务的开源 MCP 桥接器（MIT），可获取结账、催款和订阅变更等场景的 React 与 Tailwind 组件。10 个组件免费，完整 24 个组件需付费。作者称托管服务运行在 Cloudflare Workers 上，公开仓库不含服务端源码。 | <https://locafact.com/ui> | 维护中 |
 
 ## 文章
 
