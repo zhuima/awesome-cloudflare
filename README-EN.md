@@ -228,6 +228,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100% free-tier multi-edge server & HTTP uptime monitor built on pure Web Standard APIs with zero runtime dependencies. Deploys identically to Cloudflare Workers + D1 (plus Vercel/Netlify/Deno + Turso or Node 22), featuring 365-day inline rollups, incident timeline, SVG status badges, and webhook alerts. MIT licensed. | | Maintaining |
 | [lastping](https://github.com/unitwakes/lastping) | Dead-man's switch for cron jobs (healthchecks.io-lite): jobs ping a URL, and if a ping is late you get a Slack/Discord/ntfy webhook alert, plus one on recovery. Worker + D1 + Cron Trigger; the first ping creates the check; status page, badge, JSON, one-click deploy. | <https://ping.unitwakes.dev/> | Maintaining |
 | [Loglane](https://github.com/coreplanelabs/loglane) | Observability platform that runs on your own Cloudflare account (Workers, R2 and Analytics Engine). Takes logs, traces and metrics over OpenTelemetry, with alerts, dashboards, error tracking and an MCP server. Open source under the MIT license. | <https://loglane.dev> | Maintaining |
+| [Uptime](https://github.com/just-every/run-uptime) | Checks websites and APIs on a schedule using Cloudflare Workers. Choose how many checks in a row must fail to open an incident or pass to close it. MIT license. | [Run locally](https://justevery.com/uptime/?utm_source=awesome-cloudflare-uptime#keep-h) | Maintained |
 
 
 ## Developer Tools
