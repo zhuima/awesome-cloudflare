@@ -197,6 +197,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [miuAgent](https://github.com/tianshanghong/miuagent) | Browser-Arbeitsumgebung für DeepSeek Harness (MIT) mit lokalem OPFS-Speicher, Bash-kompatiblem Terminal, Offline-Python-Sandbox und PDF-Vorschau. Das Gateway läuft auf Cloudflare Workers. Modellaufrufe benötigen eine Netzwerkverbindung. | <https://miuagent.com> | Wird gewartet |
 | [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) | Bot-Schutz für Cloudflare Workers (MIT). Wertet Informationen über verifizierte Bots, Anfragenzähler in Durable Objects und Turnstile-Prüfungen aus, um automatisierten Datenverkehr nach Regeln zuzulassen oder einzuschränken. | [Integrationsanleitung](https://github.com/pluginmd/cloudflare-edge-shield/blob/main/docs/INTEGRATION.md) | Wird gewartet |
 | [cf-workers-d1-preflight](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/cf-workers-d1-preflight) | Offline-CLI für Cloudflare Workers, Pages Functions und D1 (MIT). Warnt vor der Bereitstellung vor möglichen SQL-Grenzwertüberschreitungen, fehlendem `nodejs_compat` und potenziell fest hinterlegten Zugangsdaten in der Wrangler-Konfiguration. | | Wird gewartet |
+| [AgentRoute](https://github.com/adityawirawan002/agentroute) | MIT-lizenzierte Cloudflare-Workers-API und 7-Tool-MCP-Server für nicht-verwahrende EVM- und Solana-DEX-Angebote, MEV-geschützte CoW-Swap-Intents und Cross-Chain-Bridge-Routing über 59 Chains ohne API-Keys oder Verwahrung. | | Wird gewartet |
 
 ## Artikel
 
