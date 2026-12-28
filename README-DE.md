@@ -175,6 +175,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [FlareWatch](https://github.com/saminnet/flarewatch) | Uptime-Monitoring, Cron-Heartbeats und eine Statusseite, die kostenlos auf Cloudflare Workers laufen. Prüft Websites, APIs, TCP-Ports, DNS-Einträge und den Ablauf von Domains und sendet Alarme an Slack, Discord, Telegram und mehr. | <https://demo.flarewatch.app/> | Wird gewartet |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Animierte UptimeRobot-Statusseite mit schreibgeschütztem API-Schlüssel und ohne Datenbank. Mit 90-Tage-Verfügbarkeit, Antwortzeiten, Vorfällen, Badges und Atom-Feed. Läuft auf Workers, Vercel oder Docker. | <https://status.webgooh.tech> | Wird gewartet |
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100 % Free-Tier-Multi-Edge-Server- und HTTP-Uptime-Monitor auf reinen Web-Standard-APIs ohne Laufzeitabhängigkeiten. Läuft auf Cloudflare Workers + D1 (sowie Vercel/Netlify/Deno + Turso oder Node 22) mit 365-Tage-Rollups, Vorfall-Zeitleiste, SVG-Status-Badges und Webhook-Alarmen. MIT-Lizenz. | | Wird gewartet |
+| [Uptime](https://github.com/just-every/run-uptime) | Prüft Websites und APIs regelmäßig mit Cloudflare Workers. Du bestimmst, wie viele fehlgeschlagene Prüfungen in Folge einen Vorfall auslösen und wie viele erfolgreiche ihn wieder schließen. MIT-Lizenz. | [Lokal ausführen](https://justevery.com/uptime/#keep-h) | Wird gewartet |
 
 ## Entwicklerwerkzeuge
 
