@@ -445,6 +445,7 @@
 | [cf-pages-agentic-markdown](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown) | 零依赖 Cloudflare Pages Functions 中间件与静态生成套件（MIT）。支持 `Accept: text/markdown` 内容协商、`X-Markdown-Tokens`、`/llms.txt`、`/llms-full.txt` 与 RFC 9727 `/.well-known/api-catalog` 发现，并防止 SPA 回退误将 HTML 当作 Markdown 返回。 | [示例代码](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown/tree/main/examples) | 维护中 |
 | [Herdlake](https://github.com/herdlake/herdlake) | 将 Cloudflare D1、使用 SQLite 的 Durable Objects 和 Turso 的变更同步到 DuckLake，支持跨库 SQL 查询。Rust 引擎采用 AGPL-3.0 许可证，自托管需单独部署并配置 PostgreSQL，另有托管版。 | <https://herdlake.com/d1-analytics> | 维护中 |
 | [miuAgent](https://github.com/tianshanghong/miuagent) | 在浏览器中运行 DeepSeek Harness 的开源工作台（MIT），提供 OPFS 本地存储、兼容 Bash 的终端、离线 Python 沙盒和 PDF 预览。网关可部署到 Cloudflare Workers，调用模型需要联网。 | <https://miuagent.com> | 维护中 |
+| [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) | 用于 Cloudflare Workers 的开源反爬虫组件（MIT）。结合已验证的机器人信息、Durable Objects 请求计数和 Turnstile 验证，按规则放行或限制自动化流量。 | [集成文档](https://github.com/pluginmd/cloudflare-edge-shield/blob/main/docs/INTEGRATION.md) | 维护中 |
 
 ## 文章
 
