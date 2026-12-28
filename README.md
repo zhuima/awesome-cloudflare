@@ -596,6 +596,7 @@
 | [声屿（Shengyu）](https://github.com/HuaBofeng/neteasemusic-cloudflare) | 基于 Cloudflare Workers 和静态资源托管的非官方网易云音乐网页客户端，支持搜索和歌单管理。默认使用第三方 API。 | <https://music.blueni.dpdns.org/> | 维护中 |
 | [FlareTune](https://github.com/arctan303/FlareTune) | 部署在 Cloudflare Workers 上的私人音乐服务器。D1 管理曲库索引，私有 R2 存储音频和封面。 | <https://flaretune.arcinks.com/> | 维护中 |
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | 基于 Cloudflare Workers 的自托管 Brave 浏览器同步服务，每条同步链使用独立的 SQLite Durable Object。 | | 维护中 |
+| [BetterRewards](https://github.com/betterrewards/betterrewards) | 开源（MIT）的 SaaS 与移动 App 联盟推广系统，支持一键部署到 Cloudflare Workers（搭配 Postgres 如 Neon 与 Cloudflare Email Service / Resend）。通过自有 Stripe、Paddle、Polar、Creem、Dodo Payments、App Store、Google Play 或 RevenueCat 账单核验真实付款并在不可篡改账本中计算佣金，支持 PayPal / Wise 或 CSV 直接打款。 | <https://betterrewards.network> | 维护中 |
 
 ## 教程
 
