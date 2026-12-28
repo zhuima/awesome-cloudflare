@@ -245,6 +245,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | MIT-licensed web verification tool on Cloudflare Workers. Checks HTTP responses, page content and site manifests, validates JSON against a schema and records each step in a hash chain. Model integration is optional. | <https://veriswarm.usesitemirror.com> | Maintained |
 | [cf-pages-agentic-markdown](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown) | Zero-dependency Cloudflare Pages Functions middleware and static generator (MIT) for `Accept: text/markdown` negotiation, `X-Markdown-Tokens`, `/llms.txt`, `/llms-full.txt`, and RFC 9727 `/.well-known/api-catalog` discovery with SPA fallback protection. | [Examples](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown/tree/main/examples) | Maintained |
 | [Herdlake](https://github.com/herdlake/herdlake) | Syncs changes from Cloudflare D1, SQLite-backed Durable Objects and Turso to DuckLake for cross-database SQL queries. Self-hosting the AGPL-3.0 Rust engine requires a separate service and PostgreSQL. A hosted option is available. | <https://herdlake.com/d1-analytics> | Maintained |
+| [miuAgent](https://github.com/tianshanghong/miuagent) | Browser workspace for DeepSeek Harness (MIT) with local OPFS storage, a Bash-compatible terminal, an offline Python sandbox and PDF previews. The gateway runs on Cloudflare Workers. Model calls require network access. | <https://miuagent.com> | Maintained |
 
 ## Articles
 
