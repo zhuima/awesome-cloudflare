@@ -93,6 +93,8 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [flaremail](https://github.com/sakibhasandev/flaremail) | Open-source email for many domains and mailboxes that runs entirely in your own Cloudflare account: mail arrives through Email Routing, is stored in Durable Objects and R2, and goes out through Email Sending. Web inbox, IMAP, POP3 and SMTP for mail apps through a small proxy, and an HTTP API with webhooks. MIT. | | Maintaining |
 | [Ownsend](https://github.com/ownsend-dev/ownsend) | Self-hosted transactional email on Cloudflare Email Service with a Resend-compatible send API: an API key per app, a log of every message, webhooks, templates, inbound routing rules and a suppression list filled from bounces. One Worker with D1, KV, R2 and Queues, all in your own account; MIT-licensed. | <https://ownsend.dev> | Maintaining |
 | [unit-mail](https://github.com/unitwakes/unit-mail) | Receive-only inbox: a Cloudflare Email Worker stores mail for your domain in KV (30 days), with a dependency-free MIME parser that extracts codes and links, a remote MCP server (list/read/wait_for_message, handy for agents waiting on verification mail), a stdlib Python reader and a Deploy to Cloudflare button. MIT. | | Maintaining |
+| [BurnerMail](https://github.com/anxkhn/burnermail) | Disposable email addresses for your extra Cloudflare domains with live OTP capture, R2 attachments, and optional Gmail forwarding. | <https://labs.anaskhan.me/burnermail/> | Active |
+
 
 ## Blog
 
@@ -139,6 +141,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Sink](https://github.com/ccbikai/Sink) |A Simple / Speedy / Secrue Link Shortener with Analytics, 100% run on Cloudflare.| <https://sink.cool/> |  Maintaining|
 | [short](https://github.com/molikai-work/short) | A project modified based on x-dr/short, adding features like setting short link passwords, managing short links, using Turnstile CAPTCHA, managing blacklisted domains, configuring redirect pages, and using multiple domain names. | [Demo](https://c1n.top/) | Maintained |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | Self-hosted URL shortener built on Cloudflare Workers and D1. Tracks clicks and redirects visitors based on device, country or language. | <https://linkrovia.com> | Maintained |
+| [minrl](https://github.com/anxkhn/minrl) | Serverless URL shortener on Cloudflare Workers and KV with custom slugs, QR codes, and live directory management. | <https://labs.anaskhan.me/minrl> | Active |
 
 
 ## Website Analysis
