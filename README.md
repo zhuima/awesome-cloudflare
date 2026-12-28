@@ -136,6 +136,7 @@
 | [unit-mail](https://github.com/unitwakes/unit-mail) | 只收信的个人邮箱：一个 Cloudflare Email Worker 把发到你域名的邮件存进 KV（30 天），附带零依赖 MIME 解析（自动提取验证码和链接）、远程 MCP 服务器（list/read/wait_for_message，适合 AI 智能体等验证邮件）、stdlib Python 命令行读取工具和一键部署按钮。MIT。 | | 维护中 |
 | [FlareMail（arctan303）](https://github.com/arctan303/FlareMail) | 基于 Cloudflare Workers 的自托管域名邮箱（MIT），通过 Email Routing 收信，使用 D1 和 KV，R2 对象存储可选。支持多域名别名、命令行和 MCP 接口。可通过 Resend 或 Cloudflare Email Sending 发信，费用取决于所选服务。 | <https://flaremail.arcinks.com/> | 维护中 |
 | [BurnerMail](https://github.com/anxkhn/burnermail) | 基于 Cloudflare Workers 和 Email Routing 的自托管临时邮箱。使用 D1 保存邮件、R2 存储附件，可转发至已验证的 Gmail 地址。请勿用公开演示接收真实验证码。 | <https://labs.anaskhan.me/burnermail/> | 维护中 |
+| [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) | 基于 Cloudflare Workers、D1、R2 和 Durable Objects 的自托管域名邮箱（MIT），支持收取域名下任意地址的邮件和筛选发件人。通过 Cloudflare Email Sending 向未验证地址发信需 Workers 付费套餐。 | <https://ferdousbhai.com/cloudmail> | 维护中 |
 
 
 ## 博客

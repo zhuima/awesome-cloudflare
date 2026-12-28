@@ -83,6 +83,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Ownlist](https://github.com/pfstr/ownlist) | Serverloser Newsletter im eigenen Cloudflare-Konto: Anmelde- und Einbettformular, Abmeldung per Klick, Versand über eine Warteschlange, RSS-zu-E-Mail; die Abonnenten liegen in der eigenen D1-Datenbank, Versand über eine beliebige E-Mail-API. | | Wird gewartet |
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Eine kuratierte Liste von Projekten für Cloudflare Email Routing und Email Sending: Team-Webmail, Versand-APIs, Newsletter, Postfächer für KI-Agenten, Helpdesks, temporäre E-Mail und Bibliotheken. | | Wird gewartet |
 | [BurnerMail](https://github.com/anxkhn/burnermail) | Selbst gehostete Einwegadressen mit Cloudflare Workers und Email Routing. Speichert Nachrichten in D1 und Anhänge in R2. Eine Weiterleitung an eine bestätigte Gmail-Adresse ist möglich. Für echte Bestätigungscodes keine öffentliche Demo verwenden. | <https://labs.anaskhan.me/burnermail/> | Wird gewartet |
+| [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) | Selbst gehosteter E-Mail-Dienst für eigene Domains mit Cloudflare Workers, D1, R2 und Durable Objects (MIT). Unterstützt Catch-all-Adressen und Absenderfilter. Für den Versand an nicht verifizierte Adressen über Cloudflare Email Sending ist ein kostenpflichtiger Workers-Tarif erforderlich. | <https://ferdousbhai.com/cloudmail> | Wird gewartet |
 
 ## Blog
 
