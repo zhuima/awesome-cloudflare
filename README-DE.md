@@ -188,6 +188,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | Browserbibliothek zur Analyse von Audiowellenformen und zum SVG-Export. Die Bibliothek und die Beispiele stehen unter der MIT-Lizenz. Laut Autor nutzt der Online-Editor Cloudflare Pages und R2. | <https://audiovisualizeronline.com/> | Wird gewartet |
 | [sidecart](https://github.com/tao-clstr/sidecart) | CLI unter MIT-Lizenz für die Einbindung von Whop in den Shopify-Checkout über Cloudflare Workers. Sie richtet Zahlungswebhooks ein, sichert das Theme und kann Änderungen zurücknehmen. | | Wird gewartet |
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | Webprüfwerkzeug für Cloudflare Workers unter MIT-Lizenz. Prüft HTTP-Antworten, Seiteninhalte und Website-Manifeste, validiert JSON anhand eines Schemas und protokolliert die Schritte in einer Hashkette. Modelle lassen sich optional einbinden. | <https://veriswarm.usesitemirror.com> | Wird gewartet |
+| [cloudflare-edge-shield](https://github.com/pluginmd/cloudflare-edge-shield) | Mehrstufige Anti-Scraping- und Bot-Schutz-Bibliothek unter MIT-Lizenz für Cloudflare Workers. Bietet 0ms-Fast-Path für verifizierte Such-/KI-Bots, 64-Shard-Durable-Object-Zähler (RAM für heiße Zähler, SQLite nur für `/r/*`-Honeypots), Read-API-Same-Origin-Schutz sowie Turnstile-/SHA-256-PoW-Prüfung inklusive Vitest-Testsuite. | | Wird gewartet |
 
 ## Artikel
 
