@@ -82,6 +82,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [MailySend](https://github.com/GagnDeep/mailysend) | Selbst gehostete E-Mail-Plattform mit einer Resend-kompatiblen API: transaktionaler Versand, Newsletter, Automatisierungen, Posteingänge und Zustellbarkeitsanalysen. Auf Workers, D1, R2, KV, Queues, Durable Objects und Email Routing, alles im eigenen Konto. | <https://mailysend.com/> | Wird gewartet |
 | [Ownlist](https://github.com/pfstr/ownlist) | Serverloser Newsletter im eigenen Cloudflare-Konto: Anmelde- und Einbettformular, Abmeldung per Klick, Versand über eine Warteschlange, RSS-zu-E-Mail; die Abonnenten liegen in der eigenen D1-Datenbank, Versand über eine beliebige E-Mail-API. | | Wird gewartet |
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Eine kuratierte Liste von Projekten für Cloudflare Email Routing und Email Sending: Team-Webmail, Versand-APIs, Newsletter, Postfächer für KI-Agenten, Helpdesks, temporäre E-Mail und Bibliotheken. | | Wird gewartet |
+| [BurnerMail](https://github.com/anxkhn/burnermail) | Selbst gehostete Einwegadressen mit Cloudflare Workers und Email Routing. Speichert Nachrichten in D1 und Anhänge in R2. Eine Weiterleitung an eine bestätigte Gmail-Adresse ist möglich. Für echte Bestätigungscodes keine öffentliche Demo verwenden. | <https://labs.anaskhan.me/burnermail/> | Wird gewartet |
 
 ## Blog
 
@@ -115,6 +116,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | Name | Merkmale | Online-Adresse | Status |
 | --- | --- | --- | --- |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | URL-Kürzer zum Selbsthosten mit Cloudflare Workers und D1. Erfasst Klicks und leitet Besucher je nach Gerät, Land oder Sprache weiter. | <https://linkrovia.com> | Wird gewartet |
+| [minrl](https://github.com/anxkhn/minrl) | Open-Source-URL-Kürzer auf Cloudflare Workers und KV (GPL-3.0) mit eigenen Kurzpfaden, QR-Codes und Linkverwaltung. | <https://labs.anaskhan.me/minrl/> | Wird gewartet |
 
 ## Tunnel
 

@@ -135,6 +135,7 @@
 | [Ownsend](https://github.com/ownsend-dev/ownsend) | 自托管的事务邮件服务，基于 Cloudflare Email Service，发信 API 兼容 Resend：每个应用独立的 API Key、完整的发信日志、Webhook、模板、收信路由规则，以及根据退信自动维护的抑制名单。单个 Worker 加 D1、KV、R2 和 Queues，全部运行在你自己的 Cloudflare 账号里，MIT 开源。 | <https://ownsend.dev> | 维护中 |
 | [unit-mail](https://github.com/unitwakes/unit-mail) | 只收信的个人邮箱：一个 Cloudflare Email Worker 把发到你域名的邮件存进 KV（30 天），附带零依赖 MIME 解析（自动提取验证码和链接）、远程 MCP 服务器（list/read/wait_for_message，适合 AI 智能体等验证邮件）、stdlib Python 命令行读取工具和一键部署按钮。MIT。 | | 维护中 |
 | [FlareMail（arctan303）](https://github.com/arctan303/FlareMail) | 基于 Cloudflare Workers 的自托管域名邮箱（MIT），通过 Email Routing 收信，使用 D1 和 KV，R2 对象存储可选。支持多域名别名、命令行和 MCP 接口。可通过 Resend 或 Cloudflare Email Sending 发信，费用取决于所选服务。 | <https://flaremail.arcinks.com/> | 维护中 |
+| [BurnerMail](https://github.com/anxkhn/burnermail) | 基于 Cloudflare Workers 和 Email Routing 的自托管临时邮箱。使用 D1 保存邮件、R2 存储附件，可转发至已验证的 Gmail 地址。请勿用公开演示接收真实验证码。 | <https://labs.anaskhan.me/burnermail/> | 维护中 |
 
 
 ## 博客
@@ -198,6 +199,7 @@
 | [short](https://github.com/molikai-work/short)                                          | 基于 x-dr/short 的项目修改，新增了可以设置短链密码和管理短链、使用 Turnstile 人机验证、黑名单域名管理、跳转页面配置、多域名配置使用。                                                                                                                                                                            | [Demo 地址](https://c1n.top/)                                    | 维护中         |
 | [CFWorkerUrls](https://github.com/PIKACHUIM/CFWorkerUrls)                               | 一个基于CF Worker的短链接跳转服务，支持Lucky STUN自动化 。                                                                                                                                                                                                                                                       | <https://1web.us.kg/>                                            | 维护中         |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | 基于 Cloudflare Workers 和 D1 的自托管短链服务，支持按设备、国家或语言设置跳转规则并统计点击量。 | <https://linkrovia.com> | 维护中 |
+| [minrl](https://github.com/anxkhn/minrl) | 部署在 Cloudflare Workers 和 KV 上的开源短链服务（GPL-3.0），支持自定义短网址路径、生成二维码和管理链接。 | <https://labs.anaskhan.me/minrl/> | 维护中 |
 
 
 

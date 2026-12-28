@@ -85,6 +85,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [MailySend](https://github.com/GagnDeep/mailysend) | Plataforma de correo autoalojada con una API compatible con Resend: envíos transaccionales, campañas, automatizaciones, buzones de entrada y analíticas de entregabilidad. Sobre Workers, D1, R2, KV, Queues, Durable Objects y Email Routing, todo en tu propia cuenta. | <https://mailysend.com/> | En mantenimiento |
 | [Ownlist](https://github.com/pfstr/ownlist) | Newsletter serverless en tu propia cuenta de Cloudflare: formulario de suscripción e incrustable, baja con un clic, envíos en cola, RSS a correo; los suscriptores quedan en tu propia D1 y el envío usa cualquier API de correo. | | En mantenimiento |
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Una lista seleccionada de proyectos para Cloudflare Email Routing y Email Sending: webmail para equipos, APIs de envío, newsletters, bandejas para agentes de IA, help desks, correo temporal y bibliotecas. | | En mantenimiento |
+| [BurnerMail](https://github.com/anxkhn/burnermail) | Correo temporal autoalojado con Cloudflare Workers y Email Routing. Guarda los mensajes en D1 y los adjuntos en R2, con reenvío opcional a una dirección de Gmail verificada. Evita recibir códigos de verificación reales en la demo pública. | <https://labs.anaskhan.me/burnermail/> | En mantenimiento |
 
 ## Blog
 
@@ -129,6 +130,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [Sink](https://github.com/ccbikai/Sink)  |Un acortador de enlaces simple / rápido / seguro con análisis, 100% operado en Cloudflare.| <https://sink.cool/>| En mantenimiento|
 | [short](https://github.com/molikai-work/short) | Un proyecto modificado basado en x-dr/short, que añade funciones como la configuración de contraseñas para enlaces cortos, la gestión de enlaces cortos, el uso de CAPTCHA de Turnstile, la gestión de dominios en lista negra, la configuración de páginas de redirección y el uso de múltiples dominios. | [Demo](https://c1n.top/) | Mantenido |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | Acortador de enlaces que puedes alojar en Cloudflare Workers y D1. Registra los clics y redirige según el dispositivo, el país o el idioma. | <https://linkrovia.com> | En mantenimiento |
+| [minrl](https://github.com/anxkhn/minrl) | Acortador de enlaces de código abierto para Cloudflare Workers y KV (GPL-3.0) con rutas personalizadas, códigos QR y gestión de enlaces. | <https://labs.anaskhan.me/minrl/> | En mantenimiento |
 
 
 
