@@ -442,6 +442,7 @@
 | [ShipPulse Studio](https://github.com/Darren-Ter/shippulse-audit-mcp) | 检查网站首字节时间、安全响应头、技术 SEO 和 `llms.txt`。命令行工具以 MIT 许可证开源，Cloudflare Workers 上的基础检查和远程 MCP 服务免费，扩展套件另收费。 | <https://shippulse-audit.tzyong990808.workers.dev> | 维护中 |
 | [EdgeMCP Inspector](https://github.com/Darren-Ter/edgemcp-inspector-cli) | 检查远程 MCP 服务的握手、工具清单、参数结构、响应头和延迟。命令行工具以 MIT 许可证开源，Cloudflare Workers 上的在线检查免费，部署模板另收费。 | <https://edgemcp-kit.tzyong990808.workers.dev> | 维护中 |
 | [cf-pages-agentic-markdown](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown) | 零依赖 Cloudflare Pages Functions 中间件与静态生成套件（MIT）。支持 `Accept: text/markdown` 内容协商、`X-Markdown-Tokens`、`/llms.txt`、`/llms-full.txt` 与 RFC 9727 `/.well-known/api-catalog` 发现，并防止 SPA 回退误将 HTML 当作 Markdown 返回。 | [示例代码](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown/tree/main/examples) | 维护中 |
+| [Herdlake](https://github.com/herdlake/herdlake) | 将 Cloudflare D1、使用 SQLite 的 Durable Objects 和 Turso 的变更同步到 DuckLake，支持跨库 SQL 查询。Rust 引擎采用 AGPL-3.0 许可证，自托管需单独部署并配置 PostgreSQL，另有托管版。 | <https://herdlake.com/d1-analytics> | 维护中 |
 
 ## 文章
 

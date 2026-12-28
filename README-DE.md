@@ -189,6 +189,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [sidecart](https://github.com/tao-clstr/sidecart) | CLI unter MIT-Lizenz für die Einbindung von Whop in den Shopify-Checkout über Cloudflare Workers. Sie richtet Zahlungswebhooks ein, sichert das Theme und kann Änderungen zurücknehmen. | | Wird gewartet |
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | Webprüfwerkzeug für Cloudflare Workers unter MIT-Lizenz. Prüft HTTP-Antworten, Seiteninhalte und Website-Manifeste, validiert JSON anhand eines Schemas und protokolliert die Schritte in einer Hashkette. Modelle lassen sich optional einbinden. | <https://veriswarm.usesitemirror.com> | Wird gewartet |
 | [cf-pages-agentic-markdown](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown) | Abhängigkeitsfreie Cloudflare-Pages-Functions-Middleware und statischer Generator unter MIT-Lizenz für `Accept: text/markdown`-Aushandlung, `X-Markdown-Tokens`, `/llms.txt`, `/llms-full.txt` und RFC-9727-`/.well-known/api-catalog`-Discovery mit SPA-Fallback-Schutz. | [Beispiele](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown/tree/main/examples) | Wird gewartet |
+| [Herdlake](https://github.com/herdlake/herdlake) | Synchronisiert Änderungen aus Cloudflare D1, SQLite-basierten Durable Objects und Turso mit DuckLake für datenbankübergreifende SQL-Abfragen. Die Rust-Engine (AGPL-3.0) läuft als eigener Dienst mit PostgreSQL. Eine gehostete Variante ist verfügbar. | <https://herdlake.com/d1-analytics> | Wird gewartet |
 
 ## Artikel
 
