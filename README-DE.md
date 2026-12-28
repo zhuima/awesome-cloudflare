@@ -188,6 +188,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | Browserbibliothek zur Analyse von Audiowellenformen und zum SVG-Export. Die Bibliothek und die Beispiele stehen unter der MIT-Lizenz. Laut Autor nutzt der Online-Editor Cloudflare Pages und R2. | <https://audiovisualizeronline.com/> | Wird gewartet |
 | [sidecart](https://github.com/tao-clstr/sidecart) | CLI unter MIT-Lizenz für die Einbindung von Whop in den Shopify-Checkout über Cloudflare Workers. Sie richtet Zahlungswebhooks ein, sichert das Theme und kann Änderungen zurücknehmen. | | Wird gewartet |
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | Webprüfwerkzeug für Cloudflare Workers unter MIT-Lizenz. Prüft HTTP-Antworten, Seiteninhalte und Website-Manifeste, validiert JSON anhand eines Schemas und protokolliert die Schritte in einer Hashkette. Modelle lassen sich optional einbinden. | <https://veriswarm.usesitemirror.com> | Wird gewartet |
+| [cf-pages-agentic-markdown](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown) | Abhängigkeitsfreie Cloudflare-Pages-Functions-Middleware und statischer Generator unter MIT-Lizenz für `Accept: text/markdown`-Aushandlung, `X-Markdown-Tokens`, `/llms.txt`, `/llms-full.txt` und RFC-9727-`/.well-known/api-catalog`-Discovery mit SPA-Fallback-Schutz. | [Beispiele](https://github.com/nexuslinkproductions/cf-pages-agentic-markdown/tree/main/examples) | Wird gewartet |
 
 ## Artikel
 
