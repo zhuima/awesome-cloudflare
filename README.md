@@ -596,6 +596,7 @@
 | [声屿（Shengyu）](https://github.com/HuaBofeng/neteasemusic-cloudflare) | 基于 Cloudflare Workers 和静态资源托管的非官方网易云音乐网页客户端，支持搜索和歌单管理。默认使用第三方 API。 | <https://music.blueni.dpdns.org/> | 维护中 |
 | [FlareTune](https://github.com/arctan303/FlareTune) | 部署在 Cloudflare Workers 上的私人音乐服务器。D1 管理曲库索引，私有 R2 存储音频和封面。 | <https://flaretune.arcinks.com/> | 维护中 |
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | 基于 Cloudflare Workers 的自托管 Brave 浏览器同步服务，每条同步链使用独立的 SQLite Durable Object。 | | 维护中 |
+| [social0-cf](https://github.com/indiefleet/social0-cf) | 开源的单用户社交媒体定时发布工具（AGPL-3.0）。部署在你自己的 Cloudflare 账户上，使用 Workers、D1、R2 和 Durable Objects，可运行于免费版 Workers 套餐。支持 Bluesky、X、LinkedIn、Threads、Instagram、Facebook 主页和 TikTok。 | <https://github.com/indiefleet/social0-cf> | 维护中 |
 
 ## 教程
 

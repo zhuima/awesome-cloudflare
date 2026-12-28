@@ -315,6 +315,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Shengyu](https://github.com/HuaBofeng/neteasemusic-cloudflare) | Inoffizieller Webclient für NetEase Cloud Music auf Cloudflare Workers mit statischen Inhalten, Suche und Wiedergabelistenverwaltung. Nutzt standardmäßig eine externe API eines Drittanbieters. | <https://music.blueni.dpdns.org/> | Wird gewartet |
 | [FlareTune](https://github.com/arctan303/FlareTune) | Persönlicher Musikserver auf Cloudflare Workers. D1 indexiert die Musikbibliothek, ein privater R2-Bucket speichert Audiodateien und Cover. | <https://flaretune.arcinks.com/> | Wird gewartet |
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | Selbst gehosteter Synchronisierungsserver für den Brave-Browser auf Cloudflare Workers. Jede Synchronisierungskette nutzt ein eigenes Durable Object mit SQLite. | | Wird gewartet |
+| [social0-cf](https://github.com/indiefleet/social0-cf) | Quelloffener Planer für Social-Media-Beiträge für eine Person (AGPL-3.0). Läuft im eigenen Cloudflare-Konto auf Workers, D1, R2 und Durable Objects, im kostenlosen Workers-Tarif. Veröffentlicht auf Bluesky, X, LinkedIn, Threads, Instagram, Facebook-Seiten und TikTok. | <https://github.com/indiefleet/social0-cf> | Wird gewartet |
 
 
 ## Tutorials
