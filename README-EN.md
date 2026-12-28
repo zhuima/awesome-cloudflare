@@ -242,6 +242,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | MIT-licensed browser toolkit for audio waveform analysis and SVG export. The author reports that the online editor uses Cloudflare Pages and R2. The repository covers the toolkit and examples only. | <https://audiovisualizeronline.com/> | Maintained |
 | [sidecart](https://github.com/tao-clstr/sidecart) | MIT-licensed CLI that connects a Shopify store to Whop checkout through Cloudflare Workers. It configures payment webhooks, backs up the theme and supports rollbacks. | | Maintained |
 | [VeriSwarm](https://github.com/noy23777/veriswarm) | MIT-licensed web verification tool on Cloudflare Workers. Checks HTTP responses, page content and site manifests, validates JSON against a schema and records each step in a hash chain. Model integration is optional. | <https://veriswarm.usesitemirror.com> | Maintained |
+| [cf-workers-d1-preflight](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/cf-workers-d1-preflight) | Zero-dependency offline static preflight CLI for Cloudflare Workers, Pages Functions, and D1 SQLite (MIT). Catches D1 50-byte `LIKE` pattern crashes, compound `UNION ALL` limits, missing `nodejs_compat`, and hardcoded secrets in Wrangler config before `wrangler deploy`. | | Maintained |
 
 ## Articles
 
