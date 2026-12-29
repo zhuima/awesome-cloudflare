@@ -234,6 +234,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [apple-auth-edge](https://github.com/andyleeboo/apple-auth-edge) | Librería Web Crypto sin dependencias para Cloudflare Workers (MIT) para Apple APNs, App Store Connect, StoreKit 2 JWS (cadena x5c fija de Apple Root CA-G3) y verificación de Sign in with Apple. | [npm](https://www.npmjs.com/package/apple-auth-edge) | En mantenimiento |
 | [fcm-edge](https://github.com/andyleeboo/fcm-edge) | Cliente HTTP v1 de Firebase Cloud Messaging para Cloudflare Workers (MIT) con caché de tokens en KV, envío por lotes con concurrencia limitada y clasificación de tokens obsoletos. | [npm](https://www.npmjs.com/package/fcm-edge) | En mantenimiento |
 | [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | Proxy HTTP para Cloudflare Workers y Durable Objects (Apache-2.0). Admite preferencias de ubicación o restricciones de jurisdicción. Una preferencia no garantiza el punto de salida exacto. | | En mantenimiento |
+| [drizzle-cloudflare-kv-cache-adapter](https://github.com/BitByBit-B3/drizzle-cloudflare-kv-cache-adapter) | Adaptador de caché de consultas en Cloudflare KV para Drizzle ORM (MIT). Implementa la interfaz de caché de Drizzle para consultas con muchas lecturas en Workers y D1, sin añadir Redis. | <https://drizzle-kv-cache.bbyb.dev/> | En mantenimiento |
 
 ## Artículos
 
