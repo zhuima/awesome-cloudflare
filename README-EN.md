@@ -253,6 +253,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [cf-workers-d1-preflight](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/cf-workers-d1-preflight) | Offline CLI for Cloudflare Workers, Pages Functions and D1 (MIT). Flags potential SQL limit violations, missing `nodejs_compat` settings and possible hardcoded secrets in Wrangler configuration before deployment. | | Maintained |
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | Zero-dependency Polar.sh Standard Webhooks verifier for Cloudflare Workers (MIT), built on Web Crypto, with an atomic D1 ledger so retried deliveries do not normally run the handler twice. | | Maintained |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | API and MCP server on Cloudflare Workers (MIT) for EVM and Solana swap quotes, cross-chain routes and unsigned transactions. Users sign their own transactions. Routing or referral fees may apply on execution. | | Maintained |
+| [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers example for reducing repeat KV writes (MIT). A Cache API marker lasts six hours by default and applies only to the current data center. If upstream data is invalid, the Worker can reuse the last good value saved in KV. | | Maintained |
 
 ## Articles
 
