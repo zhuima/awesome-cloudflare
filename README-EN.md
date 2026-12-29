@@ -235,6 +235,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [lastping](https://github.com/unitwakes/lastping) | Dead-man's switch for cron jobs (healthchecks.io-lite): jobs ping a URL, and if a ping is late you get a Slack/Discord/ntfy webhook alert, plus one on recovery. Worker + D1 + Cron Trigger; the first ping creates the check; status page, badge, JSON, one-click deploy. | <https://ping.unitwakes.dev/> | Maintaining |
 | [Loglane](https://github.com/coreplanelabs/loglane) | Observability platform that runs on your own Cloudflare account (Workers, R2 and Analytics Engine). Takes logs, traces and metrics over OpenTelemetry, with alerts, dashboards, error tracking and an MCP server. Open source under the MIT license. | <https://loglane.dev> | Maintaining |
 | [Uptime](https://github.com/just-every/run-uptime) | Checks websites and APIs on a schedule using Cloudflare Workers. Choose how many checks in a row must fail to open an incident or pass to close it. MIT license. | [Run locally](https://justevery.com/uptime/#keep-h) | Maintained |
+| [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | HTTP uptime monitor on Cloudflare Workers (MIT). The open-source Lite edition uses Cron Triggers to check one URL every five minutes and log status and latency. | <https://edge-pulse-saas.pages.dev/> | Maintained |
 
 
 ## Developer Tools
@@ -265,6 +266,8 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action that gives each pull request its own Cloudflare preview (MIT), with a separate Worker, D1, KV and R2. Applies migrations, can sync dev data, and cleans up when the PR closes. | <https://cf-pr-preview.bbyb.dev> | Maintained |
 | [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Self-hostable MCP server on Cloudflare Workers (MIT) that estimates import duties, VAT and landed costs for cross-border orders using ECB exchange rates. | <https://mcp.dutymeter.com/> | Maintained |
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | TypeScript market data agent built with the Cloudflare Agents SDK, Workers and Durable Objects (MIT). Retrieves bid and ask prices across exchanges and Hyperliquid order books, with price alerts. | | Maintained |
+| [TxGuard](https://github.com/idioma/txguard) | MCP service on Cloudflare Workers (MIT) that simulates EVM and Solana transactions before signing and flags potential token risks. Some endpoints charge fees. | | Maintained |
+| [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
 
 ## Articles
 
@@ -285,6 +288,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [D1 over Postgres for an all-Cloudflare build](https://aiarch.dev/architecture-d1-over-postgres) | Why a production learning platform chose D1 over a managed Postgres — what the decision turned on, the `src/lib/` boundary that keeps the swap a one-file fix, and the single condition that would reverse it. Written from a running Workers + D1 deployment, not from the docs. | <https://aiarch.dev> | Active |
 | [Making a Static Site Agent-Ready on the Cloudflare Workers Free Plan](https://s.conao3.com/blog/2026/bb15df) | How to serve Accept: text/markdown on a Cloudflare Free Plan zone by generating static .md files alongside HTML and routing them with two Transform Rules instead of using Workers request quota. | <https://s.conao3.com> | Active |
 | [Running an email and PDF parser on Cloudflare Workers, D1, R2, and Queues: four lessons that bit me](https://dev.to/vu_danny/running-an-email-and-pdf-parser-on-cloudflare-workers-d1-r2-and-queues-four-lessons-that-bit-me-5dgk) | How MailPeel processes one queue message at a time to limit memory use, caps concurrency per account with D1, tests query plans for index use, protects outbound webhooks and serves static assets. | <https://mailpeel.com> | Active |
+| [Why is my DNS change not visible yet? (Chinese)](https://anagnoraxis.com/builds/network-check/dns-record-propagation/) | Compares authoritative and recursive DNS responses using Cloudflare documentation to distinguish cached records from configuration or connectivity issues. | | Active |
 
 ## Others
 

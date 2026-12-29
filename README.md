@@ -322,6 +322,7 @@
 | [lastping](https://github.com/unitwakes/lastping) | 定时任务的“死人开关”（心跳监控，类似 healthchecks.io 的轻量版）：任务定期 ping 一个 URL，超时未 ping 就通过 Slack/Discord/ntfy webhook 告警，恢复时再通知。Worker + D1 + Cron 触发器，首次 ping 自动创建检查项，带状态页、徽章和 JSON，一键部署。 | <https://ping.unitwakes.dev/> | 维护中 |
 | [Loglane](https://github.com/coreplanelabs/loglane) | 部署在自己 Cloudflare 账号上的可观测性平台（Workers + R2 + Analytics Engine）：通过 OpenTelemetry 接收日志、链路追踪和指标，支持告警、仪表盘、错误追踪和 MCP 服务器。开源，采用 MIT 许可证。 | <https://loglane.dev> | 维护中 |
 | [Uptime](https://github.com/just-every/run-uptime) | 在自己的 Cloudflare 账户中用 Workers 定时检查网站和 API。可分别设置连续失败多少次判定故障、连续成功多少次判定恢复。MIT 许可。 | [在本地运行](https://justevery.com/uptime/#keep-h) | 维护中 |
+| [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | 基于 Cloudflare Workers 的 HTTP 可用性监控（MIT）。开源 Lite 版通过 Cron Triggers 每 5 分钟检查一个网址，记录响应状态和延迟。 | <https://edge-pulse-saas.pages.dev/> | 维护中 |
 
 ## 开发者工具
 
@@ -464,6 +465,8 @@
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | 为每个 Pull Request 创建独立 Cloudflare 预览环境的 GitHub Action（MIT）。每个 PR 使用单独的 Worker、D1、KV 和 R2，自动执行迁移，可同步开发数据，并在 PR 关闭时清理。 | <https://cf-pr-preview.bbyb.dev> | 维护中 |
 | [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | 基于 Cloudflare Workers 的 MCP 服务（MIT），使用欧洲央行汇率估算跨境订单的关税、增值税和到岸成本，可自行部署。 | <https://mcp.dutymeter.com/> | 维护中 |
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | 基于 Cloudflare Agents SDK、Workers 和 Durable Objects 的 TypeScript 行情工具（MIT）。查询多个交易所的买卖报价和 Hyperliquid 订单簿，支持价格提醒。 | | 维护中 |
+| [TxGuard](https://github.com/idioma/txguard) | 部署在 Cloudflare Workers 上的 MCP 服务（MIT），用于签名前模拟 EVM 和 Solana 交易、查看代币风险提示。部分接口收费。 | | 维护中 |
+| [SwapRail](https://github.com/idioma/swaprail) | 基于 Cloudflare Workers 的多链 DEX 报价与路由工具（MIT），通过 MCP 和 REST API 提供代币价格、兑换报价及交易参数。部分功能收费。 | | 维护中 |
 
 ## 文章
 
@@ -491,6 +494,7 @@
 | [Making a Static Site Agent-Ready on the Cloudflare Workers Free Plan](https://s.conao3.com/blog/2026/bb15df) | How to serve Accept: text/markdown on a Cloudflare Free Plan zone by generating static .md files alongside HTML and routing them with two Transform Rules instead of using Workers request quota. | <https://s.conao3.com> | Active |
 | [Building PedalSort on Cloudflare + Astro 5](https://pedalsort.com/blog/building-pedalsort-on-cloudflare-astro) | Production architecture walkthrough of running a 9,376-pedal guitar effects & 72-circuit lineage catalog on Astro 5 Hybrid SSR + 10 Cloudflare primitives (Workers, D1/FTS5, R2, Queues, Workflows, Workers AI `bge-m3`, Vectorize, KV, Turnstile, Cron Triggers) with zero external servers. | <https://pedalsort.com> | Active |
 | [在 Cloudflare Workers、D1、R2 与 Queues 上运行邮件与 PDF 解析器的四个实战教训](https://dev.to/vu_danny/running-an-email-and-pdf-parser-on-cloudflare-workers-d1-r2-and-queues-four-lessons-that-bit-me-5dgk) | MailPeel 的邮件与 PDF 解析实践。介绍如何逐条处理队列消息以控制内存占用、用 D1 限制每个账号的并发量并测试索引使用情况，以及如何保护 Webhook 请求和部署静态资源。 | <https://mailpeel.com> | 有效中 |
+| [改了 DNS 记录为什么还没生效？](https://anagnoraxis.com/builds/network-check/dns-record-propagation/) | 结合 Cloudflare DNS 文档，对比权威服务器和递归解析器的响应，区分旧 TTL 缓存、记录配置和连接问题。 | | 有效中 |
 
 ## 其他
 

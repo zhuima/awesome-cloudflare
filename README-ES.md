@@ -209,6 +209,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Página de estado animada para UptimeRobot con clave API de solo lectura y sin base de datos. Incluye disponibilidad de 90 días, tiempos de respuesta, incidencias, insignias y Atom. Compatible con Workers, Vercel y Docker. | <https://status.webgooh.tech> | En mantenimiento |
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | Monitor multi-edge de servidores y disponibilidad HTTP 100 % en plan gratuito, construido sobre Web Standard APIs sin dependencias de ejecución. Se despliega en Cloudflare Workers + D1 (y Vercel/Netlify/Deno + Turso o Node 22), con resúmenes de 365 días, historial de incidencias, insignias SVG y alertas webhook. Licencia MIT. | | En mantenimiento |
 | [Uptime](https://github.com/just-every/run-uptime) | Supervisa sitios web y API periódicamente con Cloudflare Workers. Elige cuántas comprobaciones fallidas consecutivas abren un incidente y cuántas correctas seguidas lo cierran. Licencia MIT. | [Ejecutar en local](https://justevery.com/uptime/#keep-h) | En mantenimiento |
+| [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | Monitor de disponibilidad HTTP en Cloudflare Workers (MIT). La edición Lite de código abierto usa Cron Triggers para comprobar una URL cada cinco minutos y registrar el estado y la latencia. | <https://edge-pulse-saas.pages.dev/> | En mantenimiento |
 
 
 ## Herramientas de desarrollo
@@ -239,6 +240,8 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action que crea una vista previa de Cloudflare para cada pull request (MIT), con Worker, D1, KV y R2 propios. Aplica migraciones, puede sincronizar datos de desarrollo y limpia todo al cerrar el PR. | <https://cf-pr-preview.bbyb.dev> | En mantenimiento |
 | [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Servidor MCP autoalojable en Cloudflare Workers (MIT). Estima los aranceles, el IVA y el coste total en destino de los pedidos internacionales con tipos de cambio del BCE. | <https://mcp.dutymeter.com/> | En mantenimiento |
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | Agente de datos de mercado en TypeScript con Cloudflare Agents SDK, Workers y Durable Objects (MIT). Consulta precios de compra y venta en varias plataformas y libros de órdenes de Hyperliquid. Admite alertas de precios. | | En mantenimiento |
+| [TxGuard](https://github.com/idioma/txguard) | Servicio MCP en Cloudflare Workers (MIT) para simular transacciones de EVM y Solana antes de firmar y consultar alertas de riesgo sobre tokens. Algunas consultas son de pago. | | En mantenimiento |
+| [SwapRail](https://github.com/idioma/swaprail) | Servicio de cotización y enrutamiento para DEX en varias cadenas con Cloudflare Workers (MIT). Ofrece precios, cotizaciones de intercambio y parámetros de transacción mediante MCP y REST. Algunas funciones son de pago. | | En mantenimiento |
 
 ## Artículos
 
@@ -256,6 +259,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [Enviando mensajes a Telegram a través de las funciones de página de Cloudflare](https://liujiacai.net/blog/2024/05/07/telegram-bot-functions/) | Este artículo presenta cómo utilizar funciones de página como direcciones de webhook de GitHub para reenviar eventos específicos a canales de Telegram. | | Activo |
 | [Hacer un resumen de la IA del blog con cloudflare Workers](https://mabbs.github.io/2024/07/03/ai-summary.html) | Introduce el uso de la base de datos cloudflare Workers + Workers Ai + D1 para implementar el resumen de Ia del blog.| | Activo |
 | [Construir un sistema de suscripción y push RSS con Cloudflare Worker, Hono y Telegram Bot API](https://calpa.me/blog/build-rss-subscription-push-system-with-cloudflare-worker-hono-telegram-bot-api/) | Guía detallada sobre cómo usar Cloudflare Worker, el framework Hono y la API de Telegram Bot para crear un sistema serverless que monitorea fuentes RSS y envía actualizaciones a canales de Telegram. Totalmente sin servidor, ideal para desarrolladores individuales y pequeños equipos, soporta tareas programadas y evita mensajes duplicados. | |Activo|
+| [¿Por qué aún no se refleja mi cambio de DNS? (en chino)](https://anagnoraxis.com/builds/network-check/dns-record-propagation/) | Compara respuestas DNS autoritativas y recursivas con ayuda de la documentación de Cloudflare para distinguir registros en caché de problemas de configuración o conexión. | | Activo |
 
 ## Otros
 

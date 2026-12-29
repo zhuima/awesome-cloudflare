@@ -182,6 +182,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Animierte UptimeRobot-Statusseite mit schreibgeschütztem API-Schlüssel und ohne Datenbank. Mit 90-Tage-Verfügbarkeit, Antwortzeiten, Vorfällen, Badges und Atom-Feed. Läuft auf Workers, Vercel oder Docker. | <https://status.webgooh.tech> | Wird gewartet |
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100 % Free-Tier-Multi-Edge-Server- und HTTP-Uptime-Monitor auf reinen Web-Standard-APIs ohne Laufzeitabhängigkeiten. Läuft auf Cloudflare Workers + D1 (sowie Vercel/Netlify/Deno + Turso oder Node 22) mit 365-Tage-Rollups, Vorfall-Zeitleiste, SVG-Status-Badges und Webhook-Alarmen. MIT-Lizenz. | | Wird gewartet |
 | [Uptime](https://github.com/just-every/run-uptime) | Prüft Websites und APIs regelmäßig mit Cloudflare Workers. Du bestimmst, wie viele fehlgeschlagene Prüfungen in Folge einen Vorfall auslösen und wie viele erfolgreiche ihn wieder schließen. MIT-Lizenz. | [Lokal ausführen](https://justevery.com/uptime/#keep-h) | Wird gewartet |
+| [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | HTTP-Verfügbarkeitsmonitor auf Cloudflare Workers (MIT). Die quelloffene Lite-Version prüft per Cron Triggers alle fünf Minuten eine URL und protokolliert Status und Latenz. | <https://edge-pulse-saas.pages.dev/> | Wird gewartet |
 
 ## Entwicklerwerkzeuge
 
@@ -211,6 +212,8 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action, die für jeden Pull Request eine eigene Cloudflare-Vorschau erstellt (MIT), mit separatem Worker, D1, KV und R2. Führt Migrationen aus, kann Entwicklungsdaten synchronisieren und räumt beim Schließen des PR auf. | <https://cf-pr-preview.bbyb.dev> | Wird gewartet |
 | [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Selbst betreibbarer MCP-Server auf Cloudflare Workers (MIT). Schätzt Einfuhrzölle, Mehrwertsteuer und Gesamtkosten internationaler Bestellungen anhand von EZB-Wechselkursen. | <https://mcp.dutymeter.com/> | Wird gewartet |
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | TypeScript-Agent für Marktdaten mit Cloudflare Agents SDK, Workers und Durable Objects (MIT). Ruft Geld- und Briefkurse mehrerer Börsen sowie Orderbücher von Hyperliquid ab und unterstützt Preisalarme. | | Wird gewartet |
+| [TxGuard](https://github.com/idioma/txguard) | MCP-Dienst auf Cloudflare Workers (MIT) zur Simulation von EVM- und Solana-Transaktionen vor der Signatur mit Hinweisen auf mögliche Token-Risiken. Einige Abfragen sind kostenpflichtig. | | Wird gewartet |
+| [SwapRail](https://github.com/idioma/swaprail) | Dienst für DEX-Kurse und Routing über mehrere Blockchains auf Cloudflare Workers (MIT). Liefert Token-Preise, Tauschangebote und Transaktionsparameter über MCP und REST. Einige Funktionen sind kostenpflichtig. | | Wird gewartet |
 
 ## Artikel
 
@@ -229,6 +232,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [Erstellen einer Blog-AI-Zusammenfassung mit Cloudflare Workers](https://mabbs.github.io/2024/07/03/ai-summary.html) | Einführung der Blog-AI-Zusammenfassung mithilfe der Cloudflare Workers+Workers AI+D1-Datenbank.| | Aktiv |
 | [RSS-Abonnement-Push-System mit Cloudflare Worker, Hono und Telegram Bot API bauen](https://calpa.me/blog/build-rss-subscription-push-system-with-cloudflare-worker-hono-telegram-bot-api/) | Ausführliche Anleitung zum Einsatz von Cloudflare Worker, Hono Framework und Telegram Bot API, um ein serverloses System zu bauen, das RSS-Feeds überwacht und Updates an Telegram-Kanäle pusht. Vollständig serverlos, geeignet für Einzelentwickler und kleine Teams, unterstützt geplante Aufgaben und Duplikatvermeidung. | |Aktiv|
 | [ohstatus](https://github.com/oddinpay/ohstatus) | Formschöne Statusseite & Uptime-Monitor. Sofort einsatzbereit für den Produktivbetrieb. | <https://status.oddinpay.com/> | Aktiv |
+| [Warum ist meine DNS-Änderung noch nicht sichtbar? (Chinesisch)](https://anagnoraxis.com/builds/network-check/dns-record-propagation/) | Vergleicht autoritative und rekursive DNS-Antworten anhand der Cloudflare-Dokumentation und unterscheidet zwischengespeicherte Einträge von Konfigurations- und Verbindungsproblemen. | | Aktiv |
 
 ## Sonstiges
 
