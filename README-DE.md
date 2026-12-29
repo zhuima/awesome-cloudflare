@@ -209,6 +209,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [drizzle-cloudflare-kv-cache-adapter](https://github.com/BitByBit-B3/drizzle-cloudflare-kv-cache-adapter) | Cloudflare-KV-Adapter für den Abfrage-Cache von Drizzle ORM (MIT). Implementiert die Cache-Schnittstelle von Drizzle für leselastige Abfragen auf Workers und D1, ohne zusätzliches Redis. | <https://drizzle-kv-cache.bbyb.dev/> | Wird gewartet |
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action, die für jeden Pull Request eine eigene Cloudflare-Vorschau erstellt (MIT), mit separatem Worker, D1, KV und R2. Führt Migrationen aus, kann Entwicklungsdaten synchronisieren und räumt beim Schließen des PR auf. | <https://cf-pr-preview.bbyb.dev> | Wird gewartet |
 | [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Selbst betreibbarer MCP-Server auf Cloudflare Workers (MIT). Schätzt Einfuhrzölle, Mehrwertsteuer und Gesamtkosten internationaler Bestellungen anhand von EZB-Wechselkursen. | <https://mcp.dutymeter.com/> | Wird gewartet |
+| [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | TypeScript-Agent für Marktdaten mit Cloudflare Agents SDK, Workers und Durable Objects (MIT). Ruft Geld- und Briefkurse mehrerer Börsen sowie Orderbücher von Hyperliquid ab und unterstützt Preisalarme. | | Wird gewartet |
 
 ## Artikel
 

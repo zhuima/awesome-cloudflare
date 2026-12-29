@@ -237,6 +237,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [drizzle-cloudflare-kv-cache-adapter](https://github.com/BitByBit-B3/drizzle-cloudflare-kv-cache-adapter) | Adaptador de caché de consultas en Cloudflare KV para Drizzle ORM (MIT). Implementa la interfaz de caché de Drizzle para consultas con muchas lecturas en Workers y D1, sin añadir Redis. | <https://drizzle-kv-cache.bbyb.dev/> | En mantenimiento |
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action que crea una vista previa de Cloudflare para cada pull request (MIT), con Worker, D1, KV y R2 propios. Aplica migraciones, puede sincronizar datos de desarrollo y limpia todo al cerrar el PR. | <https://cf-pr-preview.bbyb.dev> | En mantenimiento |
 | [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Servidor MCP autoalojable en Cloudflare Workers (MIT). Estima los aranceles, el IVA y el coste total en destino de los pedidos internacionales con tipos de cambio del BCE. | <https://mcp.dutymeter.com/> | En mantenimiento |
+| [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | Agente de datos de mercado en TypeScript con Cloudflare Agents SDK, Workers y Durable Objects (MIT). Consulta precios de compra y venta en varias plataformas y libros de órdenes de Hyperliquid. Admite alertas de precios. | | En mantenimiento |
 
 ## Artículos
 
