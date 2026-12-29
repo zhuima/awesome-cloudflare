@@ -139,6 +139,8 @@
 | [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) | 基于 Cloudflare Workers、D1、R2 和 Durable Objects 的自托管域名邮箱（MIT），支持收取域名下任意地址的邮件和筛选发件人。通过 Cloudflare Email Sending 向未验证地址发信需 Workers 付费套餐。 | <https://ferdousbhai.com/cloudmail> | 维护中 |
 
 
+| [Outlook Mail Hub](https://github.com/clouddrive-code/outlook-mail-hub) | 自托管的 Outlook 邮箱控制台，基于 Cloudflare Workers：批量账号管理、Microsoft Graph 邮件读取、无需登录的验证码链接、自动令牌轮换。 |  | 维护中 |
+
 ## 博客
 
 | 名称                                                                               | 特性                                                                                                                                                                                                                                                                             | 在线地址                                   | 状态           |
@@ -163,6 +165,8 @@
 | [arumi-blog](https://github.com/kshooto-cmyk/arumi-blog) | 用于创建和维护 Markdown 静态博客的开源智能体技能（MIT），提供通过 GitHub Actions 发布到 Cloudflare Workers 静态资源的模板，支持站内搜索、RSS 和定时发布。 | <https://arumi-blog-demo.arumi-contact.workers.dev/> | 维护中 |
 
 
+
+| [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | 单管理员个人博客，基于 Cloudflare Pages + D1：Markdown、10 套主题、留言板、Workers AI 翻译，一键部署。 | https://notebook.pages.dev/ | 维护中 |
 
 ## 脚手架
 
