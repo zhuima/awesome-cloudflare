@@ -461,6 +461,7 @@
 | [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | 基于 Cloudflare Workers 和 Durable Objects 的 HTTP 转发工具（Apache-2.0）。支持位置提示或司法管辖区约束，位置提示不保证实际出口。 | | 维护中 |
 | [drizzle-cloudflare-kv-cache-adapter](https://github.com/BitByBit-B3/drizzle-cloudflare-kv-cache-adapter) | Drizzle ORM 的 Cloudflare KV 查询缓存适配器（MIT）。实现 Drizzle 的缓存接口，适用于 Workers 和 D1 上读多写少的查询，无需额外部署 Redis。 | <https://drizzle-kv-cache.bbyb.dev/> | 维护中 |
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | 为每个 Pull Request 创建独立 Cloudflare 预览环境的 GitHub Action（MIT）。每个 PR 使用单独的 Worker、D1、KV 和 R2，自动执行迁移，可同步开发数据，并在 PR 关闭时清理。 | <https://cf-pr-preview.bbyb.dev> | 维护中 |
+| [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | 基于 Cloudflare Workers 的 MCP 服务（MIT），使用欧洲央行汇率估算跨境订单的关税、增值税和到岸成本，可自行部署。 | <https://mcp.dutymeter.com/> | 维护中 |
 
 ## 文章
 

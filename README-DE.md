@@ -208,6 +208,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | HTTP-Proxy für Cloudflare Workers und Durable Objects (Apache-2.0). Unterstützt Standorthinweise oder Vorgaben zum Rechtsraum. Ein Hinweis garantiert keinen bestimmten Ausgangsstandort. | | Wird gewartet |
 | [drizzle-cloudflare-kv-cache-adapter](https://github.com/BitByBit-B3/drizzle-cloudflare-kv-cache-adapter) | Cloudflare-KV-Adapter für den Abfrage-Cache von Drizzle ORM (MIT). Implementiert die Cache-Schnittstelle von Drizzle für leselastige Abfragen auf Workers und D1, ohne zusätzliches Redis. | <https://drizzle-kv-cache.bbyb.dev/> | Wird gewartet |
 | [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action, die für jeden Pull Request eine eigene Cloudflare-Vorschau erstellt (MIT), mit separatem Worker, D1, KV und R2. Führt Migrationen aus, kann Entwicklungsdaten synchronisieren und räumt beim Schließen des PR auf. | <https://cf-pr-preview.bbyb.dev> | Wird gewartet |
+| [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Selbst betreibbarer MCP-Server auf Cloudflare Workers (MIT). Schätzt Einfuhrzölle, Mehrwertsteuer und Gesamtkosten internationaler Bestellungen anhand von EZB-Wechselkursen. | <https://mcp.dutymeter.com/> | Wird gewartet |
 
 ## Artikel
 
