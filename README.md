@@ -201,6 +201,7 @@
 | [CFWorkerUrls](https://github.com/PIKACHUIM/CFWorkerUrls)                               | 一个基于CF Worker的短链接跳转服务，支持Lucky STUN自动化 。                                                                                                                                                                                                                                                       | <https://1web.us.kg/>                                            | 维护中         |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | 基于 Cloudflare Workers 和 D1 的自托管短链服务，支持按设备、国家或语言设置跳转规则并统计点击量。 | <https://linkrovia.com> | 维护中 |
 | [minrl](https://github.com/anxkhn/minrl) | 部署在 Cloudflare Workers 和 KV 上的开源短链服务（GPL-3.0），支持自定义短网址路径、生成二维码和管理链接。 | <https://labs.anaskhan.me/minrl/> | 维护中 |
+| [url-shortner-go-wasm](https://github.com/prdai/url-shortner-go-wasm) | 用 Go 编写并编译为 WebAssembly 的短链服务（MIT），运行在 Cloudflare Workers 上。使用 KV 存储链接，用 CRC32 生成短链 ID，通过需要鉴权的 API 创建短链。 | | 维护中 |
 
 
 

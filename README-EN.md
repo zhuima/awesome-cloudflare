@@ -142,6 +142,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [short](https://github.com/molikai-work/short) | A project modified based on x-dr/short, adding features like setting short link passwords, managing short links, using Turnstile CAPTCHA, managing blacklisted domains, configuring redirect pages, and using multiple domain names. | [Demo](https://c1n.top/) | Maintained |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | Self-hosted URL shortener built on Cloudflare Workers and D1. Tracks clicks and redirects visitors based on device, country or language. | <https://linkrovia.com> | Maintained |
 | [minrl](https://github.com/anxkhn/minrl) | Open-source URL shortener on Cloudflare Workers and KV (GPL-3.0) with custom slugs, QR codes and a link manager. | <https://labs.anaskhan.me/minrl/> | Maintained |
+| [url-shortner-go-wasm](https://github.com/prdai/url-shortner-go-wasm) | URL shortener written in Go and compiled to WebAssembly for Cloudflare Workers (MIT). Stores links in KV, generates IDs with CRC32, and creates links through an authenticated API. | | Maintained |
 
 
 ## Website Analysis
