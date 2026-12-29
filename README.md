@@ -467,6 +467,7 @@
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | 基于 Cloudflare Agents SDK、Workers 和 Durable Objects 的 TypeScript 行情工具（MIT）。查询多个交易所的买卖报价和 Hyperliquid 订单簿，支持价格提醒。 | | 维护中 |
 | [TxGuard](https://github.com/idioma/txguard) | 部署在 Cloudflare Workers 上的 MCP 服务（MIT），用于签名前模拟 EVM 和 Solana 交易、查看代币风险提示。部分接口收费。 | | 维护中 |
 | [SwapRail](https://github.com/idioma/swaprail) | 基于 Cloudflare Workers 的多链 DEX 报价与路由工具（MIT），通过 MCP 和 REST API 提供代币价格、兑换报价及交易参数。部分功能收费。 | | 维护中 |
+| [Sumora Free API](https://github.com/Sumora/people-api) | 开源（MIT）的公司信息 API 和 MCP 服务：输入公司网站，查询谁在经营、公司概况、近期动态以及可能的买家，每条结果附来源页面。基于 Workers、D1、Durable Objects 和 Containers，可自部署（需 Workers 付费套餐及自备模型和搜索密钥），另有按量收费的托管版。 | <https://trysumora.com/people-api> | 维护中 |
 
 ## 文章
 

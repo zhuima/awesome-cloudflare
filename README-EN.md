@@ -268,6 +268,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | TypeScript market data agent built with the Cloudflare Agents SDK, Workers and Durable Objects (MIT). Retrieves bid and ask prices across exchanges and Hyperliquid order books, with price alerts. | | Maintained |
 | [TxGuard](https://github.com/idioma/txguard) | MCP service on Cloudflare Workers (MIT) that simulates EVM and Solana transactions before signing and flags potential token risks. Some endpoints charge fees. | | Maintained |
 | [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
+| [Sumora Free API](https://github.com/Sumora/people-api) | Company lookup API and MCP server (MIT). From a company website it finds who runs it, what it is, recent events and possible buyers, each with its source page. Built on Workers, D1, Durable Objects and Containers. Self-hosting requires a paid Workers plan and your own model and search keys; a paid hosted version is available. | <https://trysumora.com/people-api> | Maintained |
 
 ## Articles
 
