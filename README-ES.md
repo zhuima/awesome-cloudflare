@@ -340,6 +340,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [FlareTune](https://github.com/arctan303/FlareTune) | Servidor de música personal en Cloudflare Workers. D1 indexa la biblioteca y un bucket privado de R2 almacena el audio y las portadas. | <https://flaretune.arcinks.com/> | En mantenimiento |
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | Servidor de sincronización de Brave alojado en tu cuenta de Cloudflare Workers. Cada cadena de sincronización usa su propio Durable Object con SQLite. | | En mantenimiento |
 | [BetterRewards](https://github.com/betterrewards/betterrewards) | Gestión de programas de afiliados para SaaS y aplicaciones móviles (MIT). Calcula comisiones a partir de pagos verificados y permite pagar por PayPal o Wise o exportar un CSV para la gestión manual. El despliegue propio requiere un plan de pago de Workers y PostgreSQL. También hay una versión alojada de pago. | <https://betterrewards.network> | En mantenimiento |
+| [social0-cf](https://github.com/indiefleet/social0-cf) | Programador de publicaciones para un usuario en Cloudflare Workers con D1, R2 y Durable Objects (AGPL-3.0). Admite Bluesky, X, LinkedIn, Threads, Instagram, páginas de Facebook y TikTok. R2 requiere una tarjeta de pago. Publicar mediante la API de X tiene un coste adicional. | [Guía de alojamiento propio](https://docs.social0.app/docs/self-host) | En mantenimiento |
 
 
 ## Tutoriales
