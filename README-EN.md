@@ -254,6 +254,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | Zero-dependency Polar.sh Standard Webhooks verifier for Cloudflare Workers (MIT), built on Web Crypto, with an atomic D1 ledger so retried deliveries do not normally run the handler twice. | | Maintained |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | API and MCP server on Cloudflare Workers (MIT) for EVM and Solana swap quotes, cross-chain routes and unsigned transactions. Users sign their own transactions. Routing or referral fees may apply on execution. | | Maintained |
 | [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers example for reducing repeat KV writes (MIT). A Cache API marker lasts six hours by default and applies only to the current data center. If upstream data is invalid, the Worker can reuse the last good value saved in KV. | | Maintained |
+| [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | Worker that forwards HTTP requests from a chosen region (Apache-2.0). Uses Durable Object location hints or jurisdictions to pick where the request is sent from, then relays the upstream response. | | Maintained |
 
 ## Articles
 

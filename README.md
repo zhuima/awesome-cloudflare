@@ -453,6 +453,7 @@
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | 面向 Cloudflare Workers 的零依赖 Polar.sh Standard Webhooks 校验库（MIT），基于 Web Crypto，并用 D1 账本对重试投递做原子去重。 | | 维护中 |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | 基于 Cloudflare Workers 的开源 API 和 MCP 服务（MIT），提供 EVM 和 Solana 兑换报价、跨链路由及未签名交易。交易由用户签署，执行时可能产生路由费或推荐费。 | | 维护中 |
 | [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers 的 KV 写入节流示例（MIT）。通过 Cache API 设置默认 6 小时的缓存标记，减少重复写入。上游数据异常时可回退到 KV 中最近一次保存的有效数据。缓存标记仅在当前数据中心生效。 | | 维护中 |
+| [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | 按指定区域转发 HTTP 请求的 Worker（Apache-2.0）。通过 Durable Objects 的位置提示或司法管辖区选择请求的发出区域，并返回上游响应。 | | 维护中 |
 
 ## 文章
 
