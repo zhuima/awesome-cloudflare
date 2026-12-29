@@ -138,6 +138,7 @@
 | [BurnerMail](https://github.com/anxkhn/burnermail) | 基于 Cloudflare Workers 和 Email Routing 的自托管临时邮箱。使用 D1 保存邮件、R2 存储附件，可转发至已验证的 Gmail 地址。请勿用公开演示接收真实验证码。 | <https://labs.anaskhan.me/burnermail/> | 维护中 |
 | [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) | 基于 Cloudflare Workers、D1、R2 和 Durable Objects 的自托管域名邮箱（MIT），支持收取域名下任意地址的邮件和筛选发件人。通过 Cloudflare Email Sending 向未验证地址发信需 Workers 付费套餐。 | <https://ferdousbhai.com/cloudmail> | 维护中 |
 | [rssbot](https://github.com/prdai/rssbot) | 自托管的 RSS 转邮件服务。Cron 每小时抓取 RSS、Atom 和 RDF 订阅，每个新条目单独发送一封邮件。使用 KV 记录已发送的条目，通过 Cloudflare Email Sending 发信。部署前请替换示例收件地址和 KV 绑定。 | | 维护中 |
+| [Outlook Mail Hub](https://github.com/clouddrive-code/outlook-mail-hub) | 基于 Cloudflare Workers 和 D1 的自托管邮箱控制台（GPL-3.0），通过 Microsoft Graph 管理已授权的 Outlook 邮箱。请妥善保管令牌和邮件分享链接。 | | 维护中 |
 
 
 ## 博客
@@ -161,6 +162,7 @@
 | [ym-blog](https://github.com/YiMing918/ym-blog) | 基于 Cloudflare Pages + D1 + R2 的自研动态博客：手机后台发文、图片视频直传、评论审核、自动备份 | <https://blog.ymblog.cc.cd> | 维护中 |
 | [Walnut Edge CMS](https://github.com/Meirgoo/walnut-edge-cms-community) | 基于 Cloudflare Workers + D1 + R2 的边缘原生开源 CMS（MIT）。支持文章、微内容、页面积木装配与三层自定义数据集，内置主题解耦契约、单实例无限多站点、动态多语言、内置全文搜索、两层边缘缓存与定时任务，可选 Cloudflare Zero Trust（CFA）零信任构建。 | <https://walnut.meirgoo.com> | 维护中 |
 | [arumi-blog](https://github.com/kshooto-cmyk/arumi-blog) | 用于创建和维护 Markdown 静态博客的开源智能体技能（MIT），提供通过 GitHub Actions 发布到 Cloudflare Workers 静态资源的模板，支持站内搜索、RSS 和定时发布。 | <https://arumi-blog-demo.arumi-contact.workers.dev/> | 维护中 |
+| [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | 基于 Cloudflare Pages 和 D1 的个人博客（MIT），支持 Markdown 写作、主题切换、留言板和 Workers AI 翻译。 | <https://notebook.kz.ci/> | 维护中 |
 
 
 
