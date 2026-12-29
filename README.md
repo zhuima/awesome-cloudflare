@@ -453,6 +453,9 @@
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | 面向 Cloudflare Workers 的零依赖 Polar.sh Standard Webhooks 校验库（MIT），基于 Web Crypto，并用 D1 账本对重试投递做原子去重。 | | 维护中 |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | 基于 Cloudflare Workers 的开源 API 和 MCP 服务（MIT），提供 EVM 和 Solana 兑换报价、跨链路由及未签名交易。交易由用户签署，执行时可能产生路由费或推荐费。 | | 维护中 |
 | [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers 的 KV 写入节流示例（MIT）。通过 Cache API 设置默认 6 小时的缓存标记，减少重复写入。上游数据异常时可回退到 KV 中最近一次保存的有效数据。缓存标记仅在当前数据中心生效。 | | 维护中 |
+| [google-auth-edge](https://github.com/andyleeboo/google-auth-edge) | 面向 Cloudflare Workers 的零依赖 Web Crypto 库（MIT），支持 Google Cloud OAuth2、Cloud Run OIDC，以及多项目 Firebase ID Token 和会话 Cookie 验证，内置 KV 缓存并在真实 `workerd` 上运行 CI 测试。 | [npm](https://www.npmjs.com/package/google-auth-edge) | 维护中 |
+| [apple-auth-edge](https://github.com/andyleeboo/apple-auth-edge) | 面向 Cloudflare Workers 的零依赖 Web Crypto 库（MIT），支持 Apple APNs、App Store Connect、StoreKit 2 JWS（固定 Apple Root CA-G3 x5c 证书链）和 Sign in with Apple 验证。 | [npm](https://www.npmjs.com/package/apple-auth-edge) | 维护中 |
+| [fcm-edge](https://github.com/andyleeboo/fcm-edge) | 面向 Cloudflare Workers 的 Firebase Cloud Messaging HTTP v1 客户端（MIT），支持 KV 令牌缓存、受限并发批量发送和失效令牌分类。 | [npm](https://www.npmjs.com/package/fcm-edge) | 维护中 |
 
 ## 文章
 
