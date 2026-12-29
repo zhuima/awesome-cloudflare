@@ -451,6 +451,7 @@
 | [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) | 用于 Cloudflare Workers 的开源反爬虫组件（MIT）。结合已验证的机器人信息、Durable Objects 请求计数和 Turnstile 验证，按规则放行或限制自动化流量。 | [集成文档](https://github.com/pluginmd/cloudflare-edge-shield/blob/main/docs/INTEGRATION.md) | 维护中 |
 | [cf-workers-d1-preflight](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/cf-workers-d1-preflight) | 用于 Cloudflare Workers、Pages Functions 和 D1 的离线命令行检查工具（MIT）。部署前提示 SQL 查询可能超限、缺少 `nodejs_compat` 或 Wrangler 配置中疑似硬编码密钥等问题。 | | 维护中 |
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | 面向 Cloudflare Workers 的零依赖 Polar.sh Standard Webhooks 校验库（MIT），基于 Web Crypto，并用 D1 账本对重试投递做原子去重。 | | 维护中 |
+| [AgentRoute](https://github.com/adityawirawan002/agentroute) | 基于 Cloudflare Workers 的开源 API 和 MCP 服务（MIT），提供 EVM 和 Solana 兑换报价、跨链路由及未签名交易。交易由用户签署，执行时可能产生路由费或推荐费。 | | 维护中 |
 
 ## 文章
 

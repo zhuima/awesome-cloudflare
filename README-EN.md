@@ -252,6 +252,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) | MIT-licensed bot protection for Cloudflare Workers. Applies rules to automated traffic using verified bot information, request counters in Durable Objects and Turnstile challenges. | [Integration guide](https://github.com/pluginmd/cloudflare-edge-shield/blob/main/docs/INTEGRATION.md) | Maintained |
 | [cf-workers-d1-preflight](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/cf-workers-d1-preflight) | Offline CLI for Cloudflare Workers, Pages Functions and D1 (MIT). Flags potential SQL limit violations, missing `nodejs_compat` settings and possible hardcoded secrets in Wrangler configuration before deployment. | | Maintained |
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | Zero-dependency Polar.sh Standard Webhooks verifier for Cloudflare Workers (MIT), built on Web Crypto, with an atomic D1 ledger so retried deliveries do not normally run the handler twice. | | Maintained |
+| [AgentRoute](https://github.com/adityawirawan002/agentroute) | API and MCP server on Cloudflare Workers (MIT) for EVM and Solana swap quotes, cross-chain routes and unsigned transactions. Users sign their own transactions. Routing or referral fees may apply on execution. | | Maintained |
 
 ## Articles
 
