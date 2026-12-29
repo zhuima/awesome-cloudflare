@@ -254,6 +254,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | Zero-dependency Polar.sh Standard Webhooks verifier for Cloudflare Workers (MIT), built on Web Crypto, with an atomic D1 ledger so retried deliveries do not normally run the handler twice. | | Maintained |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | API and MCP server on Cloudflare Workers (MIT) for EVM and Solana swap quotes, cross-chain routes and unsigned transactions. Users sign their own transactions. Routing or referral fees may apply on execution. | | Maintained |
 | [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers example for reducing repeat KV writes (MIT). A Cache API marker lasts six hours by default and applies only to the current data center. If upstream data is invalid, the Worker can reuse the last good value saved in KV. | | Maintained |
+| [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | Open-source (MIT) TypeScript crypto market-data and MCP agent on Cloudflare Agents SDK (Workers + Durable Objects) powered by all 10 active Siebly SDKs: Hyperliquid (`@siebly/hyperliquid-api`), Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken, and HTX. | <https://siebly.com> | Maintained |
 
 ## Articles
 
