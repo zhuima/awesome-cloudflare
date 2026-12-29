@@ -133,6 +133,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [short](https://github.com/molikai-work/short) | Un proyecto modificado basado en x-dr/short, que añade funciones como la configuración de contraseñas para enlaces cortos, la gestión de enlaces cortos, el uso de CAPTCHA de Turnstile, la gestión de dominios en lista negra, la configuración de páginas de redirección y el uso de múltiples dominios. | [Demo](https://c1n.top/) | Mantenido |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | Acortador de enlaces que puedes alojar en Cloudflare Workers y D1. Registra los clics y redirige según el dispositivo, el país o el idioma. | <https://linkrovia.com> | En mantenimiento |
 | [minrl](https://github.com/anxkhn/minrl) | Acortador de enlaces de código abierto para Cloudflare Workers y KV (GPL-3.0) con rutas personalizadas, códigos QR y gestión de enlaces. | <https://labs.anaskhan.me/minrl/> | En mantenimiento |
+| [url-shortner-go-wasm](https://github.com/prdai/url-shortner-go-wasm) | Acortador de enlaces escrito en Go y compilado a WebAssembly para Cloudflare Workers (MIT). Guarda los enlaces en KV, genera los ID con CRC32 y crea enlaces mediante una API con autenticación. | | En mantenimiento |
 
 
 

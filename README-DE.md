@@ -119,6 +119,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | --- | --- | --- | --- |
 | [Linkrovia](https://github.com/enjoydarts/linkrovia) | URL-Kürzer zum Selbsthosten mit Cloudflare Workers und D1. Erfasst Klicks und leitet Besucher je nach Gerät, Land oder Sprache weiter. | <https://linkrovia.com> | Wird gewartet |
 | [minrl](https://github.com/anxkhn/minrl) | Open-Source-URL-Kürzer auf Cloudflare Workers und KV (GPL-3.0) mit eigenen Kurzpfaden, QR-Codes und Linkverwaltung. | <https://labs.anaskhan.me/minrl/> | Wird gewartet |
+| [url-shortner-go-wasm](https://github.com/prdai/url-shortner-go-wasm) | URL-Kürzer in Go, zu WebAssembly kompiliert, für Cloudflare Workers (MIT). Speichert Links in KV, erzeugt IDs mit CRC32 und legt Links über eine API mit Authentifizierung an. | | Wird gewartet |
 
 ## Tunnel
 
