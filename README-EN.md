@@ -418,6 +418,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Shengyu](https://github.com/HuaBofeng/neteasemusic-cloudflare) | Unofficial NetEase Cloud Music web client on Cloudflare Workers with static assets, search and playlist management. Uses a third-party API by default. | <https://music.blueni.dpdns.org/> | Maintained |
 | [FlareTune](https://github.com/arctan303/FlareTune) | Personal music server on Cloudflare Workers. D1 indexes the library, and a private R2 bucket stores audio and cover art. | <https://flaretune.arcinks.com/> | Maintained |
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | Self-hosted Brave browser sync server on Cloudflare Workers. Each sync chain uses its own SQLite-backed Durable Object. | | Maintained |
+| [BetterRewards](https://github.com/betterrewards/betterrewards) | Affiliate management for SaaS and mobile apps (MIT). Calculates commissions from verified payments and supports PayPal and Wise payouts or CSV export for manual processing. Self-hosting on Cloudflare requires a paid Workers plan and PostgreSQL. Paid hosting is also available. | <https://betterrewards.network> | Maintained |
 
 
 ## Tutorials
