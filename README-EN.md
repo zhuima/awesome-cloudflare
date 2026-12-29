@@ -254,6 +254,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | Zero-dependency Polar.sh Standard Webhooks verifier for Cloudflare Workers (MIT), built on Web Crypto, with an atomic D1 ledger so retried deliveries do not normally run the handler twice. | | Maintained |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | API and MCP server on Cloudflare Workers (MIT) for EVM and Solana swap quotes, cross-chain routes and unsigned transactions. Users sign their own transactions. Routing or referral fees may apply on execution. | | Maintained |
 | [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers example for reducing repeat KV writes (MIT). A Cache API marker lasts six hours by default and applies only to the current data center. If upstream data is invalid, the Worker can reuse the last good value saved in KV. | | Maintained |
+| [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | Zero-dependency Cloudflare Workers Streamable-HTTP MCP server (MIT) with 4 deterministic tools for 2026–2028 cross-border landed cost, import duty, and VAT/GST across 32 markets and 14 HS categories (US Section 321 repeal + FY2027 MPF, EU €3/HS flat duty + €2 UHF IOSS, UK £135, Japan 60% rule), with 12h edge-cached ECB FX and one-command `wrangler deploy`, no API keys required. | <https://dutymeter.com/> | Maintained |
 
 ## Articles
 

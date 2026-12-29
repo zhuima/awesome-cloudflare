@@ -453,6 +453,7 @@
 | [edgepolar-webhooks](https://github.com/Matteo-Manzoni/edgepolar-webhooks) | 面向 Cloudflare Workers 的零依赖 Polar.sh Standard Webhooks 校验库（MIT），基于 Web Crypto，并用 D1 账本对重试投递做原子去重。 | | 维护中 |
 | [AgentRoute](https://github.com/adityawirawan002/agentroute) | 基于 Cloudflare Workers 的开源 API 和 MCP 服务（MIT），提供 EVM 和 Solana 兑换报价、跨链路由及未签名交易。交易由用户签署，执行时可能产生路由费或推荐费。 | | 维护中 |
 | [cloudflare-workers-pseo-kv-starter](https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter) | Cloudflare Workers 的 KV 写入节流示例（MIT）。通过 Cache API 设置默认 6 小时的缓存标记，减少重复写入。上游数据异常时可回退到 KV 中最近一次保存的有效数据。缓存标记仅在当前数据中心生效。 | | 维护中 |
+| [DutyMeter MCP Server](https://github.com/folkkey/dutymeter-mcp-server) | 基于 Cloudflare Workers 的零依赖跨境关税与到岸成本 Streamable-HTTP MCP 服务（MIT），内置 4 个确定性计算工具，覆盖 32 个目的市场与 14 类 HS 商品（美国 Section 321 取消 + FY2027 MPF、欧盟 €3/HS 定额关税 + €2 UHF IOSS、英国 £135、日本 60% 规则），支持 12 小时边缘缓存 ECB 汇率与 `wrangler deploy` 自托管，无需 API Key。 | <https://dutymeter.com/> | 维护中 |
 
 ## 文章
 
