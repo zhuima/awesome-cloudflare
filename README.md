@@ -458,6 +458,7 @@
 | [google-auth-edge](https://github.com/andyleeboo/google-auth-edge) | 面向 Cloudflare Workers 的零依赖 Web Crypto 库（MIT），支持 Google Cloud OAuth2、Cloud Run OIDC，以及多项目 Firebase ID Token 和会话 Cookie 验证，内置 KV 缓存并在真实 `workerd` 上运行 CI 测试。 | [npm](https://www.npmjs.com/package/google-auth-edge) | 维护中 |
 | [apple-auth-edge](https://github.com/andyleeboo/apple-auth-edge) | 面向 Cloudflare Workers 的零依赖 Web Crypto 库（MIT），支持 Apple APNs、App Store Connect、StoreKit 2 JWS（固定 Apple Root CA-G3 x5c 证书链）和 Sign in with Apple 验证。 | [npm](https://www.npmjs.com/package/apple-auth-edge) | 维护中 |
 | [fcm-edge](https://github.com/andyleeboo/fcm-edge) | 面向 Cloudflare Workers 的 Firebase Cloud Messaging HTTP v1 客户端（MIT），支持 KV 令牌缓存、受限并发批量发送和失效令牌分类。 | [npm](https://www.npmjs.com/package/fcm-edge) | 维护中 |
+| [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | 基于 Cloudflare Workers 和 Durable Objects 的 HTTP 转发工具（Apache-2.0）。支持位置提示或司法管辖区约束，位置提示不保证实际出口。 | | 维护中 |
 
 ## 文章
 

@@ -233,6 +233,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [google-auth-edge](https://github.com/andyleeboo/google-auth-edge) | Librería Web Crypto sin dependencias para Cloudflare Workers (MIT) para Google Cloud OAuth2, Cloud Run OIDC y verificación multiproyecto de ID tokens y cookies de sesión de Firebase, con caché en KV y pruebas CI en `workerd` real. | [npm](https://www.npmjs.com/package/google-auth-edge) | En mantenimiento |
 | [apple-auth-edge](https://github.com/andyleeboo/apple-auth-edge) | Librería Web Crypto sin dependencias para Cloudflare Workers (MIT) para Apple APNs, App Store Connect, StoreKit 2 JWS (cadena x5c fija de Apple Root CA-G3) y verificación de Sign in with Apple. | [npm](https://www.npmjs.com/package/apple-auth-edge) | En mantenimiento |
 | [fcm-edge](https://github.com/andyleeboo/fcm-edge) | Cliente HTTP v1 de Firebase Cloud Messaging para Cloudflare Workers (MIT) con caché de tokens en KV, envío por lotes con concurrencia limitada y clasificación de tokens obsoletos. | [npm](https://www.npmjs.com/package/fcm-edge) | En mantenimiento |
+| [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | Proxy HTTP para Cloudflare Workers y Durable Objects (Apache-2.0). Admite preferencias de ubicación o restricciones de jurisdicción. Una preferencia no garantiza el punto de salida exacto. | | En mantenimiento |
 
 ## Artículos
 

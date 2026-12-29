@@ -259,6 +259,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [google-auth-edge](https://github.com/andyleeboo/google-auth-edge) | Zero-dependency Web Crypto library for Cloudflare Workers (MIT) covering Google Cloud OAuth2, Cloud Run OIDC, and multi-project Firebase ID token and session cookie verification, with KV caching and real `workerd` CI tests. | [npm](https://www.npmjs.com/package/google-auth-edge) | Maintained |
 | [apple-auth-edge](https://github.com/andyleeboo/apple-auth-edge) | Zero-dependency Web Crypto library for Cloudflare Workers (MIT) covering Apple APNs, App Store Connect, StoreKit 2 JWS (pinned Apple Root CA-G3 x5c chain), and Sign in with Apple verification. | [npm](https://www.npmjs.com/package/apple-auth-edge) | Maintained |
 | [fcm-edge](https://github.com/andyleeboo/fcm-edge) | Edge-native Firebase Cloud Messaging HTTP v1 client for Cloudflare Workers (MIT) with KV token caching, bounded-concurrency batch sends, and stale-token classification. | [npm](https://www.npmjs.com/package/fcm-edge) | Maintained |
+| [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | HTTP proxy on Cloudflare Workers and Durable Objects (Apache-2.0). Supports location hints or jurisdiction restrictions. A hint does not guarantee an exact egress location. | | Maintained |
 
 ## Articles
 

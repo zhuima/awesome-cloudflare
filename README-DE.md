@@ -205,6 +205,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [google-auth-edge](https://github.com/andyleeboo/google-auth-edge) | Abhängigkeitsfreie Web-Crypto-Bibliothek für Cloudflare Workers (MIT) für Google Cloud OAuth2, Cloud Run OIDC sowie Multi-Projekt-Prüfung von Firebase-ID-Tokens und Session-Cookies, mit KV-Caching und CI-Tests auf echtem `workerd`. | [npm](https://www.npmjs.com/package/google-auth-edge) | Wird gewartet |
 | [apple-auth-edge](https://github.com/andyleeboo/apple-auth-edge) | Abhängigkeitsfreie Web-Crypto-Bibliothek für Cloudflare Workers (MIT) für Apple APNs, App Store Connect, StoreKit 2 JWS (angepinnte Apple Root CA-G3 x5c-Kette) und Sign in with Apple. | [npm](https://www.npmjs.com/package/apple-auth-edge) | Wird gewartet |
 | [fcm-edge](https://github.com/andyleeboo/fcm-edge) | Edge-nativer Firebase-Cloud-Messaging-HTTP-v1-Client für Cloudflare Workers (MIT) mit KV-Token-Caching, begrenzter Parallelität beim Massenversand und Klassifizierung ungültiger Tokens. | [npm](https://www.npmjs.com/package/fcm-edge) | Wird gewartet |
+| [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | HTTP-Proxy für Cloudflare Workers und Durable Objects (Apache-2.0). Unterstützt Standorthinweise oder Vorgaben zum Rechtsraum. Ein Hinweis garantiert keinen bestimmten Ausgangsstandort. | | Wird gewartet |
 
 ## Artikel
 
