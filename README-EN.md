@@ -261,6 +261,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [fcm-edge](https://github.com/andyleeboo/fcm-edge) | Edge-native Firebase Cloud Messaging HTTP v1 client for Cloudflare Workers (MIT) with KV token caching, bounded-concurrency batch sends, and stale-token classification. | [npm](https://www.npmjs.com/package/fcm-edge) | Maintained |
 | [cf-region-proxy](https://github.com/prdai/cf-region-proxy) | HTTP proxy on Cloudflare Workers and Durable Objects (Apache-2.0). Supports location hints or jurisdiction restrictions. A hint does not guarantee an exact egress location. | | Maintained |
 | [drizzle-cloudflare-kv-cache-adapter](https://github.com/BitByBit-B3/drizzle-cloudflare-kv-cache-adapter) | Cloudflare KV query cache adapter for Drizzle ORM (MIT). Implements the Drizzle cache interface for read-heavy queries on Workers and D1, without adding Redis. | <https://drizzle-kv-cache.bbyb.dev/> | Maintained |
+| [cf-pr-preview-action](https://github.com/BitByBit-B3/cf-pr-preview-action) | GitHub Action that gives each pull request its own Cloudflare preview (MIT), with a separate Worker, D1, KV and R2. Applies migrations, can sync dev data, and cleans up when the PR closes. | <https://cf-pr-preview.bbyb.dev> | Maintained |
 
 ## Articles
 
