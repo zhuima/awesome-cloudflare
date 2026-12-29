@@ -95,6 +95,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [unit-mail](https://github.com/unitwakes/unit-mail) | Receive-only inbox: a Cloudflare Email Worker stores mail for your domain in KV (30 days), with a dependency-free MIME parser that extracts codes and links, a remote MCP server (list/read/wait_for_message, handy for agents waiting on verification mail), a stdlib Python reader and a Deploy to Cloudflare button. MIT. | | Maintaining |
 | [BurnerMail](https://github.com/anxkhn/burnermail) | Self-hosted disposable email on Cloudflare Workers and Email Routing. Stores messages in D1 and attachments in R2, with optional forwarding to a verified Gmail address. Keep real verification codes out of the public demo. | <https://labs.anaskhan.me/burnermail/> | Maintained |
 | [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) | Self-hosted domain email on Cloudflare Workers, D1, R2 and Durable Objects (MIT), with catch-all addresses and sender screening. Cloudflare Email Sending requires a paid Workers plan to send to unverified addresses. | <https://ferdousbhai.com/cloudmail> | Maintained |
+| [rssbot](https://github.com/prdai/rssbot) | Self-hosted RSS-to-email forwarder. An hourly cron fetches RSS, Atom and RDF feeds and sends one email per new item, using KV for seen items and Cloudflare Email Sending for delivery. Replace the sample recipient and KV binding before deployment. | | Maintained |
 
 ## Blog
 

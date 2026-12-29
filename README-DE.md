@@ -84,6 +84,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [awesome-cloudflare-email](https://github.com/hikerell/awesome-cloudflare-email) | Eine kuratierte Liste von Projekten für Cloudflare Email Routing und Email Sending: Team-Webmail, Versand-APIs, Newsletter, Postfächer für KI-Agenten, Helpdesks, temporäre E-Mail und Bibliotheken. | | Wird gewartet |
 | [BurnerMail](https://github.com/anxkhn/burnermail) | Selbst gehostete Einwegadressen mit Cloudflare Workers und Email Routing. Speichert Nachrichten in D1 und Anhänge in R2. Eine Weiterleitung an eine bestätigte Gmail-Adresse ist möglich. Für echte Bestätigungscodes keine öffentliche Demo verwenden. | <https://labs.anaskhan.me/burnermail/> | Wird gewartet |
 | [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) | Selbst gehosteter E-Mail-Dienst für eigene Domains mit Cloudflare Workers, D1, R2 und Durable Objects (MIT). Unterstützt Catch-all-Adressen und Absenderfilter. Für den Versand an nicht verifizierte Adressen über Cloudflare Email Sending ist ein kostenpflichtiger Workers-Tarif erforderlich. | <https://ferdousbhai.com/cloudmail> | Wird gewartet |
+| [rssbot](https://github.com/prdai/rssbot) | Selbst gehosteter RSS-zu-E-Mail-Dienst. Ein stündlicher Cron ruft RSS-, Atom- und RDF-Feeds ab und sendet pro neuem Eintrag eine E-Mail. KV speichert gesendete Einträge, der Versand läuft über Cloudflare Email Sending. Vor der Bereitstellung die Beispieladresse und die KV-Bindung ersetzen. | | Wird gewartet |
 
 ## Blog
 
