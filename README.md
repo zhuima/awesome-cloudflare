@@ -468,6 +468,7 @@
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | 基于 Cloudflare Agents SDK、Workers 和 Durable Objects 的 TypeScript 行情工具（MIT）。查询多个交易所的买卖报价和 Hyperliquid 订单簿，支持价格提醒。 | | 维护中 |
 | [TxGuard](https://github.com/idioma/txguard) | 部署在 Cloudflare Workers 上的 MCP 服务（MIT），用于签名前模拟 EVM 和 Solana 交易、查看代币风险提示。部分接口收费。 | | 维护中 |
 | [SwapRail](https://github.com/idioma/swaprail) | 基于 Cloudflare Workers 的多链 DEX 报价与路由工具（MIT），通过 MCP 和 REST API 提供代币价格、兑换报价及交易参数。部分功能收费。 | | 维护中 |
+| [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT 开源的零依赖 Node.js CLI。通过 Cloudflare 的 `cdn-cgi/trace` 查看出口 IP、边缘节点和 WARP 状态，可对照 ASN、RDAP 和 PTR 记录。配套网页运行在 Cloudflare Workers 上。 | <https://isipok.com/> | 维护中 |
 
 ## 文章
 
