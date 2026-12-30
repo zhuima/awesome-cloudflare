@@ -163,6 +163,7 @@
 | [Walnut Edge CMS](https://github.com/Meirgoo/walnut-edge-cms-community) | 基于 Cloudflare Workers + D1 + R2 的边缘原生开源 CMS（MIT）。支持文章、微内容、页面积木装配与三层自定义数据集，内置主题解耦契约、单实例无限多站点、动态多语言、内置全文搜索、两层边缘缓存与定时任务，可选 Cloudflare Zero Trust（CFA）零信任构建。 | <https://walnut.meirgoo.com> | 维护中 |
 | [arumi-blog](https://github.com/kshooto-cmyk/arumi-blog) | 用于创建和维护 Markdown 静态博客的开源智能体技能（MIT），提供通过 GitHub Actions 发布到 Cloudflare Workers 静态资源的模板，支持站内搜索、RSS 和定时发布。 | <https://arumi-blog-demo.arumi-contact.workers.dev/> | 维护中 |
 | [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | 基于 Cloudflare Pages 和 D1 的个人博客（MIT），支持 Markdown 写作、主题切换、留言板和 Workers AI 翻译。 | <https://notebook.kz.ci/> | 维护中 |
+| [Edgequill](https://github.com/u-things/edgequill)                                 | 开源（MIT）、面向智能体的无头 CMS，运行在 Cloudflare Workers、D1 和 R2 上。智能体和人都可以写草稿，每篇草稿由人通过签名预览链接审批，每个网站保留自己的模板。                                                                                                                    |                                            | 维护中         |
 
 
 
