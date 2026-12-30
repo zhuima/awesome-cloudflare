@@ -616,6 +616,7 @@
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | 基于 Cloudflare Workers 的自托管 Brave 浏览器同步服务，每条同步链使用独立的 SQLite Durable Object。 | | 维护中 |
 | [BetterRewards](https://github.com/betterrewards/betterrewards) | 面向 SaaS 和移动应用的开源联盟推广管理系统（MIT）。根据已核实的付款记录计算推广费用，支持通过 PayPal 或 Wise 付款，也可导出 CSV 供人工处理。在 Cloudflare 自部署需 Workers 付费套餐和 PostgreSQL，另有付费托管版。 | <https://betterrewards.network> | 维护中 |
 | [social0-cf](https://github.com/indiefleet/social0-cf) | 单用户社交媒体定时发布工具（AGPL-3.0），使用 Cloudflare Workers、D1、R2 和 Durable Objects。支持 Bluesky、X、LinkedIn、Threads、Instagram、Facebook 主页和 TikTok。启用 R2 需绑定支付卡，通过 X API 发帖另收费。 | [自托管文档](https://docs.social0.app/docs/self-host) | 维护中 |
+| [VibeNavi（博越导航）](https://github.com/muyanaicode/vibenavi) | 基于 Cloudflare Workers 部署的零依赖同心圆分类互联网工具导航站（纯原生 HTML/CSS/JS，内置 12 大类 49 子类 356 个常用站点），开源免费，开箱一键部署。 | <https://boyue.ai/> | 维护中 |
 
 ## 教程
 
