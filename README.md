@@ -163,6 +163,7 @@
 | [Walnut Edge CMS](https://github.com/Meirgoo/walnut-edge-cms-community) | 基于 Cloudflare Workers + D1 + R2 的边缘原生开源 CMS（MIT）。支持文章、微内容、页面积木装配与三层自定义数据集，内置主题解耦契约、单实例无限多站点、动态多语言、内置全文搜索、两层边缘缓存与定时任务，可选 Cloudflare Zero Trust（CFA）零信任构建。 | <https://walnut.meirgoo.com> | 维护中 |
 | [arumi-blog](https://github.com/kshooto-cmyk/arumi-blog) | 用于创建和维护 Markdown 静态博客的开源智能体技能（MIT），提供通过 GitHub Actions 发布到 Cloudflare Workers 静态资源的模板，支持站内搜索、RSS 和定时发布。 | <https://arumi-blog-demo.arumi-contact.workers.dev/> | 维护中 |
 | [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | 基于 Cloudflare Pages 和 D1 的个人博客（MIT），支持 Markdown 写作、主题切换、留言板和 Workers AI 翻译。 | <https://notebook.kz.ci/> | 维护中 |
+| [Edgequill](https://github.com/u-things/edgequill)                                 | 开源（MIT）、面向智能体的无头 CMS，运行在 Cloudflare Workers、D1 和 R2 上。智能体和人都可以写草稿，每篇草稿由人通过签名预览链接审批，每个网站保留自己的模板。                                                                                                                    |                                            | 维护中         |
 
 
 
@@ -184,6 +185,7 @@
 | [a7S Builder](https://github.com/A7s-AI/a7s-builder) | 基于 TanStack Start 与 Cloudflare 原生全家桶（Workers + Static Assets、D1、R2、Containers / `@cloudflare/sandbox`、Email Service、可选 Turnstile）的免费 MIT 开源全栈 AI 产品与 SaaS 脚手架，全程使用官方 `cf` CLI 与 `cloudflare.config.ts`（零 wrangler）。面向 Coding Agent（`start.md` 驱动）支持 10 个按需模块与 `$0` 免 Docker 本地预览，内置邮箱魔法链接 / 密码 / Google 登录、个人与团队账本隔离、Waffo Pancake / Dodo Payments / Stripe 三网关（订阅 / 积分包 / 买断）、对外 REST `/api/v1/media/*` 与 `/mcp` 端点、8 语 i18n，以及可选的隐私优先 A7s Analytics 行为分析集成。 | <https://builder.a7s.ai> | 维护中 |
 | [MCP Server Kit](https://github.com/debanhq/mcp-server-kit) | 用 TypeScript 构建远程 MCP 服务器的开源模板（MIT）：基于官方 MCP TypeScript SDK v2 与 Hono，Streamable HTTP（MCP 2026-07-28，兼容 2025-11-25 / 2025-06-18 客户端），OAuth 2.1 资源服务器（RFC 9728 元数据、JWT 签名与 audience 校验、按工具划分 scope），同一份代码部署到 Cloudflare Workers（示例数据存 KV）或 Node / Docker，CI 中运行官方 MCP 一致性测试。 |  | 维护中 |
 | [PayOnceKit / astro-offline-license-starter](https://github.com/LiuZhiXiong/astro-offline-license-starter) | 可部署到 Cloudflare Pages 的 Astro 5 离线 PWA 脚手架。MIT 开源版支持 IndexedDB 本地存储和离线许可证验证。基于 Pages Functions 的许可证签发、Creem 支付回调和设备管理需要付费版。 | <https://kit.xiaomidi.fun> | 维护中 |
+| [WorkerAI Kit](https://github.com/workerai-kit/workerai-starter) | 基于 Cloudflare Workers + Hono + Workers AI 的免费 MIT 流式 AI 聊天起步模板，可选 D1 存储对话，内置按客户端与全局的速率限制和请求大小限制，无需构建步骤。另有可选付费 Pro 版（一次付费 $99），增加魔法链接登录、Stripe 计费、多模型提供商与按用户配额、管理后台。 | <https://workerai-demo.workerai-kit.workers.dev> | 维护中 |
 
 ## 短链
 
@@ -323,6 +325,7 @@
 | [Loglane](https://github.com/coreplanelabs/loglane) | 部署在自己 Cloudflare 账号上的可观测性平台（Workers + R2 + Analytics Engine）：通过 OpenTelemetry 接收日志、链路追踪和指标，支持告警、仪表盘、错误追踪和 MCP 服务器。开源，采用 MIT 许可证。 | <https://loglane.dev> | 维护中 |
 | [Uptime](https://github.com/just-every/run-uptime) | 在自己的 Cloudflare 账户中用 Workers 定时检查网站和 API。可分别设置连续失败多少次判定故障、连续成功多少次判定恢复。MIT 许可。 | [在本地运行](https://justevery.com/uptime/#keep-h) | 维护中 |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | 基于 Cloudflare Workers 的 HTTP 可用性监控（MIT）。开源 Lite 版通过 Cron Triggers 每 5 分钟检查一个网址，记录响应状态和延迟。 | <https://edge-pulse-saas.pages.dev/> | 维护中 |
+| [Fyr](https://github.com/stellar-pxl/fyr) | 基于 Cloudflare Workers 和 D1 的零运行时依赖 HTTP 监控与状态页（MIT）。通过单个 `monitors.json` 配置一个或多个自定义域名，提供 90 天可用率与延迟图表、JSON API、SVG 状态徽章以及 Slack/Discord/Webhook 告警，适合免费套餐部署。 | <https://status.reportbin.dev> | 维护中 |
 
 ## 开发者工具
 
@@ -468,6 +471,7 @@
 | [TxGuard](https://github.com/idioma/txguard) | 部署在 Cloudflare Workers 上的 MCP 服务（MIT），用于签名前模拟 EVM 和 Solana 交易、查看代币风险提示。部分接口收费。 | | 维护中 |
 | [SwapRail](https://github.com/idioma/swaprail) | 基于 Cloudflare Workers 的多链 DEX 报价与路由工具（MIT），通过 MCP 和 REST API 提供代币价格、兑换报价及交易参数。部分功能收费。 | | 维护中 |
 | [Sumora Free API](https://github.com/Sumora/people-api) | 开源（MIT）的公司信息 API 和 MCP 服务：输入公司网站，查询谁在经营、公司概况、近期动态以及可能的买家，每条结果附来源页面。基于 Workers、D1、Durable Objects 和 Containers，可自部署（需 Workers 付费套餐及自备模型和搜索密钥），另有按量收费的托管版。 | <https://trysumora.com/people-api> | 维护中 |
+| [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT 开源的零依赖 Node.js CLI。通过 Cloudflare 的 `cdn-cgi/trace` 查看出口 IP、边缘节点和 WARP 状态，可对照 ASN、RDAP 和 PTR 记录。配套网页运行在 Cloudflare Workers 上。 | <https://isipok.com/> | 维护中 |
 
 ## 文章
 
@@ -617,6 +621,7 @@
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | 基于 Cloudflare Workers 的自托管 Brave 浏览器同步服务，每条同步链使用独立的 SQLite Durable Object。 | | 维护中 |
 | [BetterRewards](https://github.com/betterrewards/betterrewards) | 面向 SaaS 和移动应用的开源联盟推广管理系统（MIT）。根据已核实的付款记录计算推广费用，支持通过 PayPal 或 Wise 付款，也可导出 CSV 供人工处理。在 Cloudflare 自部署需 Workers 付费套餐和 PostgreSQL，另有付费托管版。 | <https://betterrewards.network> | 维护中 |
 | [social0-cf](https://github.com/indiefleet/social0-cf) | 单用户社交媒体定时发布工具（AGPL-3.0），使用 Cloudflare Workers、D1、R2 和 Durable Objects。支持 Bluesky、X、LinkedIn、Threads、Instagram、Facebook 主页和 TikTok。启用 R2 需绑定支付卡，通过 X API 发帖另收费。 | [自托管文档](https://docs.social0.app/docs/self-host) | 维护中 |
+| [VibeNavi（博越导航）](https://github.com/muyanaicode/vibenavi) | 基于 Cloudflare Workers 部署的零依赖同心圆分类互联网工具导航站（纯原生 HTML/CSS/JS，内置 12 大类 49 子类 356 个常用站点），开源免费，开箱一键部署。 | <https://boyue.ai/> | 维护中 |
 
 ## 教程
 

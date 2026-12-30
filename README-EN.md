@@ -126,6 +126,8 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [MCP Server Kit](https://github.com/debanhq/mcp-server-kit) | Open-source (MIT) TypeScript template for remote MCP servers, built on the official MCP TypeScript SDK v2 and Hono: Streamable HTTP (MCP 2026-07-28, compatible with 2025-11-25 / 2025-06-18 clients), OAuth 2.1 resource server (RFC 9728 metadata, JWT signature and audience checks, per-tool scopes), one codebase deployed to Cloudflare Workers (example data in KV) or Node / Docker, official MCP conformance tests in CI. |  | Maintaining |
 | [PayOnceKit / astro-offline-license-starter](https://github.com/LiuZhiXiong/astro-offline-license-starter) | Astro 5 starter for offline-capable web apps on Cloudflare Pages. The MIT-licensed core includes IndexedDB storage and offline license verification. License issuance via Pages Functions, Creem payment webhooks and device management require the paid edition. | <https://kit.xiaomidi.fun> | Maintaining |
 | [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | Personal blog (MIT) on Cloudflare Pages and D1 with Markdown posts, themes, a guestbook and translation via Workers AI. | <https://notebook.kz.ci/> | Maintained |
+| [WorkerAI Kit](https://github.com/workerai-kit/workerai-starter) | Free MIT starter for streaming AI chat on Cloudflare Workers + Hono + Workers AI, with optional D1, per-client and global rate limits, and request caps; no build step. An optional paid Pro kit ($99 one-time) adds magic-link auth, Stripe billing, multi-provider AI with per-user quotas and an admin page. | <https://workerai-demo.workerai-kit.workers.dev> | Maintaining |
+| [Edgequill](https://github.com/u-things/edgequill) | Open-source (MIT), agent-first headless CMS on Cloudflare Workers, D1 and R2. Agents and people write drafts, a person approves each one from a signed preview link, and each site keeps its own templates. |  | Maintaining |
 
 ## Short Links
 
@@ -236,6 +238,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Loglane](https://github.com/coreplanelabs/loglane) | Observability platform that runs on your own Cloudflare account (Workers, R2 and Analytics Engine). Takes logs, traces and metrics over OpenTelemetry, with alerts, dashboards, error tracking and an MCP server. Open source under the MIT license. | <https://loglane.dev> | Maintaining |
 | [Uptime](https://github.com/just-every/run-uptime) | Checks websites and APIs on a schedule using Cloudflare Workers. Choose how many checks in a row must fail to open an incident or pass to close it. MIT license. | [Run locally](https://justevery.com/uptime/#keep-h) | Maintained |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | HTTP uptime monitor on Cloudflare Workers (MIT). The open-source Lite edition uses Cron Triggers to check one URL every five minutes and log status and latency. | <https://edge-pulse-saas.pages.dev/> | Maintained |
+| [Fyr](https://github.com/stellar-pxl/fyr) | Zero-runtime-dependency HTTP uptime monitor and status page on Cloudflare Workers + D1 (MIT). Configured with a single `monitors.json` to serve one or more custom domains with 90-day uptime and latency history, JSON API, SVG badges, and Slack/Discord/webhook alerts on the free tier. | <https://status.reportbin.dev> | Maintained |
 
 
 ## Developer Tools
@@ -269,6 +272,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [TxGuard](https://github.com/idioma/txguard) | MCP service on Cloudflare Workers (MIT) that simulates EVM and Solana transactions before signing and flags potential token risks. Some endpoints charge fees. | | Maintained |
 | [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
 | [Sumora Free API](https://github.com/Sumora/people-api) | Company lookup API and MCP server (MIT). From a company website it finds who runs it, what it is, recent events and possible buyers, each with its source page. Built on Workers, D1, Durable Objects and Containers. Self-hosting requires a paid Workers plan and your own model and search keys; a paid hosted version is available. | <https://trysumora.com/people-api> | Maintained |
+| [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT-licensed Node.js CLI with no runtime dependencies. Reads the public IP, edge location and WARP status from Cloudflare's `cdn-cgi/trace` endpoint and compares ASN, RDAP and PTR data. The companion site runs on Cloudflare Workers. | <https://isipok.com/en> | Maintained |
 
 ## Articles
 
