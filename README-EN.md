@@ -269,6 +269,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | TypeScript market data agent built with the Cloudflare Agents SDK, Workers and Durable Objects (MIT). Retrieves bid and ask prices across exchanges and Hyperliquid order books, with price alerts. | | Maintained |
 | [TxGuard](https://github.com/idioma/txguard) | MCP service on Cloudflare Workers (MIT) that simulates EVM and Solana transactions before signing and flags potential token risks. Some endpoints charge fees. | | Maintained |
 | [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
+| [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT-licensed Node.js CLI with no runtime dependencies. Reads the public IP, edge location and WARP status from Cloudflare's `cdn-cgi/trace` endpoint and compares ASN, RDAP and PTR data. The companion site runs on Cloudflare Workers. | <https://isipok.com/en> | Maintained |
 
 ## Articles
 
