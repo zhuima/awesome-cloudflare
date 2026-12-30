@@ -127,6 +127,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [PayOnceKit / astro-offline-license-starter](https://github.com/LiuZhiXiong/astro-offline-license-starter) | Astro 5 starter for offline-capable web apps on Cloudflare Pages. The MIT-licensed core includes IndexedDB storage and offline license verification. License issuance via Pages Functions, Creem payment webhooks and device management require the paid edition. | <https://kit.xiaomidi.fun> | Maintaining |
 | [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | Personal blog (MIT) on Cloudflare Pages and D1 with Markdown posts, themes, a guestbook and translation via Workers AI. | <https://notebook.kz.ci/> | Maintained |
 | [WorkerAI Kit](https://github.com/workerai-kit/workerai-starter) | Free MIT starter for streaming AI chat on Cloudflare Workers + Hono + Workers AI, with optional D1, per-client and global rate limits, and request caps; no build step. An optional paid Pro kit ($99 one-time) adds magic-link auth, Stripe billing, multi-provider AI with per-user quotas and an admin page. | <https://workerai-demo.workerai-kit.workers.dev> | Maintaining |
+| [Edgequill](https://github.com/u-things/edgequill) | Open-source (MIT), agent-first headless CMS on Cloudflare Workers, D1 and R2. Agents and people write drafts, a person approves each one from a signed preview link, and each site keeps its own templates. |  | Maintaining |
 
 ## Short Links
 
