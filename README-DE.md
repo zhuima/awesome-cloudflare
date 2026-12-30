@@ -184,6 +184,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100 % Free-Tier-Multi-Edge-Server- und HTTP-Uptime-Monitor auf reinen Web-Standard-APIs ohne Laufzeitabhängigkeiten. Läuft auf Cloudflare Workers + D1 (sowie Vercel/Netlify/Deno + Turso oder Node 22) mit 365-Tage-Rollups, Vorfall-Zeitleiste, SVG-Status-Badges und Webhook-Alarmen. MIT-Lizenz. | | Wird gewartet |
 | [Uptime](https://github.com/just-every/run-uptime) | Prüft Websites und APIs regelmäßig mit Cloudflare Workers. Du bestimmst, wie viele fehlgeschlagene Prüfungen in Folge einen Vorfall auslösen und wie viele erfolgreiche ihn wieder schließen. MIT-Lizenz. | [Lokal ausführen](https://justevery.com/uptime/#keep-h) | Wird gewartet |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | HTTP-Verfügbarkeitsmonitor auf Cloudflare Workers (MIT). Die quelloffene Lite-Version prüft per Cron Triggers alle fünf Minuten eine URL und protokolliert Status und Latenz. | <https://edge-pulse-saas.pages.dev/> | Wird gewartet |
+| [Fyr](https://github.com/stellar-pxl/fyr) | HTTP-Verfügbarkeitsmonitor und Statusseite ohne Laufzeitabhängigkeiten auf Cloudflare Workers + D1 (MIT). Wird über eine einzelne `monitors.json` konfiguriert und bedient eine oder mehrere benutzerdefinierte Domains mit 90-Tage-Verlauf, JSON-API, SVG-Badges und Slack-/Discord-/Webhook-Alarmen im kostenlosen Tarif. | <https://status.reportbin.dev> | Wird gewartet |
 
 ## Entwicklerwerkzeuge
 

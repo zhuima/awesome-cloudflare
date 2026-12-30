@@ -325,6 +325,7 @@
 | [Loglane](https://github.com/coreplanelabs/loglane) | 部署在自己 Cloudflare 账号上的可观测性平台（Workers + R2 + Analytics Engine）：通过 OpenTelemetry 接收日志、链路追踪和指标，支持告警、仪表盘、错误追踪和 MCP 服务器。开源，采用 MIT 许可证。 | <https://loglane.dev> | 维护中 |
 | [Uptime](https://github.com/just-every/run-uptime) | 在自己的 Cloudflare 账户中用 Workers 定时检查网站和 API。可分别设置连续失败多少次判定故障、连续成功多少次判定恢复。MIT 许可。 | [在本地运行](https://justevery.com/uptime/#keep-h) | 维护中 |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | 基于 Cloudflare Workers 的 HTTP 可用性监控（MIT）。开源 Lite 版通过 Cron Triggers 每 5 分钟检查一个网址，记录响应状态和延迟。 | <https://edge-pulse-saas.pages.dev/> | 维护中 |
+| [Fyr](https://github.com/stellar-pxl/fyr) | 基于 Cloudflare Workers 和 D1 的零运行时依赖 HTTP 监控与状态页（MIT）。通过单个 `monitors.json` 配置一个或多个自定义域名，提供 90 天可用率与延迟图表、JSON API、SVG 状态徽章以及 Slack/Discord/Webhook 告警，适合免费套餐部署。 | <https://status.reportbin.dev> | 维护中 |
 
 ## 开发者工具
 

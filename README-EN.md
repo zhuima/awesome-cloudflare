@@ -238,6 +238,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Loglane](https://github.com/coreplanelabs/loglane) | Observability platform that runs on your own Cloudflare account (Workers, R2 and Analytics Engine). Takes logs, traces and metrics over OpenTelemetry, with alerts, dashboards, error tracking and an MCP server. Open source under the MIT license. | <https://loglane.dev> | Maintaining |
 | [Uptime](https://github.com/just-every/run-uptime) | Checks websites and APIs on a schedule using Cloudflare Workers. Choose how many checks in a row must fail to open an incident or pass to close it. MIT license. | [Run locally](https://justevery.com/uptime/#keep-h) | Maintained |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | HTTP uptime monitor on Cloudflare Workers (MIT). The open-source Lite edition uses Cron Triggers to check one URL every five minutes and log status and latency. | <https://edge-pulse-saas.pages.dev/> | Maintained |
+| [Fyr](https://github.com/stellar-pxl/fyr) | Zero-runtime-dependency HTTP uptime monitor and status page on Cloudflare Workers + D1 (MIT). Configured with a single `monitors.json` to serve one or more custom domains with 90-day uptime and latency history, JSON API, SVG badges, and Slack/Discord/webhook alerts on the free tier. | <https://status.reportbin.dev> | Maintained |
 
 
 ## Developer Tools
