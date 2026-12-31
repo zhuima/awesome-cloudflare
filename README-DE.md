@@ -347,6 +347,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [cloudflare-tunnel](https://dmesg.app/cloudflare) | Eine Reihe von technischen Blogs darüber, wie man Cloudflare Zero Trust verwendet, um ein großes internes Netzwerk zu erstellen und Probleme mit blockierten Servern zu lösen. | | Wird aktualisiert |
 | [cloudflare-worker-gmail-resend-enterprise-email](https://cleanclip.cc/zh/developer/cloudflare-worker-gmail-resend-enterprise-email) | Cloudflare + Gmail + Resend: Holen Sie sich in zehn Minuten ganz einfach eine kostenlose Firmen-E-Mail. |  | Wird aktualisiert |
 | [Cloudflare setup and troubleshooting guide (Korean)](https://futureinfra.ai/blog/cloudflare) | Koreanische Anleitung zu DNS, Proxy und TLS bei Cloudflare sowie zur Prüfung von Fehlern 520–526 und der Verbindung zum Ursprungsserver. | <https://futureinfra.ai/blog/cloudflare> | Wird gewartet |
+| [Durable Objects Party Room Pattern](https://gist.github.com/victorjones2027/1be7f9a1f58ebbac0668277c38b3212a) | Referenzmuster für rundenbasierte Echtzeit-Partyräume mit Cloudflare Durable Objects WebSocket Hibernation und SQLite-Snapshots, inklusive Reconnect-Schutz, 2-Stunden-Alarm-TTL-Bereinigung und maskierter Broadcasts. | <https://imposter.pikugo.com/> | Wird gewartet |
 
 ## Gruppe
 
