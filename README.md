@@ -617,6 +617,7 @@
 | [VideoTranslator.org](https://videotranslator.org/) | 基于 Cloudflare Workers、Workers AI、D1 和 R2 的视频翻译与配音服务。[SRT 字幕翻译器](https://videotranslator.org/tools/srt-translator)支持免登录翻译 50 条字幕，免费账号每个文件可翻译 500 条。完整视频翻译按量或按月收费。未找到该服务的公开源码。 | <https://videotranslator.org/> | 维护中 |
 | [Paper Generals 纸上谈兵](https://github.com/hehehai/papergenerals) | 在线中国象棋、国际象棋和将棋游戏，使用 Cloudflare Workers 和 Durable Objects 管理实时对局。代码采用 Apache-2.0，素材另有授权条款。 | <https://papergenerals.com> | 维护中 |
 | [声屿（Shengyu）](https://github.com/HuaBofeng/neteasemusic-cloudflare) | 基于 Cloudflare Workers 和静态资源托管的非官方网易云音乐网页客户端，支持搜索和歌单管理。默认使用第三方 API。 | <https://music.blueni.dpdns.org/> | 维护中 |
+| [willtoon-service](https://github.com/willtoon-app/willtoon-service) | willtoon.com 背后的代码，这是一个翻译漫画并把译文嵌字回页面的网站（AGPL-3.0）。API 和面向 AI 智能体的中转运行在 Cloudflare Workers 上，每个用户一个 Durable Object；R2 只存储已在浏览器中加密过的项目。GPU 任务运行在 Modal 上，账号运行在 Supabase 上。代码公开供阅读和检查，并非用于一键部署。网站每月提供免费点数，更多点数需要付费。 | <https://willtoon.com> | 维护中 |
 | [FlareTune](https://github.com/arctan303/FlareTune) | 部署在 Cloudflare Workers 上的私人音乐服务器。D1 管理曲库索引，私有 R2 存储音频和封面。 | <https://flaretune.arcinks.com/> | 维护中 |
 | [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | 基于 Cloudflare Workers 的自托管 Brave 浏览器同步服务，每条同步链使用独立的 SQLite Durable Object。 | | 维护中 |
 | [BetterRewards](https://github.com/betterrewards/betterrewards) | 面向 SaaS 和移动应用的开源联盟推广管理系统（MIT）。根据已核实的付款记录计算推广费用，支持通过 PayPal 或 Wise 付款，也可导出 CSV 供人工处理。在 Cloudflare 自部署需 Workers 付费套餐和 PostgreSQL，另有付费托管版。 | <https://betterrewards.network> | 维护中 |
