@@ -472,6 +472,7 @@
 | [SwapRail](https://github.com/idioma/swaprail) | 基于 Cloudflare Workers 的多链 DEX 报价与路由工具（MIT），通过 MCP 和 REST API 提供代币价格、兑换报价及交易参数。部分功能收费。 | | 维护中 |
 | [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT 开源的零依赖 Node.js CLI。通过 Cloudflare 的 `cdn-cgi/trace` 查看出口 IP、边缘节点和 WARP 状态，可对照 ASN、RDAP 和 PTR 记录。配套网页运行在 Cloudflare Workers 上。 | <https://isipok.com/> | 维护中 |
 | [KeyDock](https://github.com/sunxiuguo/keydock) | 基于 Cloudflare Workers 和 D1 的开源软件授权服务（MIT）。兼容 Lemon Squeezy `/v1/licenses/*` 激活、校验与注销接口，支持 Ed25519 离线签名及 Stripe、Paddle、Creem、爱发电 Webhook，配套纯浏览器本地迁移体检工作台。 | <https://sunxiuguo.github.io/keydock/> | 维护中 |
+| [InviteCraft Studio](https://github.com/Kayforkind/invite-craft) | 基于 Cloudflare Workers、D1 和 R2 的开源互动电子请柬工作室与远程 Streamable-HTTP MCP 服务（MIT）。内置 40 套多文化与多宗教模板、17 种交互仪式、服务端 PBKDF2 PIN 密码脱敏锁、实时 RSVP、离线单文件 HTML 导出及带防提示词注入隔离的 6 工具 `/invite/mcp` 端点。 | <https://navigatorslab.com/invite/> | 维护中 |
 
 ## 文章
 
