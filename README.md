@@ -326,6 +326,7 @@
 | [Uptime](https://github.com/just-every/run-uptime) | 在自己的 Cloudflare 账户中用 Workers 定时检查网站和 API。可分别设置连续失败多少次判定故障、连续成功多少次判定恢复。MIT 许可。 | [在本地运行](https://justevery.com/uptime/#keep-h) | 维护中 |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | 基于 Cloudflare Workers 的 HTTP 可用性监控（MIT）。开源 Lite 版通过 Cron Triggers 每 5 分钟检查一个网址，记录响应状态和延迟。 | <https://edge-pulse-saas.pages.dev/> | 维护中 |
 | [Fyr](https://github.com/stellar-pxl/fyr) | 基于 Cloudflare Workers 和 D1 的零运行时依赖 HTTP 监控与状态页（MIT）。通过单个 `monitors.json` 配置一个或多个自定义域名，提供 90 天可用率与延迟图表、JSON API、SVG 状态徽章以及 Slack/Discord/Webhook 告警，适合免费套餐部署。 | <https://status.reportbin.dev> | 维护中 |
+| [plainstatus](https://github.com/anolilab/plainstatus) | 一个不靠猜测的状态页（Apache-2.0，项目还很新）。Cloudflare Worker 每分钟检查一次，连续几次失败才显示故障，判断不了就显示“未知”。公告直接写成 GitHub Issue。页面放在 GitHub Pages 上，你的服务挂了，页面照样能打开。 | <https://status.lanthari.de> | 维护中 |
 
 ## 开发者工具
 
