@@ -472,6 +472,7 @@
 | [SwapRail](https://github.com/idioma/swaprail) | 基于 Cloudflare Workers 的多链 DEX 报价与路由工具（MIT），通过 MCP 和 REST API 提供代币价格、兑换报价及交易参数。部分功能收费。 | | 维护中 |
 | [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT 开源的零依赖 Node.js CLI。通过 Cloudflare 的 `cdn-cgi/trace` 查看出口 IP、边缘节点和 WARP 状态，可对照 ASN、RDAP 和 PTR 记录。配套网页运行在 Cloudflare Workers 上。 | <https://isipok.com/> | 维护中 |
 | [KeyDock](https://github.com/sunxiuguo/keydock) | 基于 Cloudflare Workers 和 D1 的开源软件授权服务（MIT）。兼容 Lemon Squeezy `/v1/licenses/*` 激活、校验与注销接口，支持 Ed25519 离线签名及 Stripe、Paddle、Creem、爱发电 Webhook，配套纯浏览器本地迁移体检工作台。 | <https://sunxiuguo.github.io/keydock/> | 维护中 |
+| [Balancry MCP](https://github.com/hershykoh/balancry-mcp) | 基于 Cloudflare Workers、D1 与 Email Workers 构建的个人财务只读 MCP 服务与邮件账单预算工具（MIT 开源 stdio 桥接）。通过 Streamable HTTP 提供 16 个只读现金流与预算工具，支持 OAuth 2.1 + PKCE 与免注册沙箱令牌。提供免费版与付费计划。 | <https://balancry.com/mcp-personal-finance> | 维护中 |
 
 ## 文章
 
