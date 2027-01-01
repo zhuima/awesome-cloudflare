@@ -273,6 +273,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
 | [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT-licensed Node.js CLI with no runtime dependencies. Reads the public IP, edge location and WARP status from Cloudflare's `cdn-cgi/trace` endpoint and compares ASN, RDAP and PTR data. The companion site runs on Cloudflare Workers. | <https://isipok.com/en> | Maintained |
 | [KeyDock](https://github.com/sunxiuguo/keydock) | Self-hosted software licensing server on Cloudflare Workers and D1 (MIT). Implements Lemon Squeezy `/v1/licenses/*` activate/validate/deactivate parity with Ed25519 offline signing, Stripe/Paddle/Creem/Afdian webhooks, and a browser-local migration auditor. | <https://sunxiuguo.github.io/keydock/> | Maintained |
+| [InviteCraft Studio](https://github.com/Kayforkind/invite-craft) | Self-hostable interactive digital invitation studio and Streamable-HTTP MCP server on Cloudflare Workers, D1 and R2 (MIT). Includes 40 multi-faith & global templates, 17 interactive rituals, server-redacted PBKDF2 PIN locks, live RSVPs, standalone HTML export, and a 6-tool `/invite/mcp` endpoint with nonce-fenced prompt-injection protection. | <https://navigatorslab.com/invite/> | Maintained |
 
 ## Articles
 
