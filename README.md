@@ -622,6 +622,7 @@
 | [BetterRewards](https://github.com/betterrewards/betterrewards) | 面向 SaaS 和移动应用的开源联盟推广管理系统（MIT）。根据已核实的付款记录计算推广费用，支持通过 PayPal 或 Wise 付款，也可导出 CSV 供人工处理。在 Cloudflare 自部署需 Workers 付费套餐和 PostgreSQL，另有付费托管版。 | <https://betterrewards.network> | 维护中 |
 | [social0-cf](https://github.com/indiefleet/social0-cf) | 单用户社交媒体定时发布工具（AGPL-3.0），使用 Cloudflare Workers、D1、R2 和 Durable Objects。支持 Bluesky、X、LinkedIn、Threads、Instagram、Facebook 主页和 TikTok。启用 R2 需绑定支付卡，通过 X API 发帖另收费。 | [自托管文档](https://docs.social0.app/docs/self-host) | 维护中 |
 | [VibeNavi（博越导航）](https://github.com/muyanaicode/vibenavi) | 基于 Cloudflare Workers 部署的零依赖同心圆分类互联网工具导航站（纯原生 HTML/CSS/JS，内置 12 大类 49 子类 356 个常用站点），开源免费，开箱一键部署。 | <https://boyue.ai/> | 维护中 |
+| [Movepedia](https://github.com/HediBannour/movepedia) | 开源的 3D 健身动作百科：2000 多个动作，包含步骤、发力肌肉、常见错误和 3D 演示，JSON/CSV/SQLite 数据可免费用于自己的应用。静态页面、投稿接口和 MCP 服务器运行在同一个 Cloudflare Worker 上（Static Assets、D1、Rate Limiting）。代码 MIT，数据 CC BY 4.0。 | <https://movepedia.sillageresearch.com/en/> | 维护中 |
 
 ## 教程
 
