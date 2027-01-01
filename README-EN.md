@@ -273,6 +273,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
 | [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT-licensed Node.js CLI with no runtime dependencies. Reads the public IP, edge location and WARP status from Cloudflare's `cdn-cgi/trace` endpoint and compares ASN, RDAP and PTR data. The companion site runs on Cloudflare Workers. | <https://isipok.com/en> | Maintained |
 | [KeyDock](https://github.com/sunxiuguo/keydock) | Self-hosted software licensing server on Cloudflare Workers and D1 (MIT). Implements Lemon Squeezy `/v1/licenses/*` activate/validate/deactivate parity with Ed25519 offline signing, Stripe/Paddle/Creem/Afdian webhooks, and a browser-local migration auditor. | <https://sunxiuguo.github.io/keydock/> | Maintained |
+| [NTFY-CF](https://github.com/shijianzhang666666/NTFY-CF) | ntfy-compatible push relay running entirely on Cloudflare Workers + Durable Objects, no server to maintain: one Durable Object per topic, WebSocket hibernation, iOS upstream wake-up (topic hash only), admin page for tokens and rate limits. Works with the official ntfy apps. AGPL-3.0. | <https://ntfy.cloudtab.app/> | Maintained |
 
 ## Articles
 
