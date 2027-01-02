@@ -229,6 +229,7 @@
 | [DotRelay](https://github.com/getdotrelay/tracker) | 基于 Cloudflare Workers 构建的超轻量（`< 2 KB`，1,836 B gzipped）无 Cookie 网站分析与服务端广告转化中继（Meta CAPI & TikTok Events API），支持 `event_id` 去重、自动 WhatsApp 点击追踪、单提示词 AI Coding Agent 安装及托管远程 MCP 服务器（`https://api.dotrelay.app/mcp`）。 | <https://dotrelay.app> | 维护中 |
 | [clx](https://github.com/investblog/clx) | 开源（AGPL-3.0）无 Cookie 访问统计与短链服务：clx 在你自己的 Cloudflare 账户中安装一个 Worker，统计请求发往你自己网站上的路径；短链使用你自己的域名，每条链接都有二维码，可按国家、设备和机器人类型设置规则。报表在 clx.cx 查看，有免费方案。 | <https://clx.cx> | 维护中 |
 | [Domain Audit Starter](https://github.com/timothee1981/domain-audit-starter) | MIT 开源的 Node.js 单域名检查工具，通过 Cloudflare DNS over HTTPS 查询 SPF、DMARC 和 MX 记录，并检查 robots.txt 与 llms.txt。另有 Cloudflare Workers 托管版，公开仓库提供命令行脚本和 n8n 示例。 | <https://domain-audit-free.timotheebusch.workers.dev/> | 维护中 |
+| [Sumlator Edge Examples](https://github.com/sumlator/sumlator-edge-examples) | 免费、免登录的开源网站分析与边缘情报平台（MIT 代码 + 48 套 CC BY 4.0 数据集，Zenodo DOI `10.5281/zenodo.25889301`）：提供 Cloudflare Workers 模板、远程 Streamable HTTP MCP（`https://sumlator.com/mcp`，28 个工具）与 OpenAPI 3.1 REST API，实时查询 19.5M+ 多源网站排名（含 Cloudflare Radar/CrUX）、9.0M+ 网站技术栈（50,000+ 技术）、HTTP/3、SPF/DMARC/SSL 及 `/llms.txt` AI 就绪度。 | <https://sumlator.com/> | 维护中 |
 
 
 
